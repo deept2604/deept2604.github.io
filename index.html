@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="version" content="1.2">
 <title>Deep Talreja, AI product builder</title>
 <meta name="description" content="I build AI products people can check. Primary developer and architect of IRIS at New Jersey Institute of Technology.">
 <meta property="og:title" content="Deep Talreja">
@@ -26,9 +27,9 @@ img,svg{display:block;max-width:100%;height:auto}
 a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1.5px}
 a:hover{text-decoration-thickness:3px}
 :focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
-.band{padding:clamp(56px,8vw,112px) max(5vw,18px)}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}
 .in{max-width:1200px;margin:0 auto}
-.lead{max-width:60ch;color:var(--soft);margin-top:14px;font-size:18px}
+.lead{max-width:60ch;margin-top:14px;font-size:18px}
 
 /* first screen */
 .top{background:var(--hot);padding-top:0}
@@ -39,7 +40,7 @@ a:hover{text-decoration-thickness:3px}
 .nav .me{font-weight:800;font-size:20px;letter-spacing:-.02em}
 .nav div{display:flex;flex-wrap:wrap;gap:0 24px}
 .hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(24px,5vw,64px)}
-.hero h1{font-size:clamp(42px,5vw,68px);font-weight:800;line-height:.98;letter-spacing:-.04em}
+.hero h1{font-size:clamp(40px,5vw,64px);font-weight:800;line-height:1.04;letter-spacing:-.04em}
 .hero .say{font-size:clamp(18px,1.6vw,20px);margin-top:26px;max-width:44ch}
 .hero .say+.say{margin-top:14px;font-weight:600}
 .iam{display:none}
@@ -51,24 +52,25 @@ a:hover{text-decoration-thickness:3px}
 .q{align-self:flex-end;background:var(--ink);color:#fff;border-radius:18px 18px 4px 18px;padding:10px 16px;font-weight:600}
 .a{margin-top:20px;flex:1}
 .a b{display:block;font-size:clamp(22px,2.2vw,27px);line-height:1.18;font-weight:700;letter-spacing:-.02em;margin-bottom:10px;text-wrap:balance}
-.src{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:15px;color:var(--soft)}
+.src{display:flex;gap:10px;align-items:flex-start;margin-top:18px;padding-top:16px;border-top:1px solid var(--line);font-size:16px}
 .src svg{flex:none;width:20px;height:20px;margin-top:2px}
 .asks{display:flex;flex-wrap:wrap;gap:8px;padding:18px clamp(20px,2.6vw,30px) 10px;background:var(--blush)}
 .asks button{font:inherit;font-size:16px;font-weight:600;min-height:44px;padding:8px 15px;border-radius:999px;border:1.5px solid var(--ink);background:transparent;color:var(--ink);cursor:pointer;text-align:left}
 .asks button:hover{background:#fff}
 .asks button[aria-pressed=true]{background:var(--ink);color:#fff}
-.note{background:var(--blush);padding:0 clamp(20px,2.6vw,30px) 18px;font-size:14px;color:#5b3d36}
+.note{background:var(--blush);padding:0 clamp(20px,2.6vw,30px) 18px;font-size:16px}
 
 /* products */
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:clamp(36px,5vw,60px)}
+.work article{display:flex;flex-direction:column}
 .work figure{border-radius:20px;overflow:hidden}
 .work h3{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
-.tag{font-size:14px;font-weight:600;letter-spacing:0;background:var(--blush);color:#7a2410;border-radius:999px;padding:4px 11px}
+.tag{font-size:14px;font-weight:600;letter-spacing:0;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:2px 11px}
 .work p{margin:9px 0 6px;max-width:52ch}
 .work .cap{color:var(--soft);font-size:16px}
-.vid{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600}
-.vid svg{width:18px;height:18px}
-.after{margin-top:clamp(36px,4vw,52px);padding-top:26px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,44px)}
+.vid{display:inline-flex;align-items:center;align-self:flex-start;gap:9px;min-height:44px;margin-top:auto;font-weight:700}
+.vid::before{content:"";border-left:11px solid;border-block:6.5px solid transparent}
+.after{margin-top:clamp(36px,4vw,52px);padding-top:36px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,44px)}
 .after h3{font-size:20px}
 .after p{margin-top:8px}
 .paper{margin-top:32px;max-width:76ch}
@@ -76,23 +78,23 @@ a:hover{text-decoration-thickness:3px}
 
 /* how I work */
 .how{background:var(--pale)}
-.story{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:14px clamp(24px,5vw,72px);padding:34px 0;border-top:1.5px solid #b9bff0}
-.story:first-of-type{margin-top:clamp(32px,4vw,52px)}
+.story{display:grid;grid-template-columns:300px minmax(0,1fr);gap:12px 40px;padding:36px 0;border-top:1.5px solid #b9bff0}
+.story:first-of-type{margin-top:36px}
 .story:last-of-type{padding-bottom:0}
-.story h3{font-size:clamp(23px,2.4vw,30px)}
-.story p{max-width:62ch;font-size:18px}
+.story h3{font-size:clamp(23px,2.1vw,26px)}
+.story p{max-width:74ch;font-size:18px}
 .story p+p{margin-top:12px}
 
 /* background */
-.past{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,88px)}
-.face{width:min(100%,260px);border-radius:20px}
+.past{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px clamp(36px,5vw,64px)}
+.face{width:100%;border-radius:20px}
 blockquote{margin-top:26px;font-size:18px;max-width:36ch}
 blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 .jobs{list-style:none;padding:0;margin-top:28px}
 .jobs li{padding:20px 0;border-top:1px solid var(--line)}
 .jobs li:last-child{padding-bottom:0}
-.jobs h3{font-size:20px;line-height:1.25;letter-spacing:-.01em}
-.jobs span{color:var(--soft);font-size:16px}
+.jobs h3{font-size:18px;line-height:1.25;letter-spacing:-.01em}
+.jobs span{font-size:16px}
 .jobs p{margin-top:6px;max-width:64ch}
 
 /* next + end */
@@ -101,8 +103,9 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 .next h2{font-size:clamp(24px,2.6vw,32px)}
 .next .in{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:clamp(24px,5vw,72px);align-items:center}
 .next p{margin-top:10px;max-width:62ch}
-.end{background:var(--hot);padding-block:clamp(56px,7vw,96px)}
-.end h2{font-size:clamp(34px,5.4vw,64px);letter-spacing:-.035em;max-width:16ch}
+.end{background:var(--blush)}
+.end h2{font-size:clamp(30px,3.6vw,44px);max-width:22ch}
+.ver{margin-top:36px;font-size:15px}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
 .go a{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
 .go a+a{background:transparent;color:var(--ink)}
@@ -111,6 +114,8 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 @media(max-width:900px){
  .hero,.past{grid-template-columns:minmax(0,1fr)}
  .story{grid-template-columns:minmax(0,1fr)}
+ .past>div:first-child{display:grid;grid-template-columns:clamp(104px,28vw,200px) minmax(0,1fr);gap:20px;align-items:start}
+ blockquote{margin-top:0}
  .card .chat{min-height:340px}
 }
 @media(max-width:640px){
@@ -120,7 +125,6 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  .nav .me{display:none}
  .iam{display:inline;font-weight:700}
  .nav div{gap:0;width:100%;justify-content:space-between;font-size:16px}
- .face{width:168px}
 }
 @media(prefers-reduced-motion:no-preference){
  .a.in-now{animation:rise .28s ease-out}
@@ -173,7 +177,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
    <article>
     <figure><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: an answer whose lines are each tied to a source document">
      <rect width="560" height="330" fill="#ffb8a6"/>
-     <g fill="#e2492a"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
+     <g fill="#c3c8f7"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
      <g transform="rotate(3 420 150)"><rect x="362" y="66" width="122" height="156" rx="8" fill="#fff"/><g fill="#e4dce4"><rect x="380" y="88" width="84" height="8" rx="4"/><rect x="380" y="106" width="70" height="8" rx="4"/><rect x="380" y="142" width="84" height="8" rx="4"/><rect x="380" y="160" width="58" height="8" rx="4"/><rect x="380" y="178" width="78" height="8" rx="4"/></g><rect x="376" y="120" width="94" height="15" rx="4" fill="#2430a8"/></g>
      <rect x="52" y="78" width="250" height="188" rx="18" fill="#1d1220" opacity=".16" transform="translate(0 12)"/>
      <rect x="52" y="78" width="250" height="188" rx="18" fill="#fff"/>
@@ -193,10 +197,10 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
      <rect x="44" y="50" width="222" height="58" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="66" y="68" width="150" height="8" rx="4"/><rect x="66" y="84" width="104" height="8" rx="4"/></g>
      <path d="M110 118V160" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M101 152l9 10 9-10" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
      <rect x="44" y="174" width="172" height="102" rx="12" fill="#2430a8"/><g fill="#c3c8f7"><rect x="62" y="194" width="52" height="8" rx="4"/><rect x="62" y="212" width="104" height="8" rx="4"/><rect x="62" y="230" width="78" height="8" rx="4"/><rect x="62" y="248" width="94" height="8" rx="4"/></g>
-     <circle cx="216" cy="225" r="23" fill="#ff6b4a"/><path d="M205 226l8 8 14-16" fill="none" stroke="#1d1220" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+     <circle cx="216" cy="225" r="23" fill="#1d1220"/><path d="M205 226l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
      <path d="M250 225h34" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M276 216l10 9-10 9" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
      <rect x="304" y="62" width="212" height="226" rx="16" fill="#1d1220" opacity=".16"/><rect x="304" y="50" width="212" height="226" rx="16" fill="#fff"/>
-     <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#ff6b4a"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
+     <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#2430a8"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
     </svg></figure>
     <h3>IRIS Data</h3>
     <p>People kept asking for department numbers, and our documents held only university totals. IRIS Data turns a plain-English question into checked SQL on a read-only database, and answers with a chart.</p>
@@ -296,6 +300,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
+  <p class="ver">Version 1.2, updated December 24, 2026</p>
  </div>
 </footer>
 
