@@ -16,7 +16,7 @@
 <style>
 :root{color-scheme:light;--hot:#ff6b4a;--hot-deep:#e2492a;--ink:#1d1220;--soft:#5a4d5e;--line:#e4dce4;--blue:#2430a8;--pale:#e9ebff;--blush:#ffe6df;--white:#fff}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:20px}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
 body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
 h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
 h1,h2,h3{line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
@@ -32,7 +32,8 @@ a:hover{text-decoration-thickness:3px}
 
 /* first screen */
 .top{background:var(--hot);padding-top:0}
-.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 24px;padding:18px 0}
+.bar{position:sticky;top:0;z-index:5;background:var(--hot);padding:0 max(5vw,18px)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:8px 0}
 .nav a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
 .nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
 .nav .me{font-weight:800;font-size:20px;letter-spacing:-.02em}
@@ -41,6 +42,8 @@ a:hover{text-decoration-thickness:3px}
 .hero h1{font-size:clamp(42px,5vw,68px);font-weight:800;line-height:.98;letter-spacing:-.04em}
 .hero .say{font-size:clamp(18px,1.6vw,20px);margin-top:26px;max-width:44ch}
 .hero .say+.say{margin-top:14px;font-weight:600}
+.iam{display:none}
+.cred{margin-top:20px;font-size:16px}
 
 /* the answer card */
 .card{background:var(--white);border-radius:22px;box-shadow:0 26px 0 -12px rgba(29,18,32,.16);overflow:hidden}
@@ -62,9 +65,14 @@ a:hover{text-decoration-thickness:3px}
 .work h3{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 .tag{font-size:14px;font-weight:600;letter-spacing:0;background:var(--blush);color:#7a2410;border-radius:999px;padding:4px 11px}
 .work p{margin:9px 0 6px;max-width:52ch}
+.work .cap{color:var(--soft);font-size:16px}
 .vid{display:inline-flex;align-items:center;gap:8px;min-height:44px;font-weight:600}
 .vid svg{width:18px;height:18px}
-.after{margin-top:clamp(36px,4vw,52px);padding-top:26px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px clamp(24px,3.4vw,44px)}
+.after{margin-top:clamp(36px,4vw,52px);padding-top:26px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,44px)}
+.after h3{font-size:20px}
+.after p{margin-top:8px}
+.paper{margin-top:32px;max-width:76ch}
+.paper+.paper{margin-top:12px}
 
 /* how I work */
 .how{background:var(--pale)}
@@ -79,7 +87,7 @@ a:hover{text-decoration-thickness:3px}
 .past{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(32px,6vw,88px)}
 .face{width:min(100%,260px);border-radius:20px}
 blockquote{margin-top:26px;font-size:18px;max-width:36ch}
-blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
+blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 .jobs{list-style:none;padding:0;margin-top:28px}
 .jobs li{padding:20px 0;border-top:1px solid var(--line)}
 .jobs li:last-child{padding-bottom:0}
@@ -89,8 +97,10 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
 
 /* next + end */
 .next{background:var(--blue);color:#fff}
-.next .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:center}
-.next p{margin-top:16px;font-size:19px;max-width:44ch}
+.next{padding-block:clamp(30px,3.4vw,44px)}
+.next h2{font-size:clamp(24px,2.6vw,32px)}
+.next .in{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:clamp(24px,5vw,72px);align-items:center}
+.next p{margin-top:10px;max-width:62ch}
 .end{background:var(--hot);padding-block:clamp(56px,7vw,96px)}
 .end h2{font-size:clamp(34px,5.4vw,64px);letter-spacing:-.035em;max-width:16ch}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
@@ -99,13 +109,17 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
 .go a:hover{text-decoration:underline}
 
 @media(max-width:900px){
- .hero,.past,.next .in{grid-template-columns:minmax(0,1fr)}
+ .hero,.past{grid-template-columns:minmax(0,1fr)}
  .story{grid-template-columns:minmax(0,1fr)}
  .card .chat{min-height:340px}
 }
 @media(max-width:640px){
  .work,.after{grid-template-columns:minmax(0,1fr)}
- .nav div{gap:0 15px;font-size:16px}
+ .next .in{grid-template-columns:minmax(0,1fr) 92px;gap:18px}
+ .nav{padding:4px 0}
+ .nav .me{display:none}
+ .iam{display:inline;font-weight:700}
+ .nav div{gap:0;width:100%;justify-content:space-between;font-size:16px}
  .face{width:168px}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -117,17 +131,21 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
 </head>
 <body>
 
-<header class="band top">
- <div class="in">
+<div class="bar"><div class="in">
   <nav class="nav" aria-label="Main">
    <a class="me" href="#top">Deep Talreja</a>
    <div><a href="#work">Work</a><a href="#how">How I work</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
   </nav>
-  <div class="hero" id="top">
+ </div></div>
+<header class="band top" id="top">
+ <div class="in">
+  <div class="hero">
    <div>
     <h1>I build AI products people can check.</h1>
-    <p class="say">As AI Product Engineer at New Jersey Institute of Technology, I became the primary developer and architect of IRIS, a family of AI products built with a team of five.</p>
-    <p class="say">Moving to Seattle and looking for AI product roles.</p>
+    <p class="say"><span class="iam">I’m Deep Talreja. </span>As AI Product Engineer at New Jersey Institute of Technology, I became the primary developer and architect of IRIS, a family of AI products built with a team of five.</p>
+    <p class="say">Based in Seattle, WA, and looking for AI product roles.</p>
+    <div class="go"><a href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS in 24 seconds</a><a href="mailto:deeptalreja77@gmail.com">Email me</a><a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a></div>
+    <p class="cred">Co-author, IRIS paper accepted as a poster at IAAI-27</p>
    </div>
    <div class="card">
     <div class="chat">
@@ -149,7 +167,7 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
 <section class="band" id="work">
  <div class="in">
   <h2>IRIS, four ways to get an answer</h2>
-  <p class="lead">I have led product, architecture, evaluation and releases, building with AI coding agents under rules I wrote.</p>
+  <p class="lead">The code belongs to the university and is private. These four videos are public.</p>
   <div class="work">
 
    <article>
@@ -165,7 +183,8 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
     </svg></figure>
     <h3>IRIS Chat</h3>
     <p>Cited answers over about 17,900 university documents, and an honest no when the sources do not hold the answer.</p>
-    <a class="vid" href="https://iris-ai.njit.edu/video/iris-chat">Watch the IRIS Chat video</a>
+    <p class="cap">In the video: an enrollment question answered with its source, then incognito mode.</p>
+    <a class="vid" href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS Chat (24 sec)</a>
    </article>
 
    <article>
@@ -180,8 +199,9 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
      <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#ff6b4a"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
     </svg></figure>
     <h3>IRIS Data</h3>
-    <p>A question in plain English becomes checked SQL on a read-only database, answered with a chart.</p>
-    <a class="vid" href="https://iris-ai.njit.edu/video/iris-data">Watch the IRIS Data video</a>
+    <p>People kept asking for department numbers, and our documents held only university totals. IRIS Data turns a plain-English question into checked SQL on a read-only database, and answers with a chart.</p>
+    <p class="cap">In the video, on public US data: computer science earnings compared across New Jersey colleges.</p>
+    <a class="vid" href="https://iris-ai.njit.edu/video/iris-data">Watch IRIS Data (22 sec)</a>
    </article>
 
    <article>
@@ -197,8 +217,9 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
      <circle cx="282" cy="162" r="19" fill="#ff6b4a"/><path d="M275 155l14 14m0-14l-14 14" stroke="#1d1220" stroke-width="4.5" stroke-linecap="round"/>
     </svg></figure>
     <h3>Crosscheck</h3>
-    <p>Two documents compared claim by claim. It came from pain stakeholders kept describing.</p>
-    <a class="vid" href="https://iris-ai.njit.edu/video/crosscheck">Watch the Crosscheck video</a>
+    <p>Compare two contracts, handbooks or policies, claim by claim: where they agree, where they conflict, and what only one covers.</p>
+    <p class="cap">In the video: a handbook PDF against its web page, and a late fee that does not match.</p>
+    <a class="vid" href="https://iris-ai.njit.edu/video/crosscheck">Watch Crosscheck (21 sec)</a>
    </article>
 
    <article>
@@ -211,23 +232,27 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
      <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
     </svg></figure>
     <h3>IRIS Factbook <span class="tag">In development</span></h3>
-    <p>Dashboards whose filters move as you chat.</p>
-    <a class="vid" href="https://iris-ai.njit.edu/video/factbook">Watch the Factbook video</a>
+    <p>Dashboards whose filters move as you chat, so a question takes you to the chart that answers it.</p>
+    <p class="cap">In the video: one question about part-time students opening the right chart.</p>
+    <a class="vid" href="https://iris-ai.njit.edu/video/factbook">Watch Factbook (2 min 12 sec)</a>
    </article>
   </div>
   <div class="after">
-   <p><strong>The code</strong> belongs to the university and is private. The four videos are public.</p>
-   <p><strong>The paper</strong> on IRIS was accepted at IAAI-27 as a poster. I am a co-author.</p>
+   <div><h3>What was mine</h3><p>I am the product owner and research lead. I set the product direction, the architecture and the evaluation, and I coordinated releases. IRIS Data, Crosscheck and Factbook started as my ideas.</p></div>
+   <div><h3>What was shared</h3><p>We are a team of five. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions.</p></div>
+   <div><h3>What AI did</h3><p>AI coding agents wrote nearly all of the code. I directed and reviewed it, under rules I set: verify it live before calling it done, and reach production only through a dated release and a sign-off.</p></div>
   </div>
+  <p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p>
+  <p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p>
  </div>
 </section>
 
 <section class="band how" id="how">
  <div class="in">
   <h2>How I work</h2>
-  <div class="story"><h3>Start from what people struggle with</h3><p>People kept asking IRIS for department numbers, and our documents held only university totals. That gap became IRIS Data.</p></div>
-  <div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model I wrote down what would count as a pass, then compared 1,410 answers in October 2026. Production needs a dated release, a sign-off and a way back.</p></div>
-  <div class="story"><h3>Treat privacy as a product feature</h3><p>People used IRIS less when they felt watched, so I built an incognito mode. Your name is removed before the record is built. The product tour also says plainly that the question itself is still kept.</p></div>
+  <div class="story"><h3>Start from what people struggle with</h3><p>At ServiceHub AI we believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly. Homeowners were the least willing to pay, so we moved our target to property teams.</p></div>
+  <div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model in October 2026, we set the pass rule: no more than 3 points worse on key facts. Then we asked 47 test questions five times each. The new model passed. It wrote faster on 40 of the 47, typically 2.3 seconds instead of 3.6 for the answer-writing step. When our sources had no answer, it said so 34 times out of 35, up from 21. This was an offline test, not live traffic.</p></div>
+  <div class="story"><h3>Treat privacy as a product feature</h3><p>IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p></div>
  </div>
 </section>
 
@@ -236,14 +261,15 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
   <div>
    <img class="face" src="deep.jpg" width="400" height="400" alt="Deep Talreja">
    <blockquote>“Even during the most intense moments, Deep knew how to release the pressure with well thought out explanations and business oriented solutions.”
-    <footer>Heather Crofts, then client director, in a 2022 recommendation</footer></blockquote>
+    <footer><strong>Heather Crofts</strong>, client director on my Accenture project, in a public 2022 recommendation</footer></blockquote>
   </div>
   <div>
-   <h2>Before and beside IRIS</h2>
+   <h2>Background</h2>
    <ol class="jobs">
-    <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span><p>We believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly. We moved our target from homeowners to property teams.</p></li>
+    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span></li>
+    <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span></li>
     <li><h3>MS, Computer Science, New Jersey Institute of Technology</h3><span>January 2025 to December 2026 (expected)</span></li>
-    <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024, joined as System Analyst II</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and website go-lives across 16 countries.</p></li>
+    <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024. Joined as System Analyst II, Program Manager from July 2023</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and phase 1 website go-lives in a 16-country rollout.</p></li>
     <li><h3>Owner, Sweet Secret, a cake shop in Mumbai</h3><span>October 2020 to April 2023, alongside my job</span><p>It never became profitable, and it taught me how hard revenue is to earn.</p></li>
     <li><h3>Application Development Senior Analyst, Accenture</h3><span>October 2017 to March 2022, joined as Associate</span><p>Production support for five retail and wholesale applications, and the client’s contact for incidents and change.</p></li>
    </ol>
@@ -255,7 +281,7 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
  <div class="in">
   <div>
    <h2>Now building PRISM</h2>
-   <p>A public chat for US college data. Ask in plain English and see the source with the answer. In progress, and nothing is live yet.</p>
+   <p>A personal project: a public chat for US college data that shows the source with every answer. In progress, and nothing is live yet.</p>
   </div>
   <svg viewBox="0 0 620 320" role="img" aria-label="Drawing: one line enters a prism and leaves as several coloured lines">
    <path d="M0 214L262 160" stroke="#fff" stroke-width="9"/>
@@ -269,7 +295,7 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
 <footer class="band end" id="contact">
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
-  <div class="go"><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a><a href="https://github.com/deept2604">GitHub</a></div>
+  <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
  </div>
 </footer>
 
@@ -280,8 +306,8 @@ blockquote footer{margin-top:10px;font-size:15px;color:var(--soft)}
  const $=id=>document.getElementById(id);
  const list=[
   {q:'When were you wrong?',b:$('a').querySelector('b').textContent,p:$('a').querySelector('p').textContent,s:$('st').textContent},
-  {q:'Have you reversed a decision?',b:'Yes, 26 minutes after making it.',p:'A test said a teammate’s component made answers worse, so I switched it off in production and asked for a like-for-like rerun in the same message. The rerun showed the first test had scored it unfairly. I switched it back on.',s:'Checked against: 529 questions, each run three times, August 2026'},
-  {q:'Have you led real launches?',b:'Yes, across 16 countries.',p:'Before NJIT I was program lead for a 30+ person team shipping app releases and website go-lives. I pushed for written approval and a stated rollback time in every deployment plan.',s:'Role: Program Manager, Clover Bay Technologies'},
+  {q:'Have you reversed a decision?',b:'Yes, 26 minutes after making it.',p:'A test said a teammate’s component made answers worse, so I switched it off in production and asked for a like-for-like rerun in the same message. The first test had wrongly counted rerouted questions as failures. I switched it back on.',s:'Checked against: 529 questions, each run three times, August 2026'},
+  {q:'Have you led real launches?',b:'Yes, in a 16-country rollout.',p:'Before NJIT I was program lead for a 30+ person team shipping app releases and the first phase of website go-lives. I pushed for written approval and a stated rollback time in every deployment plan.',s:'Role: Program Manager, Clover Bay Technologies'},
   {q:'Can I read the code?',b:'No. It belongs to the university and is private.',p:'I would rather say that than show you something that looks like it. The product videos further down are public.',s:'Not available here, so this answer is a no',n:1}
  ];
  const box=$('asks'),a=$('a');
