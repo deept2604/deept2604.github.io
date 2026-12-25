@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="1.5">
+<meta name="version" content="1.6">
 <title>Deep Talreja | AI Product Engineer</title>
 <meta name="description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
 <link rel="canonical" href="https://deeptalreja.me/">
@@ -74,6 +74,8 @@ a:hover{text-decoration-thickness:3px}
 .work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:clamp(36px,5vw,60px)}
 .work article{display:flex;flex-direction:column}
 .work figure{border-radius:20px;overflow:hidden}
+.work .pic{display:block}
+.work .pic:hover{opacity:.92}
 .work h3{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
 .tag{font-size:14px;font-weight:600;letter-spacing:0;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:2px 11px}
 .work p{margin:9px 0 6px;max-width:52ch}
@@ -190,7 +192,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
   <div class="work">
 
    <article>
-    <figure><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: an answer whose lines are each tied to a source document">
+    <figure><a class="pic" href="https://iris-ai.njit.edu/video/iris-chat" aria-label="Watch IRIS Chat video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: an answer whose lines are each tied to a source document">
      <rect width="560" height="330" fill="#ffb8a6"/>
      <g fill="#c3c8f7"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
      <g transform="rotate(3 420 150)"><rect x="362" y="66" width="122" height="156" rx="8" fill="#fff"/><g fill="#e4dce4"><rect x="380" y="88" width="84" height="8" rx="4"/><rect x="380" y="106" width="70" height="8" rx="4"/><rect x="380" y="142" width="84" height="8" rx="4"/><rect x="380" y="160" width="58" height="8" rx="4"/><rect x="380" y="178" width="78" height="8" rx="4"/></g><rect x="376" y="120" width="94" height="15" rx="4" fill="#2430a8"/></g>
@@ -199,7 +201,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
      <g fill="#1d1220"><rect x="78" y="108" width="186" height="11" rx="5"/><rect x="78" y="132" width="130" height="11" rx="5"/><rect x="78" y="172" width="198" height="11" rx="5"/><rect x="78" y="196" width="156" height="11" rx="5"/><rect x="78" y="226" width="96" height="11" rx="5"/></g>
      <circle cx="226" cy="138" r="11" fill="#2430a8"/>
      <path d="M238 138C300 138 306 126 370 126" fill="none" stroke="#2430a8" stroke-width="4" stroke-linecap="round"/>
-    </svg></figure>
+    </svg></a></figure>
     <h3>IRIS Chat</h3>
     <p>Cited answers over about 17,900 university documents, and an honest no when the sources do not hold the answer.</p>
     <p class="cap">In the video: an enrollment question answered with its source, then incognito mode.</p>
@@ -207,7 +209,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
    </article>
 
    <article>
-    <figure><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a question passes a check and becomes a chart">
+    <figure><a class="pic" href="https://iris-ai.njit.edu/video/iris-data" aria-label="Watch IRIS Data video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a question passes a check and becomes a chart">
      <rect width="560" height="330" fill="#c3c8f7"/>
      <rect x="44" y="50" width="222" height="58" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="66" y="68" width="150" height="8" rx="4"/><rect x="66" y="84" width="104" height="8" rx="4"/></g>
      <path d="M110 118V160" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M101 152l9 10 9-10" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -216,7 +218,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
      <path d="M250 225h34" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M276 216l10 9-10 9" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
      <rect x="304" y="62" width="212" height="226" rx="16" fill="#1d1220" opacity=".16"/><rect x="304" y="50" width="212" height="226" rx="16" fill="#fff"/>
      <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#2430a8"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
-    </svg></figure>
+    </svg></a></figure>
     <h3>IRIS Data</h3>
     <p>People kept asking for department numbers, and our documents held only university totals. IRIS Data turns a plain-English question into checked SQL on a read-only database, and answers with a chart.</p>
     <p class="cap">In the video, on public US data: computer science earnings compared across New Jersey colleges.</p>
@@ -224,7 +226,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
    </article>
 
    <article>
-    <figure><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: two documents compared, with matching lines joined and one conflict marked">
+    <figure><a class="pic" href="https://iris-ai.njit.edu/video/crosscheck" aria-label="Watch Crosscheck video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: two documents compared, with matching lines joined and one conflict marked">
      <rect width="560" height="330" fill="#2430a8"/>
      <g fill="#0f1660"><rect x="66" y="54" width="168" height="236" rx="10"/><rect x="342" y="54" width="168" height="236" rx="10"/></g>
      <g fill="#fff"><rect x="60" y="42" width="168" height="236" rx="10"/><rect x="336" y="42" width="168" height="236" rx="10"/></g>
@@ -234,7 +236,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
      <g fill="none" stroke="#c3c8f7" stroke-width="4"><path d="M206 83C280 83 286 115 358 115"/><path d="M206 233H358"/></g>
      <path d="M206 157C250 157 310 167 358 167" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-dasharray="8 8"/>
      <circle cx="282" cy="162" r="19" fill="#ff6b4a"/><path d="M275 155l14 14m0-14l-14 14" stroke="#1d1220" stroke-width="4.5" stroke-linecap="round"/>
-    </svg></figure>
+    </svg></a></figure>
     <h3>Crosscheck</h3>
     <p>Compare two contracts, handbooks or policies, claim by claim: where they agree, where they conflict, and what only one covers.</p>
     <p class="cap">In the video: a handbook PDF against its web page, and a late fee that does not match.</p>
@@ -242,14 +244,14 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
    </article>
 
    <article>
-    <figure><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a chat message moves the filters on a dashboard">
+    <figure><a class="pic" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch Factbook video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a chat message moves the filters on a dashboard">
      <rect width="560" height="330" fill="#ff6b4a"/>
      <rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
      <g fill="#ffe6df"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
      <g fill="#ffb8a6"><rect x="66" y="176" width="32" height="76" rx="4"/><rect x="110" y="150" width="32" height="102" rx="4"/><rect x="198" y="164" width="32" height="88" rx="4"/><rect x="242" y="134" width="32" height="118" rx="4"/><rect x="286" y="158" width="32" height="94" rx="4"/></g><rect x="154" y="118" width="32" height="134" rx="4" fill="#2430a8"/>
      <rect x="332" y="110" width="190" height="66" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="354" y="130" width="138" height="8" rx="4"/><rect x="354" y="148" width="92" height="8" rx="4"/></g>
      <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
-    </svg></figure>
+    </svg></a></figure>
     <h3>IRIS Factbook <span class="tag">In development</span></h3>
     <p>Dashboards whose filters move as you chat, so a question takes you to the chart that answers it.</p>
     <p class="cap">In the video: one question about part-time students opening the right chart.</p>
@@ -325,7 +327,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
-  <p class="ver">Version 1.5, updated December 24, 2026</p>
+  <p class="ver">Version 1.6, updated December 24, 2026</p>
  </div>
 </footer>
 
