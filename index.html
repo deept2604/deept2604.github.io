@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="2.4">
+<meta name="version" content="2.5">
 <title>Deep Talreja | AI Product Engineer, Product Management</title>
 <meta name="description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
 <link rel="canonical" href="https://deeptalreja.me/">
@@ -279,9 +279,22 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 .two .ba{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-weight:800;letter-spacing:-.045em;line-height:1}.ba span{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em}.ba strong{font-size:clamp(40px,4.4vw,60px);font-weight:800}
 .lim{margin-top:18px;font-size:16px;max-width:none}
 @media(max-width:900px){.tq,.two{grid-template-columns:minmax(0,1fr)}.two .ba{margin-top:0}}
+
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:#fff;font-weight:700;padding:12px 20px;border-radius:8px}.skip:focus{top:10px;outline:3px solid #fff;outline-offset:-6px;border-radius:8px}main:focus{outline:0}
+#data,#factbook,.pr,.ai,.proof{--ring:#fff}.cards li,.sc{--ring:var(--blue)}:focus-visible{outline-color:var(--ring,var(--blue))}
+.t{position:relative}.t3 span{flex-wrap:nowrap}.t em{position:absolute;right:10px;bottom:53px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:1px 10px;font-weight:600;font-size:14px}
+.lim{max-width:37em}
+@media(max-width:640px){.nav div{flex-wrap:nowrap}.nav div a{flex:1 1 auto;justify-content:center}.nav div a:first-child{justify-content:flex-start}.nav div a:last-child{justify-content:flex-end}.nav div a[href="#ai"]{min-width:44px}
+ .t em{right:6px;bottom:49px;padding:0 8px;font-size:13px}
+ .tq figure{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 22px}.path{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}.path+.path{margin-top:0}.path b{flex:none}.path span{padding:6px 10px;font-size:15px}.path i{border:0;border-top:9px solid;border-inline:6px solid transparent;margin-left:18px}.tq figcaption{grid-column:1/-1}}
+@media(max-width:345px){.nav div{font-size:14px}.nav div a[href="#ai"]{min-width:30px}.t span{font-size:13.5px;padding:6px 8px;gap:5px;white-space:nowrap}}
+.fine{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px clamp(24px,4vw,56px);margin-top:20px;padding-top:16px;border-top:2px solid;font-size:16px}.fine p:first-child{font-size:20px;line-height:1.4;font-weight:600}.fine p:first-child b{font-weight:800}
+@media(max-width:900px){.fine{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.story1.tech{padding:22px 20px;margin-inline:-6px}.tq p,.two p,.pb{font-size:16px;line-height:1.45}.tq{gap:16px}.tq figure{padding:14px 16px 10px}.two{gap:20px}.two h4{font-size:20px;margin-bottom:6px}.two .ba{padding-top:12px}.fine{font-size:15px;line-height:1.45;gap:12px}.fine p:first-child{font-size:17px}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to main content</a>
 <div class="bar"><div class="in"><nav class="nav" aria-label="Main">
  <a class="me" href="#top">Deep Talreja</a>
  <div><a href="#work">Work</a><a href="#decisions"><span class="wide">Product&nbsp;</span><span class="cap1">decisions</span></a><a href="#ai"><span class="wide">How I use&nbsp;</span>AI</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
@@ -324,13 +337,13 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
      <g fill="none" stroke="#c3c8f7" stroke-width="4"><path d="M206 83C280 83 286 115 358 115"/><path d="M206 233H358"/></g>
      <path d="M206 157C250 157 310 167 358 167" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-dasharray="8 8"/>
      <circle cx="282" cy="162" r="19" fill="#ff6b4a"/><path d="M275 155l14 14m0-14l-14 14" stroke="#1d1220" stroke-width="4.5" stroke-linecap="round"/>
-    </svg><span>Crosscheck</span></a><a class="t t3" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch the IRIS Factbook video"><svg viewBox="0 0 560 330" aria-hidden="true">
+    </svg><span>Crosscheck</span></a><a class="t t3" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch the IRIS Factbook video (in development)"><svg viewBox="0 0 560 330" aria-hidden="true">
      <rect width="560" height="330" fill="#ffe6df"/>
-     <rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
+     <g transform="translate(100 4) scale(.8)"><rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
      <g fill="#ffb8a6"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
      <g fill="#ffb8a6"><rect x="66" y="176" width="32" height="76" rx="4"/><rect x="110" y="150" width="32" height="102" rx="4"/><rect x="198" y="164" width="32" height="88" rx="4"/><rect x="242" y="134" width="32" height="118" rx="4"/><rect x="286" y="158" width="32" height="94" rx="4"/></g><rect x="154" y="118" width="32" height="134" rx="4" fill="#2430a8"/>
      <rect x="332" y="110" width="190" height="66" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="354" y="130" width="138" height="8" rx="4"/><rect x="354" y="148" width="92" height="8" rx="4"/></g>
-     <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
     </svg><span>IRIS Factbook <em>In development</em></span></a><img src="deep.jpg" width="400" height="400" alt="Deep Talreja"></div>
  </div>
 </div>
@@ -340,7 +353,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div><dt>30+</dt><dd>developers, designers and QA on the team I was program lead for, as a Program Manager.</dd></div>
  <div><dt>IAAI-27</dt><dd>a conference on applied AI, accepted our IRIS paper as a poster. I am the second of five authors.</dd></div>
 </dl></div></header>
-<main>
+<main id="main" tabindex="-1">
 <section id="work"><div class="band enter"><div class="in"><h2>IRIS, four ways to get an answer</h2><p class="lead">Each one has a short public video of the real product. The drawings here use made-up examples.</p></div></div>
 <article class="room" id="chat" style="background:#ffb8a6;color:#1d1220;--p:#fff;--i:#1d1220;--a:#2430a8;--l:#ffe6df"><div class="in rg">
  <div><h3>IRIS Chat</h3><p class="line">Cited answers, and an honest no.</p><a class="vid" href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS Chat (24 sec)</a><p class="cap">In the video: an enrollment question answered with its source, then incognito mode.</p></div>
@@ -364,15 +377,15 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 </div></article>
 </section>
 <section id="decisions"><div class="band enter"><div class="in"><h2>Product decisions</h2><p class="lead">What I chose, what I turned down, and why, including when we were wrong.</p><article class="story1 tech" id="follow-ups"><p class="where">One technical decision, up close: <span style="white-space:nowrap">IRIS Chat</span></p><h3>The fix worked. Then the test found a second fault.</h3>
-<div class="tq"><p>Imagine asking about fall 2024 enrollment, then typing only “2021?”. IRIS Chat could look in the wrong place. Choosing the place better was not enough, because the search also saw only “2021?”. The question itself had to be completed, which engineers call query rewriting.</p>
+<div class="tq"><p>Imagine asking about fall 2024 enrollment, then typing only “2021?”. IRIS Chat could look in the wrong place, and the search also saw only “2021?”. So the question itself had to be completed, which engineers call query rewriting.</p>
 <figure><div class="path"><b>Before</b><span class="q">2021?</span><i></i><span class="bad">Wrong source</span></div><div class="path"><b>After</b><span class="q">2021?</span><i></i><span class="q">Fall 2021 enrollment?</span><i></i><span class="ok">Right source</span></div><figcaption>Made-up example</figcaption></figure></div>
 <div class="two"><div><h4>1. Which questions should be completed?</h4>
 <p><b>The AI suggested:</b> only very short ones.</p><p><b>I asked:</b> what about longer follow-ups?</p><p><b>I chose, on the AI’s second recommendation:</b> every question after the first, unless it already names its topic.</p><p><b>The price:</b> one extra model call on each follow-up, and a risk of carrying the old topic into a new question.</p>
 <p class="ba"><span>10 of 18</span><i></i><strong>18 of 18</strong></p><p>short follow-ups that found the right source. Six questions, three runs each.</p></div>
 <div id="overruled"><h4>2. Why was it adding details nobody asked for?</h4>
-<p><b>The test found:</b> details from an earlier answer slipped into the next question.</p><p><b>The AI recommended:</b> hide the earlier answers.</p><p><b>I chose:</b> keep them, because they can add useful context, and tell the model never to take a filter from an answer.</p>
+<p><b>The test found:</b> details from an earlier answer slipped into the next question.</p><p><b>The AI recommended:</b> hide the earlier answers.</p><p><b>I chose:</b> keep them, because they can add useful context, and tell the model never to take a filter, such as student level, from an answer.</p>
 <p class="ba"><span>4 of 6</span><i></i><strong>0 of 6</strong></p><p>runs with a detail nobody asked for, so lower is better. Two questions, three runs each.</p></div></div>
-<p class="lim"><b>Limits:</b> a small test, in a test environment. It checks the source, not the whole answer. A bigger set, with longer follow-ups and topic changes, had no “before” run. There, 33 of 33 found the right source, then 29, 33 and 32 after further changes. Follow-ups took about a second longer, not all from this step. They were already live: I switched them off for users until this was fixed and I had tried it live.</p></article></div></div>
+<div class="fine"><p><b>My call:</b> follow-ups were already live. I switched them off for users. They came back after this was fixed and I had tried it live.</p><p><b>Limits:</b> a small test, in a test environment. It checks the source, not the whole answer. A bigger set, with longer follow-ups and topic changes, had no “before” run. There, 33 of 33 found the right source. After further changes it was 29, 33 and, in the last run, 32. In the 29, three of the four misses searched several sources at once. Follow-ups took about a second longer, only partly from this step.</p></div></article></div></div>
 <div class="band pr"><div class="in"><div class="prh"><div><h3>PRISM</h3><p class="line">My own product, in private preview. When it opens, anyone can ask about US colleges and see the source with every answer.</p></div><svg viewBox="0 0 620 320" role="img" aria-label="Drawing: one line enters a prism and leaves as several coloured lines">
    <path d="M0 214L262 160" stroke="#fff" stroke-width="9"/>
    <g><path d="M344 140L620 62V100L350 152Z" fill="#ff6b4a"/><path d="M350 152L620 100V138L356 164Z" fill="#ffb8a6"/><path d="M356 164L620 138V178L362 176Z" fill="#fff"/><path d="M362 176L620 178V220L368 188Z" fill="#c3c8f7"/><path d="M368 188L620 220V266L374 200Z" fill="#7d88ee"/></g>
@@ -409,7 +422,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
-  <p class="ver">Version 2.4, updated December 25, 2026</p>
+  <p class="ver">Version 2.5, updated December 25, 2026</p>
  </div>
 </footer>
 </body>
