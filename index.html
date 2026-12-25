@@ -3,11 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="1.3">
-<title>Deep Talreja, AI product builder</title>
-<meta name="description" content="I build AI products people can check. Primary developer and architect of IRIS at New Jersey Institute of Technology.">
-<meta property="og:title" content="Deep Talreja">
-<meta property="og:description" content="I build AI products people can check.">
+<meta name="version" content="1.4">
+<title>Deep Talreja | AI Product Engineer</title>
+<meta name="description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<link rel="canonical" href="https://deeptalreja.me/">
+<meta property="og:title" content="Deep Talreja | AI Product Engineer">
+<meta property="og:description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta property="og:url" content="https://deeptalreja.me/">
+<meta property="og:image" content="https://deeptalreja.me/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deep Talreja, AI Product Engineer. I build AI products people can check.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deep Talreja | AI Product Engineer">
+<meta name="twitter:description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta name="twitter:image" content="https://deeptalreja.me/og.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ff6b4a">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6b4a'/%3E%3Cpath d='M8 17l6 6L25 9' fill='none' stroke='%231d1220' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
@@ -70,6 +80,10 @@ a:hover{text-decoration-thickness:3px}
 .work .cap{color:var(--soft);font-size:16px}
 .vid{display:inline-flex;align-items:center;align-self:flex-start;gap:9px;min-height:44px;margin-top:auto;font-weight:700}
 .vid::before{content:"";border-left:11px solid;border-block:6.5px solid transparent}
+.case{margin-top:clamp(40px,5vw,60px);background:var(--pale);border-radius:20px;padding:clamp(22px,3vw,34px)}
+.case dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 32px;margin-top:20px}
+.case dt{font-weight:700}
+.case dd{margin-top:5px;font-size:16px}
 .after{margin-top:clamp(36px,4vw,52px);padding-top:36px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,44px)}
 .after h3{font-size:20px}
 .after p{margin-top:8px}
@@ -112,6 +126,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 .go a:hover{text-decoration:underline}
 
 @media(max-width:900px){
+ .case dl{grid-template-columns:repeat(2,minmax(0,1fr))}
  .hero,.past{grid-template-columns:minmax(0,1fr)}
  .story{grid-template-columns:minmax(0,1fr)}
  .past>div:first-child{display:grid;grid-template-columns:clamp(104px,28vw,200px) minmax(0,1fr);gap:20px;align-items:start}
@@ -119,7 +134,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  .card .chat{min-height:340px}
 }
 @media(max-width:640px){
- .work,.after{grid-template-columns:minmax(0,1fr)}
+ .work,.after,.case dl{grid-template-columns:minmax(0,1fr)}
  .next .in{grid-template-columns:minmax(0,1fr) 92px;gap:18px}
  .nav{padding:4px 0}
  .nav .me{display:none}
@@ -171,7 +186,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 <section class="band" id="work">
  <div class="in">
   <h2>IRIS, four ways to get an answer</h2>
-  <p class="lead">The code belongs to the university and is private. These four videos are public.</p>
+  <p class="lead">Four AI tools for finding sourced answers, exploring university data, comparing documents and navigating dashboards. Each has a short public video.</p>
   <div class="work">
 
    <article>
@@ -241,11 +256,21 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
     <a class="vid" href="https://iris-ai.njit.edu/video/factbook">Watch Factbook (2 min 12 sec)</a>
    </article>
   </div>
+  <div class="case">
+   <h3>IRIS Data, from need to proof</h3>
+   <dl>
+    <div><dt>The need</dt><dd>People wanted department numbers that our documents could not give them.</dd></div>
+    <div><dt>My part</dt><dd>The idea and the product direction. AI agents wrote the code, and I directed and reviewed it.</dd></div>
+    <div><dt>What broke</dt><dd>Our guide and our test answers had the same two definitions swapped, so our own tests could not catch it. A count from another tool did.</dd></div>
+    <div><dt>The proof</dt><dd>All 32,578 rows were rechecked with no differences. We fixed the guide that day, and 15 of 15 retests passed.</dd></div>
+   </dl>
+  </div>
   <div class="after">
    <div><h3>What was mine</h3><p>I am the product owner and research lead. I set the product direction, the architecture and the evaluation, and I coordinated releases. IRIS Data, Crosscheck and Factbook started as my ideas.</p></div>
    <div><h3>What was shared</h3><p>We are a team of five. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions.</p></div>
    <div><h3>What AI did</h3><p>AI coding agents wrote nearly all of the code. I directed and reviewed it, under rules I set: verify it live before calling it done, and reach production only through a dated release and a sign-off.</p></div>
   </div>
+  <p class="paper"><strong>Code:</strong> It belongs to the university and is private. The product videos are public.</p>
   <p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p>
   <p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p>
  </div>
@@ -255,7 +280,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>How I work</h2>
   <div class="story"><h3>Start from what people struggle with</h3><p>At ServiceHub AI we believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly. Homeowners were the least willing to pay, so we moved our target to property teams.</p></div>
-  <div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model in October 2026, we set the pass rule: no more than 3 points worse on key facts. Then we asked 47 test questions five times each. The new model passed. It wrote faster on 40 of the 47, typically 2.3 seconds instead of 3.6 for the answer-writing step. When our sources had no answer, it said so 34 times out of 35, up from 21. This was an offline test, not live traffic.</p></div>
+  <div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model in October 2026, we set the pass rule: no more than 3 points worse on key facts. Then we asked each model the same 47 test questions, five times each. The new model passed. For the answer-writing step alone, it was faster on 40 of the 47, with a median of 2.3 seconds against 3.6. On seven questions where our sources lacked all or part of the answer, it said so in 34 of 35 tries, against 21 for the old model. This was an offline test, not live traffic.</p></div>
   <div class="story"><h3>Treat privacy as a product feature</h3><p>IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p></div>
  </div>
 </section>
@@ -300,7 +325,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
-  <p class="ver">Version 1.3, updated December 24, 2026</p>
+  <p class="ver">Version 1.4, updated December 24, 2026</p>
  </div>
 </footer>
 
