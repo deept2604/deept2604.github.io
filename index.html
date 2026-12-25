@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="1.6">
+<meta name="version" content="2.0">
 <title>Deep Talreja | AI Product Engineer</title>
-<meta name="description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta name="description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
 <link rel="canonical" href="https://deeptalreja.me/">
 <meta property="og:title" content="Deep Talreja | AI Product Engineer">
-<meta property="og:description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta property="og:description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
 <meta property="og:url" content="https://deeptalreja.me/">
 <meta property="og:image" content="https://deeptalreja.me/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Deep Talreja, AI Product Engineer. I build AI products people can check.">
+<meta property="og:image:alt" content="Deep Talreja, AI Product Engineer. I build AI products and get them live.">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="Deep Talreja | AI Product Engineer">
-<meta name="twitter:description" content="I build AI products people can check. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta name="twitter:description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
 <meta name="twitter:image" content="https://deeptalreja.me/og.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ff6b4a">
@@ -148,50 +148,126 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  @keyframes rise{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:none}}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* first screen */
+.top{padding-bottom:0}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);padding-top:clamp(12px,2.4vw,34px);padding-bottom:clamp(28px,3.4vw,48px);gap:clamp(28px,4vw,60px)}
+.who{font-size:clamp(21px,2vw,27px);font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.hero h1{font-size:clamp(45px,6.3vw,88px);line-height:.96;letter-spacing:-.05em;margin-top:14px}
+.hero .say{margin-top:22px;max-width:40ch}
+.hero .say+.say{margin-top:10px}
+.hero .go{margin-top:24px}
+.wall{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.t{display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:20px;overflow:hidden;text-decoration:none}
+.t span{padding:9px 16px;min-height:44px;font-weight:700;display:flex;align-items:center;gap:9px}
+.t span::before{content:"";border-left:10px solid;border-block:6px solid transparent}
+.t svg{width:100%}
+.t em{font-style:normal;font-weight:500;font-size:14px;line-height:1.3;white-space:nowrap}
+.t3 span{flex-wrap:wrap;gap:0 9px;align-content:center}
+@media(min-width:901px) and (max-width:1360px){.hero .go a{padding:10px 19px}.hero .go{gap:8px}}
+@media(min-width:901px) and (max-height:800px){.hero{padding-top:4px;padding-bottom:20px}.hero h1{font-size:clamp(45px,5vw,72px);margin-top:8px}.hero .say{margin-top:14px;font-size:18px}.hero .go{margin-top:16px}.wall{max-width:520px;margin-left:auto}.proof{padding-block:18px}.proof dt{font-size:44px}.proof dd{margin-top:4px;font-size:15px}}
+.t:hover{text-decoration:underline}
+.wall img{position:absolute;left:50%;top:50%;width:31%;border-radius:50%;transform:translate(-50%,-50%);border:clamp(6px,.8vw,11px) solid var(--hot);pointer-events:none}
+.proof{background:var(--ink);color:#fff;margin:0 calc(-1*max(5vw,18px));padding:clamp(22px,2.6vw,34px) max(5vw,18px)}
+.proof dl{display:grid;grid-template-columns:.8fr 1fr 1fr 1.15fr;gap:20px clamp(20px,3vw,44px)}
+.proof div div{display:flex;flex-direction:column}
+.proof dt{font-size:clamp(42px,4.8vw,68px);font-weight:800;line-height:1;letter-spacing:-.05em;white-space:nowrap}
+.proof dd{margin-top:8px;font-size:16px;line-height:1.4}
+/* case, launches, quote */
+.deep{background:var(--blue);color:#fff}
+.deep h2{max-width:20ch}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,60px);margin-top:clamp(30px,4vw,52px)}
+.big b{display:block;font-size:clamp(46px,5.4vw,76px);line-height:1;letter-spacing:-.05em;font-weight:800;white-space:nowrap}
+.big p{margin-top:10px;max-width:32ch;font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,60px);margin-top:clamp(30px,4vw,48px);padding-top:28px;border-top:1.5px solid #7d88ee}
+.steps h3{font-size:20px}.steps p{margin-top:6px;max-width:44ch}
+.led{background:var(--blush)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.two p{margin-top:16px;font-size:18px;max-width:52ch}
+.led blockquote{margin:0;max-width:none;font-size:clamp(23px,2.5vw,33px);line-height:1.24;font-weight:700;letter-spacing:-.02em}
+.led blockquote footer{font-size:16px;font-weight:400;letter-spacing:0;line-height:1.5;margin-top:18px}
+.ask{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:52px;padding-top:44px;border-top:1.5px solid #b9bff0}
+.ask h3{font-size:clamp(28px,3vw,40px);font-weight:800}
+.ask .lead{font-size:18px}
+.ask .chat{min-height:330px}
+.past{display:block}.past .jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}
+.after{border-top:0;padding-top:0}
+@media(max-width:900px){.hero,.two,.ask{grid-template-columns:minmax(0,1fr)}.proof dl{grid-template-columns:repeat(2,minmax(0,1fr))}.past .jobs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+ .proof dt{font-size:clamp(33px,10.4vw,46px)}
+ .big,.steps{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:22px}.hero .say{margin-top:14px}.hero .go{margin-top:18px;gap:8px}.hero .go a{min-height:48px;padding:8px 18px}
+ .t{border-radius:14px}.t span{padding:6px 10px;font-size:15px;gap:7px}.wall{gap:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .wall .t{animation:pop .5s cubic-bezier(.2,.9,.3,1.1) backwards}.t1{animation-delay:.08s!important}.t2{animation-delay:.16s!important}.t3{animation-delay:.24s!important}
+ @keyframes pop{from{transform:translateY(26px) scale(.96)}to{transform:none}}
+}
 </style>
 </head>
 <body>
-
-<div class="bar"><div class="in">
-  <nav class="nav" aria-label="Main">
-   <a class="me" href="#top">Deep Talreja</a>
-   <div><a href="#work">Work</a><a href="#how">How I work</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
-  </nav>
- </div></div>
-<header class="band top" id="top">
- <div class="in">
-  <div class="hero">
-   <div>
-    <h1>I build AI products people can check.</h1>
-    <p class="say"><span class="iam">I’m Deep Talreja. </span>As AI Product Engineer at New Jersey Institute of Technology, I became the primary developer and architect of IRIS, a family of AI products built with a team of five.</p>
-    <p class="say">Based in Seattle, WA, and looking for AI product roles. <span style="display:inline-block">Available from February 1, 2027.</span></p>
-    <div class="go"><a href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS in 24 seconds</a><a href="mailto:deeptalreja77@gmail.com">Email me</a><a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a></div>
-    <p class="cred">Co-author, IRIS paper accepted as a poster at IAAI-27</p>
-   </div>
-   <div class="card">
-    <div class="chat">
-     <div class="q" id="q">When were you wrong?</div>
-     <div class="a" id="a" aria-live="polite">
-      <b>Our data guide had two definitions swapped.</b>
-      <p>An IRIS Data count disagreed with another tool’s, so I questioned our own source. All 32,578 rows matched it. The guide that explained those rows was the part that was wrong. We fixed it the same day, and no definition goes in now without a cited source.</p>
-     </div>
-     <div class="src" id="s"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2430a8"/><path d="M5.5 10.4l3 3 6-6.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="st">Checked against: every row in the source file, October 2026</span></div>
-    </div>
-    <div class="asks" id="asks" role="group" aria-label="Pick a question"></div>
-    <p class="note">These are saved answers. No AI is running on this page.</p>
-   </div>
+<div class="bar"><div class="in"><nav class="nav" aria-label="Main">
+ <a class="me" href="#top">Deep Talreja</a>
+ <div><a href="#work">Work</a><a href="#how">How I work</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
+</nav></div></div>
+<header class="band top" id="top"><div class="in">
+ <div class="hero">
+  <div>
+   <p class="who">Deep Talreja, AI Product Engineer</p>
+   <h1>I build AI products and get them live.</h1>
+   <p class="say">Primary developer and architect of IRIS, a family of AI products at New Jersey Institute of Technology, built with a team of five.</p>
+   <p class="say">In Seattle, WA. <span style="display:inline-block">Available from February 1, 2027.</span></p>
+   <div class="go"><a href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS in 24 seconds</a><a href="mailto:deeptalreja77@gmail.com">Email me</a><a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a></div>
   </div>
+  <div class="wall"><a class="t t0" href="https://iris-ai.njit.edu/video/iris-chat" aria-label="Watch the IRIS Chat video"><span>IRIS Chat</span><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#ffb8a6"/>
+     <g fill="#c3c8f7"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
+     <g transform="rotate(3 420 150)"><rect x="362" y="66" width="122" height="156" rx="8" fill="#fff"/><g fill="#e4dce4"><rect x="380" y="88" width="84" height="8" rx="4"/><rect x="380" y="106" width="70" height="8" rx="4"/><rect x="380" y="142" width="84" height="8" rx="4"/><rect x="380" y="160" width="58" height="8" rx="4"/><rect x="380" y="178" width="78" height="8" rx="4"/></g><rect x="376" y="120" width="94" height="15" rx="4" fill="#2430a8"/></g>
+     <rect x="52" y="78" width="250" height="188" rx="18" fill="#1d1220" opacity=".16" transform="translate(0 12)"/>
+     <rect x="52" y="78" width="250" height="188" rx="18" fill="#fff"/>
+     <g fill="#1d1220"><rect x="78" y="108" width="186" height="11" rx="5"/><rect x="78" y="132" width="130" height="11" rx="5"/><rect x="78" y="172" width="198" height="11" rx="5"/><rect x="78" y="196" width="156" height="11" rx="5"/><rect x="78" y="226" width="96" height="11" rx="5"/></g>
+     <circle cx="226" cy="138" r="11" fill="#2430a8"/>
+     <path d="M238 138C300 138 306 126 370 126" fill="none" stroke="#2430a8" stroke-width="4" stroke-linecap="round"/>
+    </svg></a><a class="t t1" href="https://iris-ai.njit.edu/video/iris-data" aria-label="Watch the IRIS Data video"><span>IRIS Data</span><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#c3c8f7"/>
+     <rect x="44" y="50" width="222" height="58" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="66" y="68" width="150" height="8" rx="4"/><rect x="66" y="84" width="104" height="8" rx="4"/></g>
+     <path d="M110 118V160" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M101 152l9 10 9-10" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+     <rect x="44" y="174" width="172" height="102" rx="12" fill="#2430a8"/><g fill="#c3c8f7"><rect x="62" y="194" width="52" height="8" rx="4"/><rect x="62" y="212" width="104" height="8" rx="4"/><rect x="62" y="230" width="78" height="8" rx="4"/><rect x="62" y="248" width="94" height="8" rx="4"/></g>
+     <circle cx="216" cy="225" r="23" fill="#1d1220"/><path d="M205 226l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M250 225h34" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M276 216l10 9-10 9" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+     <rect x="304" y="62" width="212" height="226" rx="16" fill="#1d1220" opacity=".16"/><rect x="304" y="50" width="212" height="226" rx="16" fill="#fff"/>
+     <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#2430a8"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
+    </svg></a><a class="t t2" href="https://iris-ai.njit.edu/video/crosscheck" aria-label="Watch the Crosscheck video"><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#2430a8"/>
+     <g fill="#0f1660"><rect x="66" y="54" width="168" height="236" rx="10"/><rect x="342" y="54" width="168" height="236" rx="10"/></g>
+     <g fill="#fff"><rect x="60" y="42" width="168" height="236" rx="10"/><rect x="336" y="42" width="168" height="236" rx="10"/></g>
+     <g fill="#c3c8f7"><rect x="82" y="72" width="124" height="22" rx="5"/><rect x="358" y="104" width="124" height="22" rx="5"/><rect x="82" y="222" width="124" height="22" rx="5"/><rect x="358" y="222" width="124" height="22" rx="5"/></g>
+     <g fill="#e4dce4"><rect x="82" y="112" width="100" height="8" rx="4"/><rect x="82" y="194" width="112" height="8" rx="4"/><rect x="358" y="76" width="112" height="8" rx="4"/><rect x="358" y="194" width="90" height="8" rx="4"/></g>
+     <g fill="#ff6b4a"><rect x="82" y="146" width="124" height="22" rx="5"/><rect x="358" y="156" width="124" height="22" rx="5"/></g>
+     <g fill="none" stroke="#c3c8f7" stroke-width="4"><path d="M206 83C280 83 286 115 358 115"/><path d="M206 233H358"/></g>
+     <path d="M206 157C250 157 310 167 358 167" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-dasharray="8 8"/>
+     <circle cx="282" cy="162" r="19" fill="#ff6b4a"/><path d="M275 155l14 14m0-14l-14 14" stroke="#1d1220" stroke-width="4.5" stroke-linecap="round"/>
+    </svg><span>Crosscheck</span></a><a class="t t3" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch the IRIS Factbook video"><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#ffe6df"/>
+     <rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
+     <g fill="#ffb8a6"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
+     <g fill="#ffb8a6"><rect x="66" y="176" width="32" height="76" rx="4"/><rect x="110" y="150" width="32" height="102" rx="4"/><rect x="198" y="164" width="32" height="88" rx="4"/><rect x="242" y="134" width="32" height="118" rx="4"/><rect x="286" y="158" width="32" height="94" rx="4"/></g><rect x="154" y="118" width="32" height="134" rx="4" fill="#2430a8"/>
+     <rect x="332" y="110" width="190" height="66" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="354" y="130" width="138" height="8" rx="4"/><rect x="354" y="148" width="92" height="8" rx="4"/></g>
+     <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    </svg><span>IRIS Factbook <em>In development</em></span></a><img src="deep.jpg" width="400" height="400" alt="Deep Talreja"></div>
  </div>
-</header>
-
+</div>
+<div class="proof"><dl class="in">
+ <div><dt>4</dt><dd>AI products in the IRIS family. Three started as my ideas, and one is in development.</dd></div>
+ <div><dt>16</dt><dd>countries in one web and app rollout. I was program lead for its app releases and phase 1 website go-lives.</dd></div>
+ <div><dt>30+</dt><dd>developers, designers and QA on the team I was program lead for.</dd></div>
+ <div><dt>IAAI-27</dt><dd>accepted our IRIS paper as a poster. I am the second of five authors.</dd></div>
+</dl></div></header>
 <main>
-<section class="band" id="work">
- <div class="in">
-  <h2>IRIS, four ways to get an answer</h2>
-  <p class="lead">Four AI tools for finding sourced answers, exploring university data, comparing documents and navigating dashboards. Each has a short public video.</p>
-  <div class="work">
-
-   <article>
+<section class="band" id="work"><div class="in">
+ <h2>IRIS, four ways to get an answer</h2>
+ <p class="lead">Each one has a short public video.</p>
+ <div class="work"><article>
     <figure><a class="pic" href="https://iris-ai.njit.edu/video/iris-chat" aria-label="Watch IRIS Chat video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: an answer whose lines are each tied to a source document">
      <rect width="560" height="330" fill="#ffb8a6"/>
      <g fill="#c3c8f7"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
@@ -206,9 +282,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
     <p>Cited answers over about 17,900 university documents, and an honest no when the sources do not hold the answer.</p>
     <p class="cap">In the video: an enrollment question answered with its source, then incognito mode.</p>
     <a class="vid" href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS Chat (24 sec)</a>
-   </article>
-
-   <article>
+   </article><article>
     <figure><a class="pic" href="https://iris-ai.njit.edu/video/iris-data" aria-label="Watch IRIS Data video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a question passes a check and becomes a chart">
      <rect width="560" height="330" fill="#c3c8f7"/>
      <rect x="44" y="50" width="222" height="58" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="66" y="68" width="150" height="8" rx="4"/><rect x="66" y="84" width="104" height="8" rx="4"/></g>
@@ -223,9 +297,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
     <p>People kept asking for department numbers, and our documents held only university totals. IRIS Data turns a plain-English question into checked SQL on a read-only database, and answers with a chart.</p>
     <p class="cap">In the video, on public US data: computer science earnings compared across New Jersey colleges.</p>
     <a class="vid" href="https://iris-ai.njit.edu/video/iris-data">Watch IRIS Data (22 sec)</a>
-   </article>
-
-   <article>
+   </article><article>
     <figure><a class="pic" href="https://iris-ai.njit.edu/video/crosscheck" aria-label="Watch Crosscheck video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: two documents compared, with matching lines joined and one conflict marked">
      <rect width="560" height="330" fill="#2430a8"/>
      <g fill="#0f1660"><rect x="66" y="54" width="168" height="236" rx="10"/><rect x="342" y="54" width="168" height="236" rx="10"/></g>
@@ -241,13 +313,11 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
     <p>Compare two contracts, handbooks or policies, claim by claim: where they agree, where they conflict, and what only one covers.</p>
     <p class="cap">In the video: a handbook PDF against its web page, and a late fee that does not match.</p>
     <a class="vid" href="https://iris-ai.njit.edu/video/crosscheck">Watch Crosscheck (21 sec)</a>
-   </article>
-
-   <article>
+   </article><article>
     <figure><a class="pic" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch Factbook video"><svg viewBox="0 0 560 330" role="img" aria-label="Drawing: a chat message moves the filters on a dashboard">
-     <rect width="560" height="330" fill="#ff6b4a"/>
+     <rect width="560" height="330" fill="#ffe6df"/>
      <rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
-     <g fill="#ffe6df"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
+     <g fill="#ffb8a6"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
      <g fill="#ffb8a6"><rect x="66" y="176" width="32" height="76" rx="4"/><rect x="110" y="150" width="32" height="102" rx="4"/><rect x="198" y="164" width="32" height="88" rx="4"/><rect x="242" y="134" width="32" height="118" rx="4"/><rect x="286" y="158" width="32" height="94" rx="4"/></g><rect x="154" y="118" width="32" height="134" rx="4" fill="#2430a8"/>
      <rect x="332" y="110" width="190" height="66" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="354" y="130" width="138" height="8" rx="4"/><rect x="354" y="148" width="92" height="8" rx="4"/></g>
      <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
@@ -256,58 +326,54 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
     <p>Dashboards whose filters move as you chat, so a question takes you to the chart that answers it.</p>
     <p class="cap">In the video: one question about part-time students opening the right chart.</p>
     <a class="vid" href="https://iris-ai.njit.edu/video/factbook">Watch Factbook (2 min 12 sec)</a>
-   </article>
-  </div>
-  <div class="case">
-   <h3>IRIS Data, from need to proof</h3>
-   <dl>
-    <div><dt>The need</dt><dd>People wanted department numbers that our documents could not give them.</dd></div>
-    <div><dt>My part</dt><dd>The idea and the product direction. AI agents wrote the code, and I directed and reviewed it.</dd></div>
-    <div><dt>What broke</dt><dd>Our guide and our test answers had the same two definitions swapped, so our own tests could not catch it. A count from another tool did.</dd></div>
-    <div><dt>The proof</dt><dd>All 32,578 rows were rechecked with no differences. We fixed the guide that day, and 15 of 15 retests passed.</dd></div>
-   </dl>
-  </div>
-  <div class="after">
+   </article></div>
+</div></section>
+<section class="band deep"><div class="in">
+ <h2>IRIS Data, from need to proof</h2>
+ <p class="lead">People wanted department numbers that our documents could not give them. The idea and the product direction were mine.</p>
+ <div class="big">
+  <div><b>32,578</b><p>source rows rechecked with no differences, when one count looked wrong.</p></div>
+  <div><b>Same day</b><p>We found two swapped definitions in our own guide and fixed it.</p></div>
+  <div><b>15 of 15</b><p>retests passed after the fix.</p></div>
+ </div>
+ <div class="steps">
+  <div><h3>What broke</h3><p>Our guide and our test answers had the same two definitions swapped, so our own tests could not catch it.</p></div>
+  <div><h3>How I caught it</h3><p>A count from another tool disagreed with ours, so I questioned our own source.</p></div>
+  <div><h3>What changed</h3><p>No definition goes in now without a cited source.</p></div>
+ </div>
+</div></section>
+<section class="band led"><div class="in two">
+ <div><h2>Before AI, I led launches in a 16-country rollout</h2>
+  <p>I was program lead for a 30+ person team shipping app releases and the first phase of website go-lives. I pushed for written approval and a stated rollback time in every deployment plan.</p></div>
+ <blockquote>“Even during the most intense moments, Deep knew how to release the pressure with well thought out explanations and business oriented solutions.”
+    <footer><strong>Heather Crofts</strong>, client director on my Accenture project, in a public 2022 recommendation</footer></blockquote>
+</div></section>
+<section class="band how" id="how"><div class="in">
+ <h2>How I work</h2>
+ <div class="story"><h3>Start from what people struggle with</h3><p>At ServiceHub AI we believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly. Homeowners were the least willing to pay, so we moved our target to property teams.</p></div><div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model in October 2026, we set the pass rule: no more than 3 points worse on key facts. Then we asked each model the same 47 test questions, five times each. The new model passed. For the answer-writing step alone, it was faster on 40 of the 47, with a median of 2.3 seconds against 3.6. On seven questions where our sources lacked all or part of the answer, it said so in 34 of 35 tries, against 21 for the old model. This was an offline test, not live traffic.</p></div><div class="story"><h3>Treat privacy as a product feature</h3><p>IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p></div>
+ <div class="ask"><div><h3>Ask me the hard questions</h3><p class="lead">Real decisions, including the ones that went wrong.</p></div>
+ <div class="card">
+    <div class="chat">
+     <div class="q" id="q">Have you reversed a decision?</div>
+     <div class="a" id="a" aria-live="polite">
+      <b>Yes, our team did, after 26 minutes.</b>
+      <p>A test said a teammate’s component made answers worse, so our team agreed to switch it off in production. I asked for a like-for-like rerun. The first test had wrongly counted rerouted questions as failures, so we switched it back on.</p>
+     </div>
+     <div class="src" id="s"><svg viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="10" fill="#2430a8"/><path d="M5.5 10.4l3 3 6-6.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg><span id="st">Checked against: 529 questions, each run three times, August 2026</span></div>
+    </div>
+    <div class="asks" id="asks" role="group" aria-label="Pick a question"></div>
+    <p class="note">These are saved answers. No AI is running on this page.</p>
+   </div></div>
+</div></section>
+<section class="band"><div class="in">
+ <h2>Who did what on IRIS</h2>
+ <div class="after">
    <div><h3>What was mine</h3><p>I am the product owner and research lead. I set the product direction, the architecture and the evaluation, and I coordinated releases. IRIS Data, Crosscheck and Factbook started as my ideas.</p></div>
    <div><h3>What was shared</h3><p>We are a team of five. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions.</p></div>
    <div><h3>What AI did</h3><p>AI coding agents wrote nearly all of the code. I directed and reviewed it, under rules I set: verify it live before calling it done, and reach production only through a dated release and a sign-off.</p></div>
   </div>
-  <p class="paper"><strong>Code:</strong> It belongs to the university and is private. The product videos are public.</p>
-  <p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p>
-  <p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p>
- </div>
-</section>
-
-<section class="band how" id="how">
- <div class="in">
-  <h2>How I work</h2>
-  <div class="story"><h3>Start from what people struggle with</h3><p>At ServiceHub AI we believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly. Homeowners were the least willing to pay, so we moved our target to property teams.</p></div>
-  <div class="story"><h3>Write the pass rule before the test</h3><p>Before switching the answer model in October 2026, we set the pass rule: no more than 3 points worse on key facts. Then we asked each model the same 47 test questions, five times each. The new model passed. For the answer-writing step alone, it was faster on 40 of the 47, with a median of 2.3 seconds against 3.6. On seven questions where our sources lacked all or part of the answer, it said so in 34 of 35 tries, against 21 for the old model. This was an offline test, not live traffic.</p></div>
-  <div class="story"><h3>Treat privacy as a product feature</h3><p>IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p></div>
- </div>
-</section>
-
-<section class="band" id="background">
- <div class="in past">
-  <div>
-   <img class="face" src="deep.jpg" width="400" height="400" alt="Deep Talreja">
-   <blockquote>“Even during the most intense moments, Deep knew how to release the pressure with well thought out explanations and business oriented solutions.”
-    <footer><strong>Heather Crofts</strong>, client director on my Accenture project, in a public 2022 recommendation</footer></blockquote>
-  </div>
-  <div>
-   <h2>Background</h2>
-   <ol class="jobs">
-    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span></li>
-    <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span></li>
-    <li><h3>MS, Computer Science, New Jersey Institute of Technology</h3><span>January 2025 to December 2026 (expected)</span></li>
-    <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024. Joined as System Analyst II, Program Manager from July 2023</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and phase 1 website go-lives in a 16-country rollout.</p></li>
-    <li><h3>Owner, Sweet Secret, a cake shop in Mumbai</h3><span>October 2020 to April 2023, alongside my job</span><p>It never became profitable, and it taught me how hard revenue is to earn.</p></li>
-    <li><h3>Application Development Senior Analyst, Accenture</h3><span>October 2017 to March 2022, joined as Associate</span><p>Production support for five retail and wholesale applications, and the client’s contact for incidents and change.</p></li>
-   </ol>
-  </div>
- </div>
-</section>
-
+ <p class="paper"><strong>Code:</strong> It belongs to the university and is private. The product videos are public.</p><p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p><p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p>
+</div></section>
 <section class="band next" id="next">
  <div class="in">
   <div>
@@ -321,26 +387,31 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
   </svg>
  </div>
 </section>
+<section class="band" id="background"><div class="in past"><h2>Background</h2><ol class="jobs">
+    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span></li>
+    <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span></li>
+    <li><h3>MS, Computer Science, New Jersey Institute of Technology</h3><span>January 2025 to December 2026 (expected)</span></li>
+    <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024. Joined as System Analyst II, Program Manager from July 2023</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and phase 1 website go-lives in a 16-country rollout.</p></li>
+    <li><h3>Owner, Sweet Secret, a cake shop in Mumbai</h3><span>October 2020 to April 2023, alongside my job</span><p>It never became profitable, and it taught me how hard revenue is to earn.</p></li>
+    <li><h3>Application Development Senior Analyst, Accenture</h3><span>October 2017 to March 2022, joined as Associate</span><p>Production support for five retail and wholesale applications, and the client’s contact for incidents and change.</p></li>
+   </ol></div></section>
 </main>
-
 <footer class="band end" id="contact">
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
-  <p class="ver">Version 1.6, updated December 24, 2026</p>
+  <p class="ver">Version 2.0, updated December 25, 2026</p>
  </div>
 </footer>
-
 <script>
 {
  const yes='<circle cx="10" cy="10" r="10" fill="#2430a8"/><path d="M5.5 10.4l3 3 6-6.6" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>';
  const no='<circle cx="10" cy="10" r="10" fill="#e2492a"/><path d="M5.5 10h9" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>';
  const $=id=>document.getElementById(id);
  const list=[
-  {q:'When were you wrong?',b:$('a').querySelector('b').textContent,p:$('a').querySelector('p').textContent,s:$('st').textContent},
-  {q:'Have you reversed a decision?',b:'Yes, our team did, after 26 minutes.',p:'A test said a teammate’s component made answers worse, so our team agreed to switch it off in production. I asked for a like-for-like rerun. The first test had wrongly counted rerouted questions as failures, so we switched it back on.',s:'Checked against: 529 questions, each run three times, August 2026'},
-  {q:'Have you led real launches?',b:'Yes, in a 16-country rollout.',p:'Before NJIT I was program lead for a 30+ person team shipping app releases and the first phase of website go-lives. I pushed for written approval and a stated rollback time in every deployment plan.',s:'Role: Program Manager, Clover Bay Technologies'},
-  {q:'Can I read the code?',b:'No. It belongs to the university and is private.',p:'I would rather say that than show you something that looks like it. The product videos further down are public.',s:'Not available here, so this answer is a no',n:1}
+  {q:'Have you reversed a decision?',b:$('a').querySelector('b').textContent,p:$('a').querySelector('p').textContent,s:$('st').textContent},
+  {q:'When were you wrong?',b:'Our data guide had two definitions swapped.',p:'An IRIS Data count disagreed with another tool’s, so I questioned our own source. All 32,578 rows matched it. The guide that explained those rows was the part that was wrong. We fixed it the same day, and no definition goes in now without a cited source.',s:'Checked against: every row in the source file, October 2026'},
+  {q:'Can I read the code?',b:'No. It belongs to the university and is private.',p:'I would rather say that than show you something that looks like it. The product videos above are public.',s:'Not available here, so this answer is a no',n:1}
  ];
  const box=$('asks'),a=$('a');
  list.forEach((x,i)=>{
