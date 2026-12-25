@@ -3,20 +3,20 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="version" content="2.1">
-<title>Deep Talreja | AI Product Engineer</title>
-<meta name="description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta name="version" content="2.2">
+<title>Deep Talreja | AI Product Engineer, Product Management</title>
+<meta name="description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
 <link rel="canonical" href="https://deeptalreja.me/">
-<meta property="og:title" content="Deep Talreja | AI Product Engineer">
-<meta property="og:description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta property="og:title" content="Deep Talreja | AI Product Engineer, Product Management">
+<meta property="og:description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
 <meta property="og:url" content="https://deeptalreja.me/">
 <meta property="og:image" content="https://deeptalreja.me/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Deep Talreja, AI Product Engineer. I build AI products and get them live.">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Deep Talreja | AI Product Engineer">
-<meta name="twitter:description" content="I build AI products and get them live. Explore IRIS, my work in AI product engineering, and public product demos.">
+<meta name="twitter:title" content="Deep Talreja | AI Product Engineer, Product Management">
+<meta name="twitter:description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
 <meta name="twitter:image" content="https://deeptalreja.me/og.png">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#ff6b4a">
@@ -234,19 +234,39 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 @media(max-width:900px){.rg,.trio{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:640px){.think li{grid-template-columns:minmax(0,1fr)}.sc .two2{gap:9px}.sc .box{padding:12px;min-height:138px}.sc .code code{font-size:12.5px}.sc .cmp{grid-template-columns:1fr 1fr;gap:7px;font-size:15px}.sc .cmp b:nth-child(2){grid-column:auto}.sc .cmp em{grid-column:1/3;justify-self:center;margin-bottom:5px}}
 @media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.sc .bars i{animation:grow linear both;animation-timeline:view();animation-range:entry 10% cover 35%}@keyframes grow{from{transform:scaleY(.12)}to{transform:none}}}}
+
+.hero h1{font-size:clamp(45px,5.7vw,82px);margin-top:10px}.hero .say.pm{font-weight:700;font-size:clamp(19px,1.5vw,22px);line-height:1.3;max-width:44ch;margin-top:18px}.hero .say.pm+.say{font-weight:400;margin-top:10px;max-width:50ch;font-size:17px;line-height:1.45}.hero .say.pm+.say+.say{font-weight:600;margin-top:10px}
+.cap1{text-transform:capitalize}.wide+.cap1{text-transform:none}
+.pr{background:var(--blue);color:#fff}
+.prh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(24px,5vw,72px);align-items:center}
+.prh h3{font-size:clamp(42px,5.4vw,76px);font-weight:800;letter-spacing:-.05em;line-height:.96}.prh .line{max-width:48ch}
+.cards{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cards li{background:#fff;color:var(--ink);border-radius:20px;padding:22px 24px 24px;display:grid;grid-template-rows:auto auto auto 1fr;grid-row:auto}
+.cards h4{margin:0;font-size:17px;font-weight:600;line-height:1.3;color:var(--blue)}
+.yes2{font-size:clamp(22px,1.9vw,26px);font-weight:800;letter-spacing:-.025em;line-height:1.14;margin-top:8px}
+.not{margin-top:12px;font-size:16px;line-height:1.35}.not span{font-weight:700}
+.why{margin-top:14px;padding-top:14px;border-top:1.5px solid var(--line);font-size:16px;line-height:1.45}
+.lim{margin-top:24px;max-width:80ch}
+.sub{font-size:clamp(28px,3.2vw,40px);font-weight:800;letter-spacing:-.03em}
+.story1{margin-top:26px}.where{display:block;margin-top:8px;font-size:15px;font-weight:700}
+.story1{background:var(--blush);color:var(--ink)}.where{color:var(--blue)}
+@media(min-width:901px) and (max-height:800px){.hero .pm{font-size:18px;margin-top:12px}.hero .say.pm+.say{font-size:16px;margin-top:8px}.hero .say.pm+.say+.say{font-size:17px;margin-top:8px}}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr)}.prh{display:block;position:relative}.prh svg{position:absolute;right:0;top:0;width:104px}.wide{display:none}.wide+.cap1{text-transform:capitalize}.hero .say.pm{margin-top:14px}.hero h1{font-size:45px}}
 </style>
 </head>
 <body>
 <div class="bar"><div class="in"><nav class="nav" aria-label="Main">
  <a class="me" href="#top">Deep Talreja</a>
- <div><a href="#work">Work</a><a href="#think">How I think</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
+ <div><a href="#work">Work</a><a href="#decisions"><span class="wide">Product&nbsp;</span><span class="cap1">decisions</span></a><a href="#background">Background</a><a href="#contact">Contact</a></div>
 </nav></div></div>
 <header class="band top" id="top"><div class="in">
  <div class="hero">
   <div>
    <p class="who">Deep Talreja, AI Product Engineer</p>
    <h1>I build AI products and get them live.</h1>
-   <p class="say">Primary developer and architect of IRIS, a family of AI products at New Jersey Institute of Technology, built with a team of five and AI coding agents.</p>
+   <p class="say pm">Product management and engineering: who it is for, what comes first, and when it is ready to ship.</p>
+   <p class="say">Product owner, primary developer and architect of IRIS, a family of AI products at New Jersey Institute of Technology, built with a team of five and AI coding agents.</p>
    <p class="say">In Seattle, WA. <span style="display:inline-block">Available from February 1, 2027.</span></p>
    <div class="go"><a href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS in 24 seconds</a><a href="mailto:deeptalreja77@gmail.com">Email me</a><a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a></div>
   </div>
@@ -291,7 +311,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 <div class="proof"><dl class="in">
  <div><dt>4</dt><dd>AI products in the IRIS family. Three started as my ideas, and one is in development.</dd></div>
  <div><dt>16</dt><dd>countries in one web and app rollout. I was program lead for its app releases and phase 1 website go-lives.</dd></div>
- <div><dt>30+</dt><dd>developers, designers and QA on the team I was program lead for.</dd></div>
+ <div><dt>30+</dt><dd>developers, designers and QA on the team I was program lead for, as a Program Manager.</dd></div>
  <div><dt>IAAI-27</dt><dd>a conference on applied AI, accepted our IRIS paper as a poster. I am the second of five authors.</dd></div>
 </dl></div></header>
 <main>
@@ -304,7 +324,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
 <article class="room" id="data" style="background:#2430a8;color:#fff;--p:#fff;--i:#1d1220;--a:#2430a8;--l:#e9ebff"><div class="in rg">
  <div><h3>IRIS Data</h3><p class="line">Ask in plain English, get a checked chart.</p><a class="vid" href="https://iris-ai.njit.edu/video/iris-data">Watch IRIS Data (22 sec)</a><p class="cap">In the video: computer science earnings compared across New Jersey colleges, on public US data.</p></div>
  <div class="sc" aria-hidden="true"><p class="me">Which majors grew the most?</p><div class="two2"><div class="box code"><code>SELECT major,<br>&nbsp; COUNT(*)<br>FROM enrollment<br>GROUP BY major</code><span class="ok">Checked, read-only</span></div><div class="box"><div class="bars"><i style="height:38%"></i><i style="height:54%"></i><i style="height:92%" class=hot></i><i style="height:66%"></i><i style="height:47%"></i></div></div></div></div>
- <dl class="trio"><div><dt>The need</dt><dd>People kept asking for department numbers, and our documents held only university totals. Now a plain question becomes checked SQL on a read-only database.</dd></div><div><dt>My part</dt><dd>The idea and the product direction were mine.</dd></div><div><dt>What you get</dt><dd>A chart, with the checked SQL behind it. When one count looked wrong, I questioned our own source. <a href="#think">Read that story</a>.</dd></div></dl>
+ <dl class="trio"><div><dt>The need</dt><dd>People kept asking for department numbers, and our documents held only university totals. Now a plain question becomes checked SQL on a read-only database.</dd></div><div><dt>My part</dt><dd>The idea and the product direction were mine.</dd></div><div><dt>What you get</dt><dd>A chart, with the checked SQL behind it. When one count looked wrong, I questioned our own source. <a href="#doubt">Read that story</a>.</dd></div></dl>
 </div></article>
 <article class="room" id="crosscheck" style="background:#c3c8f7;color:#1d1220;--p:#fff;--i:#1d1220;--a:#c23415;--l:#e9ebff"><div class="in rg">
  <div><h3>Crosscheck</h3><p class="line">Two documents, compared claim by claim.</p><a class="vid" href="https://iris-ai.njit.edu/video/crosscheck">Watch Crosscheck (21 sec)</a><p class="cap">In the video: a handbook PDF against its web page, and a late fee that does not match.</p></div>
@@ -317,8 +337,16 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <dl class="trio"><div><dt>The need</dt><dd>A question should take you to the chart that answers it.</dd></div><div><dt>My part</dt><dd>It started as my idea, and I set the product direction.</dd></div><div><dt>What you get</dt><dd>You type a question, and the filters move to the right chart.</dd></div></dl>
 </div></article>
 </section>
-<section class="band" id="think"><div class="in"><h2>How I think</h2><p class="lead">Seven real decisions, including the ones where we were wrong.</p><article class="story1"><h3>Doubt your own source</h3><p class="lead">An IRIS Data count disagreed with another tool’s, while all of our own tests passed. I questioned our own source.</p>
-<div class="big"><div><b>32,578</b><p>rows rechecked. Every one was right, so the error was somewhere else.</p></div><div><b>2</b><p>definitions were swapped in our own guide. Our test answers had the same swap, so our tests could not catch it.</p></div><div><b>15 of 15</b><p>retests passed after we fixed it, the same day. No definition goes in now without a cited source.</p></div></div></article><ol class="think"><li><div><h3>Listen first</h3><span>IRIS Data</span></div><p>People kept asking our chatbot for department numbers. Its documents held only university totals.</p><p class="did"><small>What I chose</small>Build a product for numbers</p><p>That gap became IRIS Data.</p></li><li><div><h3>Let the evidence win</h3><span>ServiceHub AI</span></div><p>We believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly.</p><p class="did"><small>What we chose</small>Drop the belief and move the target</p><p>Homeowners were the least willing to pay, so we moved to property teams.</p></li><li><div><h3>Set the bar before the test</h3><span>IRIS Chat</span></div><p>We were choosing a new answer model.</p><p class="did"><small>What we chose</small>Write the pass rule first</p><p>The rule: lose more than 3 points on key facts, and it fails. It passed on 47 questions, asked five times each, and its median writing time was 2.3 seconds against 3.6. Offline test.</p></li><li><div><h3>Test the test</h3><span>IRIS Chat</span></div><p>A test said a teammate’s live component made answers worse, and our team switched it off.</p><p class="did"><small>What I did</small>Ask for a fair rerun</p><p>The first test had wrongly counted rerouted questions as failures. The component was back on after 26 minutes.</p></li><li><div><h3>Choose who comes first</h3><span>PRISM, in progress</span></div><p>PRISM could serve everyone who needs US college data.</p><p class="did"><small>What I chose</small>College staff first, then deans, then students</p><p>I work inside a university, so I know the first group first-hand. They shape version one.</p></li><li><div><h3>Plan the way back</h3><span>Program lead, 16-country rollout</span></div><p>A 16-country rollout was shipping apps and websites.</p><p class="did"><small>What I pushed for</small>Written approval and a rollback time</p><p>I pushed for both in every deployment plan.</p></li></ol></div></section>
+<section id="decisions"><div class="band enter"><div class="in"><h2>Product decisions</h2><p class="lead">What I chose, what I turned down, and why, including when we were wrong.</p><article class="story1" id="doubt"><h3>Doubt your own source</h3><span class="where">Product owner, IRIS Data</span><p class="lead">An IRIS Data count disagreed with another tool’s, while all of our own tests passed. I questioned our own source.</p>
+<div class="big"><div><b>32,578</b><p>rows rechecked. Every one was right, so the error was somewhere else.</p></div><div><b>2</b><p>definitions were swapped in our own guide. Our test answers had the same swap, so our tests could not catch it.</p></div><div><b>15 of 15</b><p>retests passed after we fixed it, the same day. No definition goes in now without a cited source.</p></div></div></article></div></div>
+<div class="band pr"><div class="in"><div class="prh"><div><h3>PRISM</h3><p class="line">My own product, in private preview. When it opens, anyone can ask about US colleges and see the source with every answer.</p></div><svg viewBox="0 0 620 320" role="img" aria-label="Drawing: one line enters a prism and leaves as several coloured lines">
+   <path d="M0 214L262 160" stroke="#fff" stroke-width="9"/>
+   <g><path d="M344 140L620 62V100L350 152Z" fill="#ff6b4a"/><path d="M350 152L620 100V138L356 164Z" fill="#ffb8a6"/><path d="M356 164L620 138V178L362 176Z" fill="#fff"/><path d="M362 176L620 178V220L368 188Z" fill="#c3c8f7"/><path d="M368 188L620 220V266L374 200Z" fill="#7d88ee"/></g>
+   <path d="M306 42L424 262H188Z" fill="#141c74"/><path d="M306 42L424 262L330 236Z" fill="#0d1355"/><path d="M306 42L330 236L188 262Z" fill="#3a47c9"/><path d="M306 42L188 262" stroke="#c3c8f7" stroke-width="4" stroke-linecap="round"/>
+  </svg></div>
+<ol class="cards"><li><h4>Who is it for first?</h4><p class="yes2">College staff, then deans, then students</p><p class="not"><span>Instead of</span> staff only, my AI assistant’s suggestion</p><p class="why">When someone asks staff for data, they can point them to PRISM. Deans can explore for themselves. For students, the data is public but tedious to reach.</p></li><li><h4>What goes in version one?</h4><p class="yes2">Use cases first, then the build</p><p class="not"><span>Instead of</span> building straight from a plan</p><p class="why">I started from people I already work with. That gave 17 use cases. Nine are planned for version one; rankings and custom charts wait.</p></li><li><h4>One tool or three?</h4><p class="yes2">One question box that works out what you need</p><p class="not"><span>Instead of</span> separate tools for documents, data and dashboards</p><p class="why">You ask in your own words, and PRISM does the sorting.</p></li><li><h4>Which data first?</h4><p class="yes2">Ten years of official US college data</p><p class="not"><span>Instead of</span> program earnings, or made-up sample data</p><p class="why">I started with the data I know best: IPEDS, the yearly federal survey of colleges.</p></li><li><h4>Can I trust the numbers?</h4><p class="yes2">Check them against the official rates</p><p class="not"><span>Instead of</span> accepting an AI report that said “confirmed”</p><p class="why">I had that report challenged, and nine statements in it were wrong. Now all 21,281 graduation rates that can be compared for 2021 to 2024 match.</p></li><li><h4>How will I know what to build next?</h4><p class="yes2">Learn from the questions people ask</p><p class="not"><span>Instead of</span> a feedback form</p><p class="why">A dean cannot ask for data they do not know exists. What people ask will show which dashboards are missing.</p></li></ol>
+<p class="lim"><b>Limits I set:</b> free tools only. Calculations run in the visitor’s browser for now, and a server comes only if it is needed.</p></div></div>
+<div class="band"><div class="in"><h3 class="sub">More decisions, on IRIS and before it</h3><ol class="think"><li><div><h3>Let the evidence win</h3><span>Co-founder, ServiceHub AI</span></div><p>We believed trust was the hard part. In 20+ customer interviews it rarely came up, and coordination came up constantly.</p><p class="did"><small>What we chose</small>Drop the belief and move the target</p><p>Homeowners were the least willing to pay, so we moved to property teams.</p></li><li><div><h3>Set the bar before the test</h3><span>Product owner, IRIS Chat</span></div><p>We were choosing a new answer model.</p><p class="did"><small>What we chose</small>Write the pass rule first</p><p>The rule: lose more than 3 points on key facts, and it fails. It passed on 47 questions, asked five times each, and its median writing time was 2.3 seconds against 3.6. Offline test.</p></li><li><div><h3>Test the test</h3><span>Product owner, IRIS Chat</span></div><p>A test said a teammate’s live component made answers worse, and our team switched it off.</p><p class="did"><small>What I did</small>Ask for a fair rerun</p><p>The first test had wrongly counted rerouted questions as failures. The component was back on after 26 minutes.</p></li><li><div><h3>Watch a real user</h3><span>Clover Bay, wholesale marketplace</span></div><p>We had recordings of how buyers moved through the site.</p><p class="did"><small>What I did</small>Watch one new buyer’s visit</p><p>I listed eight places where the site failed them.</p></li><li><div><h3>Protect what is already live</h3><span>Program lead, 16-country rollout</span></div><p>The US website release shared code with the UK and Ireland.</p><p class="did"><small>What I chose</small>Hold it until all three were tested</p><p>A change for one country must not break another. I also pushed for written approval and a rollback time in every deployment plan.</p></li></ol></div></div></section>
 <section class="band led"><div class="in">
  <blockquote>“Even during the most intense moments, Deep knew how to release the pressure with well thought out explanations and business oriented solutions.”
     <footer><strong>Heather Crofts</strong>, client director on my Accenture project, in a public 2022 recommendation</footer></blockquote>
@@ -332,21 +360,8 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
   </div>
  <p class="paper"><strong>Code:</strong> It belongs to the university and is private. The product videos are public.</p><p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p><p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p><p class="paper"><strong>Privacy:</strong> IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p>
 </div></section>
-<section class="band next" id="next">
- <div class="in">
-  <div>
-   <h2>Now building PRISM</h2>
-   <p>A personal project: a public chat for US college data that shows the source with every answer. In progress, and nothing is live yet.</p>
-  </div>
-  <svg viewBox="0 0 620 320" role="img" aria-label="Drawing: one line enters a prism and leaves as several coloured lines">
-   <path d="M0 214L262 160" stroke="#fff" stroke-width="9"/>
-   <g><path d="M344 140L620 62V100L350 152Z" fill="#ff6b4a"/><path d="M350 152L620 100V138L356 164Z" fill="#ffb8a6"/><path d="M356 164L620 138V178L362 176Z" fill="#fff"/><path d="M362 176L620 178V220L368 188Z" fill="#c3c8f7"/><path d="M368 188L620 220V266L374 200Z" fill="#7d88ee"/></g>
-   <path d="M306 42L424 262H188Z" fill="#141c74"/><path d="M306 42L424 262L330 236Z" fill="#0d1355"/><path d="M306 42L330 236L188 262Z" fill="#3a47c9"/><path d="M306 42L188 262" stroke="#c3c8f7" stroke-width="4" stroke-linecap="round"/>
-  </svg>
- </div>
-</section>
 <section class="band" id="background"><div class="in past"><h2>Background</h2><ol class="jobs">
-    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span></li>
+    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span><p>Product owner of IRIS: product direction, architecture, evaluation and releases.</p></li>
     <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span></li>
     <li><h3>MS, Computer Science, New Jersey Institute of Technology</h3><span>January 2025 to December 2026 (expected)</span></li>
     <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024. Joined as System Analyst II, Program Manager from July 2023</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and phase 1 website go-lives in a 16-country rollout.</p></li>
@@ -358,7 +373,7 @@ blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
  <div class="in">
   <h2>Building an AI product people need to trust? Let’s talk.</h2>
   <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
-  <p class="ver">Version 2.1, updated December 25, 2026</p>
+  <p class="ver">Version 2.2, updated December 25, 2026</p>
  </div>
 </footer>
 </body>
