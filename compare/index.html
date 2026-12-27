@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Compare three versions</title>
+<style>
+  html, body { height: 100%; margin: 0; }
+  body { display: flex; flex-direction: column; font: 15px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; background: #111; }
+  nav { display: flex; gap: 6px; padding: 8px; background: #111; flex-wrap: wrap; align-items: center; }
+  nav button { flex: 1 1 auto; min-height: 44px; padding: 8px 14px; border: 1px solid #444; border-radius: 8px; background: #1d1d1d; color: #ddd; font: inherit; cursor: pointer; }
+  nav button[aria-selected="true"] { background: #fff; color: #111; border-color: #fff; font-weight: 600; }
+  nav button:focus-visible { outline: 3px solid #6aa9ff; outline-offset: 2px; }
+  nav a { color: #9cc4ff; padding: 8px; white-space: nowrap; }
+  iframe { flex: 1; width: 100%; border: 0; background: #fff; }
+</style>
+</head>
+<body>
+<nav role="tablist" aria-label="Site versions">
+  <button role="tab" id="t0" aria-selected="true" data-src="/">1. Current site</button>
+  <button role="tab" id="t1" aria-selected="false" data-src="astra-1/">2. Astra version 1</button>
+  <button role="tab" id="t2" aria-selected="false" data-src="astra-2/">3. Astra version 2</button>
+  <a id="open" href="/" target="_blank" rel="noopener">Open alone</a>
+</nav>
+<iframe id="view" src="/" title="Current site"></iframe>
+<script>
+  const tabs = [...document.querySelectorAll('[role=tab]')], view = document.getElementById('view'), open = document.getElementById('open');
+  function show(i, push) {
+    tabs.forEach((t, n) => t.setAttribute('aria-selected', n === i ? 'true' : 'false'));
+    view.src = tabs[i].dataset.src; view.title = tabs[i].textContent; open.href = tabs[i].dataset.src;
+    if (push) history.replaceState(null, '', '#' + (i + 1));
+  }
+  tabs.forEach((t, i) => t.addEventListener('click', () => show(i, true)));
+  function fromHash() { const n = parseInt(location.hash.slice(1), 10); if (n >= 1 && n <= 3) show(n - 1, false); }
+  addEventListener('hashchange', fromHash); fromHash();
+</script>
+</body>
+</html>
