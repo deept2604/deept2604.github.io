@@ -71,7 +71,7 @@ option{background:var(--night);color:var(--paper)}
 .projects{display:grid;grid-template-columns:1fr 1fr;gap:28px}
 article{border-radius:19px;position:relative;background:#221e35;overflow:hidden;border:1px solid #ffffff15;transition:border-color .25s}
 .cover{position:relative;display:grid;place-items:center;aspect-ratio:2.2;overflow:hidden;background:linear-gradient(140deg,#dac5ff,#a687e7)}
-#lyca .cover{background:linear-gradient(145deg,#ffdfb4,#ff907d)}
+#rollout .cover{background:linear-gradient(145deg,#ffdfb4,#ff907d)}
 #service .cover{background:linear-gradient(145deg,#c9f3dc,#6bc5be)}
 #orders .cover{background:linear-gradient(145deg,#b7dffc,#8a9cf2)}
 .cover:before{content:"";position:absolute;inset:0;background-image:linear-gradient(#fff3 1px,transparent 1px),linear-gradient(90deg,#fff3 1px,transparent 1px);background-size:7% 15.4%;mask-image:linear-gradient(150deg,#0008,#000,#0006)}

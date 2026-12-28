@@ -18,7 +18,7 @@ document.addEventListener('keydown', event => {
 
 const clock = document.querySelector('time');
 const localTime = new Intl.DateTimeFormat('en-US', {
-  hour: 'numeric', minute: '2-digit', timeZone: 'America/New_York', timeZoneName: 'short'
+  hour: 'numeric', minute: '2-digit', timeZone: 'America/Los_Angeles', timeZoneName: 'short'
 });
 function showTime() {
   const now = new Date();
@@ -35,7 +35,7 @@ const selection = document.querySelector('.selection');
 const share = document.querySelector('#share');
 const focusByRole = {
   pm: 'Product management · How customer interviews, evaluation data and order failures shaped my decisions.',
-  tpm: 'Program management · How I coordinated a 30+ person team across a two-week launch.',
+  tpm: 'Program management · How I kept a 16-country rollout safe as program lead for a 30+ person team.',
   fde: 'Forward deployed engineering · Moving from a client problem to a working deployment and measuring the result.',
   gtm: 'GTM engineering · How I narrowed a customer segment and used behavioral data to find friction.',
   pe: 'Product engineering · How I tracked the quality of AI answers and the success of customer orders.'
