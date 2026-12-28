@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
-<title>Compare three versions</title>
+<title>Compare five versions</title>
 <style>
   html, body { height: 100%; margin: 0; }
   body { display: flex; flex-direction: column; font: 15px/1.3 system-ui, -apple-system, "Segoe UI", sans-serif; background: #111; }
@@ -21,6 +21,8 @@
   <button role="tab" id="t0" aria-selected="true" data-src="/">1. Current site</button>
   <button role="tab" id="t1" aria-selected="false" data-src="astra-1/">2. Astra version 1</button>
   <button role="tab" id="t2" aria-selected="false" data-src="astra-2/">3. Astra version 2</button>
+  <button role="tab" id="t3" aria-selected="false" data-src="astra-3/">4. The Swapped Pair</button>
+  <button role="tab" id="t4" aria-selected="false" data-src="astra-4/">5. The Off Switch</button>
   <a id="open" href="/" target="_blank" rel="noopener">Open alone</a>
 </nav>
 <iframe id="view" src="/" title="Current site"></iframe>
@@ -32,7 +34,7 @@
     if (push) history.replaceState(null, '', '#' + (i + 1));
   }
   tabs.forEach((t, i) => t.addEventListener('click', () => show(i, true)));
-  function fromHash() { const n = parseInt(location.hash.slice(1), 10); if (n >= 1 && n <= 3) show(n - 1, false); }
+  function fromHash() { const n = parseInt(location.hash.slice(1), 10); if (n >= 1 && n <= tabs.length) show(n - 1, false); }
   addEventListener('hashchange', fromHash); fromHash();
 </script>
 </body>

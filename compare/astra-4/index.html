@@ -1,0 +1,256 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0038c8">
+  <meta name="description" content="Deep Talreja, AI Product Engineer in Seattle. See the decisions behind IRIS at NJIT, a rollout across 16 countries and the customer interviews that changed our market.">
+  <title>Deep Talreja | AI Product Engineer in Seattle</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="story.js"></script>
+</head>
+<body id="top">
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="arrow" viewBox="0 0 24 24"><path d="M2 12h19m-8-8 8 8-8 8"/></symbol>
+  <symbol id="out" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M5 3Q5 1 7 2L22 11Q23 12 22 13L7 22Q5 23 5 21Z" fill="currentColor" stroke="none"/></symbol>
+  <symbol id="plus" viewBox="0 0 24 24"><path d="M3 12h18M12 3v18"/></symbol>
+  <symbol id="location" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></symbol>
+</svg>
+<a class="skip" href="#story">Skip to main content</a>
+<div class="blue panel">
+  <header class="wrap">
+    <div class="identity">
+      <img width="400" height="400" alt="" src="assets/deep.jpg">
+      <div><h1>Deep Talreja</h1><p>AI Product Engineer</p></div>
+    </div>
+    <div class="availability">
+      <span><svg aria-hidden="true"><use href="#location"/></svg>Seattle, WA</span>
+      <span>Available February 1, 2027</span>
+    </div>
+    <nav aria-label="Main">
+      <a class="wide" href="#work">IRIS</a>
+      <a class="wide" href="#decisions">Decisions</a>
+      <a class="wide" href="#experience">Experience</a>
+      <a href="https://www.linkedin.com/in/deep-talreja">LinkedIn<svg aria-hidden="true"><use href="#out"/></svg></a>
+      <a class="email" href="mailto:deeptalreja77@gmail.com">Email me</a>
+    </nav>
+  </header>
+  <section class="stage wrap" id="story" aria-label="The IRIS Chat release decision" tabindex="-1">
+    <div class="scenes" aria-live="polite" aria-atomic="true">
+      <article class="opening" data-next="See how I fixed it" data-state="Follow-ups were off">
+        <h2>I switched off<br> a live AI<br class="desktop"> feature.</h2>
+        <p>At NJIT, IRIS Chat could pick the wrong source for a follow-up. I turned follow-ups back on after a fix and a live test.</p>
+      </article>
+      <article data-next="See the fix" data-state="Why I switched it off" data-tape="Missing topic" class="fault">
+        <h2>What did<br> <em>2021</em> mean?</h2>
+        <p><strong>Made-up example.</strong> Ask about fall 2024 enrollment, then type <em>2021?</em> IRIS could search for the year alone and pick the wrong source.</p>
+      </article>
+      <article data-next="Next fault" data-state="The first fix" data-tape="Topic restored">
+        <h2>I put the<br> topic back.</h2>
+        <p>My AI assistant suggested fixing only short follow-ups. I asked about longer ones, then chose its next idea: fill in any missing topic, for one extra model call each.</p>
+      </article>
+      <article data-next="See the retest" data-state="The second fault" data-tape="Extra filters" class="fault">
+        <h2>Too much<br> <em>context.</em></h2>
+        <p>IRIS added details nobody asked for. I kept earlier answers for context but told the model never to take filters from them.</p>
+      </article>
+      <article data-next="Replay the story" data-state="Back on after testing">
+        <h2>I turned it<br> back on.</h2>
+        <p>In a small test, short follow-ups found the right source in 18 of 18 runs, up from 10. I tried the fix live before restoring follow-ups.</p>
+      </article>
+    </div>
+    <div class="actions" hidden>
+      <button type="button" class="advance"><span>See how I fixed it</span><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+      <button type="button" class="previous" aria-label="Previous part of the story" disabled><svg aria-hidden="true"><use href="#arrow"/></svg></button>
+    </div>
+    <div class="machine">
+      <button type="button" class="rocker" disabled aria-label="Play the IRIS Chat decision story" aria-describedby="story-caption">
+        <img class="off" src="assets/off.webp" width="800" height="1280" alt="" fetchpriority="high">
+        <img class="on" src="assets/on.webp" width="800" height="1280" alt="">
+        <span class="tape" aria-hidden="true" hidden></span>
+      </button>
+      <div class="legend" id="story-caption">IRIS Chat <span aria-hidden="true">/</span> <span id="state">Follow-ups were off</span></div>
+      <div class="lamps" hidden aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+    </div>
+    <div class="shortcuts">
+      <a href="https://iris-ai.njit.edu/video/iris-chat"><svg aria-hidden="true"><use href="#play"/></svg>Watch IRIS Chat (24 sec)</a>
+      <a class="testing" href="#test">Test details</a>
+    </div>
+  </section>
+</div>
+
+<main>
+  <section class="metal panel" id="work" aria-labelledby="iris">
+    <div class="wrap rack">
+      <div class="intro">
+        <h2 id="iris">IRIS</h2>
+        <div>
+          <h3>Four ways to get an answer at NJIT.</h3>
+          <p>I’m the product owner, primary developer and architect on a team of five. I proposed IRIS Data, Crosscheck and Factbook.</p>
+          <p>Our directors guided the idea for Chat. A teammate trained the routing model. I directed and reviewed the work of AI agents that wrote nearly all the code.</p>
+        </div>
+      </div>
+      <div class="films">
+        <a href="https://iris-ai.njit.edu/video/iris-chat">
+          <svg class="diagram" viewBox="0 0 80 54" aria-hidden="true"><path d="M4 4h55v32H27L14 48V36H4zM17 15h29M17 24h18M67 15h9v29h-8v7l-9-7H39"/></svg>
+          <h3>IRIS Chat</h3>
+          <p>See an enrollment answer with its source, then incognito mode.</p>
+          <span class="play-key"><svg aria-hidden="true"><use href="#play"/></svg>24 sec</span>
+        </a>
+        <a href="https://iris-ai.njit.edu/video/iris-data">
+          <svg class="diagram" viewBox="0 0 80 54" aria-hidden="true"><path d="M5 48h70M11 41V28h11v13m12 0V17h11v24m12 0V5h11v36"/></svg>
+          <h3>IRIS Data</h3>
+          <p>Ask in plain English. Get a chart and the checked SQL behind it.</p>
+          <span class="play-key"><svg aria-hidden="true"><use href="#play"/></svg>22 sec</span>
+        </a>
+        <a href="https://iris-ai.njit.edu/video/crosscheck">
+          <svg class="diagram" viewBox="0 0 80 54" aria-hidden="true"><path d="M31 32v17H4V5h27v12m18 0V5h27v44H49V32M11 13h11m36 0h11M11 41h11m36 0h11M19 26h42m-7-7 7 7-7 7m-28 0-7-7 7-7"/></svg>
+          <h3>Crosscheck</h3>
+          <p>Spot a late fee that differs between a handbook and its web page.</p>
+          <span class="play-key"><svg aria-hidden="true"><use href="#play"/></svg>21 sec</span>
+        </a>
+        <a href="https://iris-ai.njit.edu/video/factbook">
+          <svg class="diagram" viewBox="0 0 80 54" aria-hidden="true"><path d="M6 10h12m14 0h42M6 27h42m14 0h12M6 44h24m14 0h30"/><circle cx="25" cy="10" r="7"/><circle cx="55" cy="27" r="7"/><circle cx="37" cy="44" r="7"/></svg>
+          <h3>IRIS Factbook<span>In development</span></h3>
+          <p>See a question about part-time students move the dashboard filters.</p>
+          <span class="play-key"><svg aria-hidden="true"><use href="#play"/></svg>2 min 12 sec</span>
+        </a>
+      </div>
+      <section class="bench" aria-labelledby="result" id="test">
+        <div>
+          <h3 id="result">Did the fix work?</h3>
+          <p>We ran six short follow-ups three times each in a test environment. This measured source selection alone.</p>
+        </div>
+        <div class="readout">
+          <p>Runs that found the right source</p>
+          <div class="reading">Before
+            <span class="bank" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <b>10 of 18</b>
+          </div>
+          <div class="reading">After
+            <span class="bank" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
+            <b>18 of 18</b>
+          </div>
+        </div>
+      </section>
+      <div class="notes">
+        <details open id="tests">
+          <summary>What happened on a larger test?<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="explain">
+            <p><b>Finding the source.</b> The larger test included longer follow-ups and topic changes. We had no baseline for that set. Across four runs, IRIS found the right source 29 to 33 times out of 33, and 32 in the last run. This measured source selection alone.</p>
+            <p><b>Carrying over details.</b> In a separate check of two questions, each asked three times, unwanted details fell from 4 of 6 runs to 0 of 6. Follow-ups took about a second longer, partly because of the rewrite.</p>
+          </div>
+        </details>
+        <details open>
+          <summary>Why I questioned our own data<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="explain">
+            <p>People needed department numbers. Our documents had university totals. I proposed IRIS Data to turn questions into checked queries on a read-only database.</p>
+            <p>One count disagreed with another tool even though our tests passed. All 32,578 rows were right. We’d swapped two definitions in both our guide and our test answers. We fixed them that day and passed 15 of 15 retests.</p>
+          </div>
+        </details>
+        <details open>
+          <summary>How I led the research and releases<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="explain">
+            <p>I set product direction, architecture and evaluation, led the research and coordinated releases. I required a live check before calling work complete. Every release needed a date and sign-off.</p>
+            <p>We used Python, FastAPI, JavaScript and SQL on AWS with Bedrock, Lambda, DynamoDB and OpenSearch. The university owns the private code. IAAI-27 accepted our IRIS paper as a poster. I’m the second of five authors.</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="night panel" id="decisions" aria-labelledby="calls">
+    <div class="wrap console">
+      <div class="controls">
+        <h2 id="calls">Other calls<br> I made.</h2>
+        <button class="dial" aria-label="Show the next decision" type="button" hidden>
+          <span class="scale" aria-hidden="true"></span>
+          <span class="cap" aria-hidden="true"></span>
+        </button>
+      </div>
+      <div class="decisions">
+        <article>
+          <h3><button type="button" aria-expanded="true" aria-controls="rollout">I held back a US release.<small>Program lead for a 16-country rollout</small></button></h3>
+          <p>The business wanted the US site sooner. It shared code with the UK and Ireland, so I waited until we’d tested all three.</p>
+          <p id="rollout">I ran the launch calls through final sign-off and got a rollback time into every deployment plan.</p>
+        </article>
+        <article>
+          <h3><button type="button" aria-expanded="true" aria-controls="market">We chose property teams.<small>ServiceHub AI, NSF I-Corps</small></button></h3>
+          <p>I ran more than half of our 20+ customer interviews. Homeowners were the least willing to pay.</p>
+          <p id="market">We thought trust would be the hardest part. People rarely mentioned it. They kept bringing up coordination.</p>
+        </article>
+        <article>
+          <h3><button type="button" aria-expanded="true" aria-controls="scope">I left rankings out.<small>PRISM, private preview</small></button></h3>
+          <p>I’m building PRISM for questions about US colleges. I put college staff first and planned nine of 17 use cases for the first release.</p>
+          <p id="scope">Staff could point people to PRISM for data, with a source for each answer. I also put custom charts on hold.</p>
+        </article>
+        <article>
+          <h3><button type="button" aria-expanded="true" aria-controls="agents">The builder can’t see the test.<small>How I work with AI</small></button></h3>
+          <p>Claude Code proposed keeping PRISM’s test questions from the AI building it. I approved the plan. Other agents are writing the questions.</p>
+          <p id="agents">I set goals and limits. Claude Code plans, builds and tests. For important decisions, I ask models to work independently before comparing answers. I make the final call when they disagree.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="metal panel" id="experience" aria-labelledby="history">
+    <div class="wrap experience">
+      <h2 id="history">Experience</h2>
+      <div class="jobs">
+        <article>
+          <h3>New Jersey Institute of Technology</h3>
+          <p>AI Product Engineer, part-time <span>From January 2026</span></p>
+          <p>Data and AI Research Analyst <span>May to December 2025</span></p>
+        </article>
+        <article>
+          <h3>ServiceHub AI</h3>
+          <p>Co-founder and Entrepreneurial Lead <span>Summer 2026</span></p>
+        </article>
+        <article>
+          <h3>Clover Bay Technologies</h3>
+          <p>Program Manager <span>July 2023 to June 2024</span></p>
+          <p class="note">Program lead for a team of 30+ developers, designers and QA. I led phase 1 website launches in 16 countries and ran mobile app releases.</p>
+          <p>System Analyst II <span>March 2022 to June 2023</span></p>
+          <p class="note">At a wholesale marketplace, I found eight problems in one buyer’s visit using session recordings. Order success rose 10%, as I measured it.</p>
+        </article>
+        <article>
+          <h3>Accenture</h3>
+          <p>Associate, Analyst, then Senior Analyst <span>October 2017 to March 2022</span></p>
+          <p class="note">Shell and Perl automation cut our team’s workload by 25%.</p>
+        </article>
+        <article>
+          <h3>Education</h3>
+          <p>MS, Computer Science <span>January 2025 to December 2026 (expected)</span></p>
+          <p class="note">New Jersey Institute of Technology</p>
+          <p>BE, Electronics and Telecommunication <span>2013 to 2017</span></p>
+          <p class="note">University of Mumbai</p>
+        </article>
+      </div>
+      <figure class="portrait">
+        <img width="400" height="400" src="assets/deep.jpg" alt="Deep Talreja">
+        <figcaption>Alongside my day job, I ran Sweet Secret, a cake shop in Mumbai. It never turned a profit.</figcaption>
+      </figure>
+    </div>
+  </section>
+</main>
+<footer class="blue panel" id="contact">
+  <div class="wrap">
+    <div class="signoff">
+      <div>
+        <h2>Let’s talk.</h2>
+        <p>Seattle, WA <span>Available February 1, 2027</span></p>
+      </div>
+      <a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com <svg aria-hidden="true"><use href="#out"/></svg></a>
+    </div>
+    <div class="last">
+      <b>Deep Talreja</b>
+      <a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a>
+      <a href="https://github.com/deept2604">GitHub</a>
+      <a href="#top">Back to top <svg aria-hidden="true"><use href="#arrow"/></svg></a>
+    </div>
+  </div>
+</footer>
+</body>
+</html>
