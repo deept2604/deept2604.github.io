@@ -29,7 +29,6 @@ I build AI products and get them live, covering both product management and engi
 | `CNAME` | Custom domain for GitHub Pages |
 | `.nojekyll` | Tells GitHub Pages to serve the files as they are |
 | `robots.txt` | Rules for search engines |
-| `compare/` | Draft redesigns under review. Not linked from the site and not indexed |
 
 ## Versions
 
