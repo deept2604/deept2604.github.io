@@ -52,11 +52,46 @@
 <button id="sound" aria-pressed="false" aria-label="Toggle rooftop music"><span aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span><span id="sound-label">Sound off</span></button>
 </div>
 </div>
-<section class="wrap block" id="work">
+<section class="wrap block" id="work" aria-labelledby="question-title">
+<div class="terminal">
+  <div class="window-title mono" aria-hidden="true"><span></span> NJIT / IRIS <i></i></div>
+  <div class="screen">
+    <h2 id="question-title">When should IRIS ask?</h2>
+    <div class="pair">
+      <div>
+        <h3>Ask what someone means.</h3>
+        <p>IRIS picked a default topic for unclear questions. Even a wrong answer could look backed by documents. I removed the default. The next version asked people what they meant. It asked too often at first, so we tuned it.</p>
+      </div>
+      <div>
+        <h3>Skip the mode question.</h3>
+        <p>IRIS Data turns questions into charts. It asked people to choose Standard or Advanced. How could they know which they needed? The AI suggested a different order. I hid the choice and set the rule for switching modes.</p>
+      </div>
+    </div>
+    <details class="notes"><summary>Smaller calls on IRIS and IRIS Data</summary>
+      <div>
+        <p><strong>IRIS Data grew from a test.</strong> Before asking for private data, I tried the risky part on a public file from a cancelled feature.</p>
+        <p><strong>I had the steps for one question drawn out.</strong> Three steps used AI and plain code handled the rest.</p>
+        <p><strong>I sent back a design with 15 tables</strong> because each extra copy was another place to be wrong. The next design had six tables.</p>
+        <p><strong>I wanted people to get an answer and leave.</strong> The AI twice suggested a simple hello, but I kept a greeting that explains what the assistant does.</p>
+        <p><strong>A silent wait.</strong> My idea for IRIS Chat was to fill it with short lines that take about two seconds to read. I haven’t measured the effect.</p>
+      </div>
+    </details>
+    <details class="notes"><summary>How I checked changes to IRIS</summary>
+      <div>
+        <p><strong>Before changing the IRIS Chat model,</strong> I asked what I’d missed. We turned off a setting that would have delayed the first word by six to seven seconds.</p>
+        <p><strong>A fix for one question risked other answers.</strong> The first three versions failed my check and were not shipped.</p>
+        <p><strong>The AI called a new IRIS version fully operational,</strong> but I found it worse than the old one. We restored instructions the AI had shortened, and answers improved after I also reloaded an empty document source.</p>
+        <p><strong>I spotted a missing model</strong> in a comparison where the AI had misread its price. Five days later that model went live in IRIS Chat.</p>
+      </div>
+    </details>
+  </div>
+</div>
+</section>
+<section id="projects" class="wrap block selected" aria-label="Selected work">
 <div class="section-head">
 <h2><svg viewBox="0 0 24 20" aria-hidden="true"><path fill="#ff8f61" d="M1 1h9v2h2v1h10v14H1z"/><path fill="#fff1d6" d="M3 5h17v7H3z"/><path fill="#ffc782" d="M4 7h20v4h-1v4h-1v4H1v-4h1v-4h1V7z"/><path fill="#ffe3a3" d="M3 7h21v2H3z"/></svg>Selected work</h2>
 <label class="filter">
-<select id="role" aria-label="Filter work by role">
+<select id="role" aria-label="Show matching projects first by role">
 <option value="all">All roles</option><option value="pm">Product Manager</option><option value="tpm">Program Manager</option><option value="fde">Forward Deployed Engineer</option><option value="gtm">GTM Engineer</option><option value="pe">Product Engineer</option>
 </select><svg viewBox="0 0 20 20"><path d="m5 8 5 5 5-5"/></svg>
 </label>
@@ -65,70 +100,122 @@
 <div class="projects">
 <article data-roles="pe pm fde" id="iris">
 <div class="cover"><img src="assets/iris.svg" alt="Pixel art of a desktop computer with an eye on screen"></div>
-<div class="copy"><span class="mono">NJIT · AI products</span><h3><button>IRIS <svg><use href="#external"/></svg></button></h3><p>Cited answers for a university, and an honest no when the sources fall short.</p></div>
-<template>
-<p>IRIS is a family of AI products for a university. Answers sit across about 17,900 documents, so a person needs the answer and the source it came from.</p>
+<div class="copy"><span class="mono">NJIT · AI products</span><h3>IRIS <svg><use href="#external"/></svg></h3><p>Cited answers for a university, and an honest no when the sources fall short.</p><p class="lead2"><strong>One made-up label. Where else?</strong> The AI admitted making up a label in IRIS Data. I asked where else it had guessed. A second AI checked the whole product and found 48 wording fixes, on the test site within about an hour.</p></div>
+<div class="case-text">
+<p>IRIS Chat cites sources from about 17,900 university documents. IRIS Data turns questions into charts with the checked SQL behind them.</p>
 <h4>When it should say no</h4>
 <p>On seven questions our sources could not fully answer, asked five times each, the new model said so 34 times out of 35. The old one did 21 times. This was an offline test.</p>
 <h4>How I chose the model</h4>
-<p>I set the pass rule before the test: lose more than 3 points on key facts, and it fails. It passed on 47 questions, asked five times each, and wrote its answers in a median of 2.3 seconds. The old model took 3.6.</p>
+<p>I set the pass rule before the offline test. Losing more than 3 points on key facts meant failure. The new model passed on 47 questions, asked five times each, and wrote its answers in a median of 2.3 seconds. The old model took 3.6.</p>
 <h4>My part</h4>
-<p>On a team of five, I took over a local prototype, set the product direction and designed the AWS architecture and evaluation. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions. AI coding agents wrote nearly all of the code; I directed and reviewed it.</p>
+<p>On a team of five, I took over a local prototype, set the product direction and designed the AWS architecture and evaluation. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions. AI agents wrote nearly all the code. I directed and reviewed their work.</p>
 <a href="https://iris-ai.njit.edu/video/iris-chat" target="_blank" rel="noopener">Watch IRIS Chat (24 sec) <svg><use href="#external"/></svg></a>
-</template>
+</div>
 </article>
 <article data-roles="tpm fde" id="rollout">
 <div class="cover"><img src="assets/rollout.svg" alt="Pixel art of a globe with an orbiting satellite"></div>
-<div class="copy"><span class="mono">Clover Bay · Program delivery</span><h3><button>Global rollout <svg><use href="#external"/></svg></button></h3><p>Program lead for a team of 30+, with app releases and phase 1 website go-lives in 16 countries.</p></div>
-<template>
+<div class="copy"><span class="mono">Clover Bay · Program delivery</span><h3>Global rollout <svg><use href="#external"/></svg></h3><p>Program lead for a team of 30+, with app releases and phase 1 website go-lives in 16 countries.</p></div>
+<div class="case-text">
 <p>As a Program Manager at Clover Bay, I was program lead for a team of more than 30 developers, designers and QA, working for a global mobile operator.</p>
 <h4>The constraint</h4><p>The US website release shared code with the UK and Ireland. A change for one country could break another.</p>
 <h4>The delivery decision</h4><p>The business wanted the US release sooner. I held it until all three countries were tested.</p>
 <h4>What I shipped</h4><p>Phase 1 website go-lives in 16 countries, running the go-live calls through to final sign-off, and mobile app releases. I also got a stated rollback time into every deployment plan.</p>
-</template>
+</div>
 </article>
 <article data-roles="pm gtm" id="service">
 <div class="cover"><img src="assets/service.svg" alt="Pixel art of a little house and a map pin"></div>
-<div class="copy"><span class="mono">NSF I-Corps · Discovery</span><h3><button>ServiceHub AI <svg><use href="#external"/></svg></button></h3><p>Changed our first customer segment after 20+ interviews about hiring service providers.</p></div>
-<template>
-<p>Who should we build a service marketplace for first? The homeowner looking for help with a repair seemed like a natural starting point.</p>
-<h4>Going beyond the buyer</h4><p>As Entrepreneurial Lead in NSF I-Corps, I ran more than half of our team’s 20+ customer interviews. We believed trust was the hard part. It rarely came up, and coordination came up constantly.</p>
+<div class="copy"><span class="mono">NSF I-Corps · Discovery</span><h3>ServiceHub AI <svg><use href="#external"/></svg></h3><p><strong>We changed the buyer and the product.</strong> I ran over half our 20+ interviews. We expected trust to be the hard part. People kept mentioning coordination. Homeowners were least willing to pay, so we moved to property teams.</p></div>
+<div class="case-text">
+<p>Who should we build a service marketplace for first? We started with homeowners looking for help with repairs.</p>
+<h4>What we heard</h4><p>As Entrepreneurial Lead in NSF I-Corps, I ran more than half our 20+ interviews. People rarely mentioned trust, but coordination kept coming up.</p>
 <h4>The decision</h4><p>Homeowners were the least willing to pay, so we moved to property and facilities teams and changed the product.</p>
-</template>
+</div>
 </article>
 <article data-roles="pm pe gtm fde" id="orders">
 <div class="cover"><img src="assets/orders.svg" alt="Pixel art of a shopping cart"></div>
-<div class="copy"><span class="mono">Clover Bay · Product analytics</span><h3><button>Order success <svg><use href="#external"/></svg></button></h3><p>Used session replays and analytics to find where orders failed and improve success by 10%, as I measured it.</p></div>
-<template>
-<p>A failed order leaves two trails. One shows up in analytics. The other is what the person actually saw on their screen.</p>
-<h4>Finding friction</h4><p>I used Adobe Analytics to see where users were dropping out of the order flow, then reviewed sessions in Mouseflow to understand the experience around those failures.</p>
+<div class="copy"><span class="mono">Clover Bay · Product analytics</span><h3>Order success <svg><use href="#external"/></svg></h3><p>I used session recordings and analytics to find where buyers got stuck. Order success rose 10%, as I measured it.</p></div>
+<div class="case-text">
+<h4>What I checked</h4><p>I used Adobe Analytics to see where users were dropping out of the order flow, then reviewed sessions in Mouseflow to understand the experience around those failures.</p>
 <h4>Measuring the change</h4><p>Order success rose 10%, as I measured it.</p>
-</template>
+<h4>One search</h4><p>A buyer looked for a steel glass. The results showed things made of glass.</p>
+</div>
 </article>
 </div>
 </section>
+<section class="wrap block files" aria-label="Product decisions">
+  <div>
+    <h2><svg viewBox="0 0 28 24" aria-hidden="true" shape-rendering="crispEdges">
+      <path fill="#ffbe86" d="M2 2h24v20H2z"/><path fill="#ac5362" d="M3 4h22v16H3z"/>
+      <path fill="#fa907a" d="M4 5h20v6H4zM4 13h20v6H4z"/>
+      <path fill="#ffeab1" d="M10 7h8v2h-8zM10 15h8v2h-8z"/>
+    </svg>I loved the look. I cut the chore.</h2>
+    <p>The AI pitched virtual drawers. Each office would have had to check its own rules. I kept the look, and we rebuilt the page without giving the offices extra work.</p>
+    <details class="notes"><summary>What else I kept small</summary>
+      <div>
+        <p><strong>One less thing to rely on.</strong> The data changed once or twice a year, so I used a saved copy instead of a live database connection.</p>
+        <p><strong>Two early ideas ended</strong> when I asked whether they already existed and whether people would trust them with their data.</p>
+        <p><strong>The page shows facts. The reader decides.</strong> On a page that lists university policies, the AI flagged documents as possibly outdated. I kept the page to what exists, where it is and what it says.</p>
+        <p><strong>My standard for a perfect 10 on a tutorial</strong> was that a first-time user could do everything without help. We filled gaps in the tutorials, though we didn’t test them with new users.</p>
+        <p><strong>While playing my card game, Kabo,</strong> I made 12 notes. I had each problem repeated before fixing it, which exposed a rule bug.</p>
+        <p><strong>For six hours of unattended work on Kabo,</strong> two AI models had to agree on small decisions or wait for me.</p>
+        <p><strong>For a score tracker,</strong> I cut a cloud database and an Android app. I added a server only when I needed one to play with friends.</p>
+      </div>
+    </details>
+  </div>
+  <div>
+    <h2><svg viewBox="0 0 28 24" aria-hidden="true" shape-rendering="crispEdges">
+      <path fill="#a894f9" d="M2 20h2v-4h2v-4h2V8h2V4h2V1h4v3h2v4h2v4h2v4h2v4h2v2H2z"/>
+      <path fill="#ecd9ff" d="M2 20h2v-4h2v-4h2V8h2V4h2V1h2v5h-2v4h-2v4H8v4H6v4H2z"/>
+      <path fill="#7864c5" d="M14 2h2v4h2v4h2v4h2v4h2v4H14z"/>
+      <path fill="#ffb58c" d="M0 14h12v2H0zM19 12h9v2h-9z"/><path fill="#ff91bd" d="M20 14h8v2h-8z"/><path fill="#9cf4fb" d="M21 16h7v2h-7z"/>
+    </svg>PRISM</h2>
+    <p class="mono">Built and tested. Private preview.</p>
+    <p>My product answers questions about US colleges. Before seeing results, I chose pass marks from options the AI proposed. <strong>All three free AI models failed.</strong> Retests failed too. I chose written rules alone, so PRISM asks for clarification more often.</p>
+    <details class="notes"><summary>The exam and the data checks</summary>
+      <div>
+        <p><strong>Claude Code proposed keeping the questions from the builder.</strong> I approved it. Two Claude and two GPT agents wrote the questions. The builder didn’t see them beforehand.</p>
+        <p><strong>I asked six AI reviewers,</strong> three from each of two companies, to challenge a report. All six rejected the word <em>confirmed</em> in the AI’s report, and nine statements were withdrawn.</p>
+        <p><strong>I chose to count three years back from today,</strong> overruling the AI’s suggestion to start from the newest data. PRISM should explain any lag and show what it has.</p>
+        <p><strong>Two days into choosing a model,</strong> I cut the voting process I’d set up. I had a result that night.</p>
+        <p><strong>I put data staff first,</strong> then deans and chairs, then students. I think their questions could reveal missing dashboards, but no real users have tested that idea yet.</p>
+        <p><strong>Since day one,</strong> I’ve logged where the AI went wrong on PRISM and how often I had to repeat myself.</p>
+        <p><strong>An AI once wrote a guide</strong> with steps we never took, and first insisted we had. I asked “did we really do this?” and it admitted we hadn’t.</p>
+      </div>
+    </details>
+  </div>
+</section>
 <section class="wrap block" id="experience">
 <h2><svg viewBox="0 0 24 20" aria-hidden="true"><path fill="#dca4f0" fill-rule="evenodd" d="M8 1h8v3h7v15H1V4h7zm2 2v1h4V3z"/><path fill="#9168be" d="M1 10h22v2H1z"/><path fill="#fff3ce" d="M10 9h4v4h-4z"/></svg>Experience</h2>
-<div class="job"><span class="mono">2025 – Present</span><div><h3>New Jersey Institute of Technology</h3><h4>AI Product Engineer</h4><p>Started as a Data &amp; AI Research Analyst. I’m now product owner of IRIS: product direction, architecture, evaluation and releases.</p></div></div>
+<div class="job"><span class="mono">2025 – Present</span><div><h3>New Jersey Institute of Technology</h3><h4>AI Product Engineer</h4><p>Started as a Data &amp; AI Research Analyst. I’m now product owner of IRIS, leading product direction, architecture, evaluation and releases.</p></div></div>
 <div class="job"><span class="mono">2022 – 2024</span><div><h3>Clover Bay Technologies</h3><h4>Program Manager · System Analyst II</h4><p>I owned production triage for a wholesale marketplace, then became program lead for phase 1 website go-lives in 16 countries and mobile app releases.</p></div></div>
 <div class="job"><span class="mono">2017 – 2022</span><div><h3>Accenture</h3><h4>Application Development Senior Analyst</h4><p>I was the client’s contact for incidents and change on five retail and wholesale applications. Shell and Perl automation cut the team’s workload by 25%.</p></div></div>
 </section>
 <section class="wrap block" id="about">
 <h2><svg viewBox="0 0 20 18" aria-hidden="true"><path fill="#ff887e" d="M2 0h6v2h4V0h6v2h2v6h-2v2h-2v2h-2v2h-2v2H8v-2H6v-2H4v-2H2V8H0V2h2z"/><path fill="#ffd2c1" d="M3 3h4v2H5v2H3z"/></svg>About me</h2>
-<div class="bio"><div><p>I started out as the person a client called when software broke, supporting five retail and wholesale applications.</p><p>Work and study took me from Mumbai and Pune to NJIT, and I’m now in Seattle. Today I build AI products, interview customers and decide what to fix first.</p></div>
+<div class="bio"><div><p>Work and study took me from Mumbai and Pune to NJIT. Now I’m in Seattle. I build AI products, interview customers and decide what to fix first.</p><details class="notes"><summary>Who checks the AI, and who checks me</summary>
+<div>
+<p><strong>I stopped a model test while it was running</strong> because only one AI had planned it. Six reviewers changed the plan before we ran it again.</p>
+<p><strong>For a second opinion,</strong> I hid the first AI’s advice. On an early idea, the second AI disagreed and caught a mistake in the brief.</p>
+<p><strong>Verified facts can correct me too.</strong> The AI had written into our setup that it should trust the conversation over the documents. I reversed that, so verified facts check us too.</p>
+</div>
+</details></div>
 <div><span class="mono">Education</span><h3>MS, Computer Science</h3><p>New Jersey Institute of Technology · December 2026 (expected)</p><h3>BE, Electronics &amp; Telecommunication</h3><p>University of Mumbai · 2017</p></div></div>
 </section>
 <footer id="contact">
 <div class="wrap">
 <h2>Let’s talk.<svg><use href="#star"/></svg></h2>
-<p>I’m open to Product Manager, Program Manager, Forward Deployed Engineer, GTM Engineer and Product Engineer roles.</p>
+<p>Available from February 1, 2027. I’m open to Product Manager, Program Manager, Forward Deployed Engineer, GTM Engineer and Product Engineer roles.</p>
 <div class="links"><a href="mailto:deeptalreja77@gmail.com"><svg><use href="#mail"/></svg>deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja/" target="_blank" rel="noopener">LinkedIn <svg><use href="#external"/></svg></a><a href="https://github.com/deept2604" target="_blank" rel="noopener">GitHub <svg><use href="#external"/></svg></a><a href="#top" aria-label="Back to top"><svg><use href="#down"/></svg></a></div>
 </div>
 </footer>
 </main>
 <dialog aria-labelledby="project-title">
 <form method="dialog"><button aria-label="Close case study" autofocus><svg viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></svg></button></form>
-<div class="details"></div>
+<div class="details">
+  <span class="mono"></span>
+  <h2 id="project-title"></h2>
+  <div class="case-body"></div>
+</div>
 </dialog>
 </body>
 </html>

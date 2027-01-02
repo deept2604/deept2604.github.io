@@ -21,6 +21,7 @@
 <noscript>
  <style>
   #menu,.controls,#copy{display:none}
+  .cases article{display:block;padding:36px 0;border-top:1px solid var(--line)}
   .rail{scrollbar-width:auto}
   .rail::-webkit-scrollbar{display:block}
   @media(max-width:720px){
@@ -90,23 +91,64 @@
      </select>
     </label>
     <div aria-live="polite">
-     <p data-project="prism">For PRISM, I narrowed 17 use cases to nine for the first release. See why I put college staff first.</p>
+     <p data-project="prism">I chose nine of 17 use cases for PRISM’s first release plan. Rankings and custom charts can wait.</p>
      <p data-project="rollout">For a global mobile operator, I was program lead for 30+ developers, designers and QA. See why I held back a US release.</p>
      <p data-project="marketplace">On a wholesale marketplace, I used session recordings to find where buyers got stuck. Order success rose 10%, as I measured it.</p>
-     <p data-project="servicehub">At ServiceHub AI, I used customer interviews to identify a different buyer and rethink what we should build for them.</p>
+     <p data-project="servicehub">At ServiceHub AI, we changed buyers after customer interviews.</p>
      <p data-project="iris">At NJIT, I led the move from a local prototype to AWS. See how I tested what happens when a user asks a one-word follow-up.</p>
      <a class="text-link" id="role-link" href="#prism"><span>Read about PRISM</span> <svg><use href="#arrow"/></svg></a>
     </div>
    </aside>
   </div>
  </section>
+ <section class="wrap decisions" aria-label="Product decisions">
+  <div class="split choice">
+   <h2><svg aria-hidden="true"><use href="#spark"/></svg>Who decides?</h2>
+   <div>
+    <p><strong>I asked the <em>person.</em></strong> IRIS sent unclear questions to a default topic, so a wrong answer could look backed by documents. I removed the default. The next version asked what people meant. At first it asked too often, so we tuned it.</p>
+    <p><strong>I let the <em>product</em> decide.</strong> IRIS Data made people choose Standard or Advanced. How could they know which they needed? The AI proposed a different order. I took the choice off the page and set the rule for switching.</p>
+    <a class="text-link" href="#iris">More on IRIS <svg aria-hidden="true"><use href="#up"/></svg></a>
+   </div>
+  </div>
+  <div class="split choice">
+   <h2><svg aria-hidden="true"><use href="#spark"/></svg>What changed?</h2>
+   <div>
+    <p><strong>Our <em>buyer</em> and our product.</strong> I ran over half our 20+ ServiceHub AI interviews. We expected trust to be the hard part. People kept bringing up coordination. Homeowners were least willing to pay. We switched to property teams and changed the product.</p>
+    <p><strong>I kept the look and cut the <em>chore.</em></strong> I loved the AI’s idea for virtual drawers. But each office would have had to check its own rules. We rebuilt the page with no work for the offices.</p>
+    <details><summary>What else I kept small</summary>
+      <p><b>A saved copy.</b> The data changed once or twice a year. I used a saved copy so we had one less connection to depend on.</p>
+      <p><b>Before building.</b> Does this already exist, and would people trust it with their data? Those questions stopped two early ideas.</p>
+      <p><b>Let the reader judge.</b> The AI flagged university policies as possibly outdated. I limited the page to what exists, where it is and what it says.</p>
+      <p><b>What a 10 means.</b> A first-time user can do everything without help. I held our product tutorials to that. No new user has tested them.</p>
+      <h3>Side projects</h3>
+      <p><b>Playing my own game.</b> I made 12 notes while playing Kabo, my card game. I had each problem repeated before fixing it, which exposed a bug in the rules.</p>
+      <p><b>When I stepped away.</b> During six hours of unattended work on Kabo, two AI models had to agree on small choices. Any disagreement waited for me.</p>
+      <p><b>A simpler score tracker.</b> I cut a cloud database and an Android app from a card game score tracker. A server came only when playing with friends required one.</p>
+    </details>
+   </div>
+  </div>
+  <div class="split choice">
+   <h2><svg aria-hidden="true"><use href="#spark"/></svg>What did the checks find?</h2>
+   <div>
+    <p><strong>One label. <em>48 fixes.</em></strong> The AI admitted inventing a label in IRIS Data. I asked where else it had guessed. A second AI checked the whole product and found 48 wording fixes. They reached the test site within about an hour.</p>
+    <p><strong>I chose <em>written rules.</em></strong> I picked PRISM’s pass marks from the AI’s options before seeing results. All three free AI models failed. Retests failed too. With rules alone, PRISM asks for clarification more often.</p>
+    <div class="preview">PRISM · Built and tested. Private preview.</div>
+    <a class="text-link" href="#prism">How I tested PRISM <svg aria-hidden="true"><use href="#up"/></svg></a>
+    <details><summary>How I get AI to challenge a plan</summary>
+      <p><b>I stopped a test already running.</b> Only one model had planned it. Six reviewers changed the plan before the test ran again.</p>
+      <p><b>A second opinion without hints.</b> I hid the first AI’s view from the second. On an early idea, the second AI disagreed about positioning and caught a mistake in the brief.</p>
+      <p><b>The facts can correct me too.</b> The AI gave our conversation priority over documents. I reversed that rule so verified facts could correct us too.</p>
+    </details>
+   </div>
+  </div>
+ </section>
  <section class="wrap section split" id="experience">
   <h2><svg><use href="#spark"/></svg>Experience</h2>
   <div class="jobs">
    <details open><summary><span><b>New Jersey Institute of Technology</b>AI Product Engineer</span><time>2025 – Present</time></summary>
-   <p>I joined NJIT as a Data and AI Research Analyst in May 2025, answering data requests from across the university.</p><p>In January 2026, I became the AI Product Engineer on a team of five. I own product direction, architecture, LLM evaluation and releases for IRIS. Our paper on IRIS was accepted as an IAAI-27 poster.</p></details>
+   <p>I joined as a Data and AI Research Analyst in May 2025. Since January 2026, I’ve led product direction, architecture, evaluation and releases for IRIS on a team of five. IAAI-27 accepted our paper as a poster.</p></details>
    <details><summary><span><b>ServiceHub AI</b>Co-founder &amp; Entrepreneurial Lead</span><time>Summer 2026</time></summary>
-   <p>In the NSF I-Corps Northeast Hub program, I ran more than half of our 20+ customer interviews. They moved our focus from homeowners to property and facilities teams.</p></details>
+   <p>I ran customer interviews in the NSF I-Corps Northeast Hub program.</p></details>
    <details><summary><span><b>Clover Bay Technologies</b>Program Manager</span><time>2022 – 2024</time></summary>
    <p>I joined in March 2022 as System Analyst II on a wholesale marketplace. In July 2023, I became Program Manager and program lead for a 30+ person team of developers, designers and QA, through June 2024.</p></details>
    <details><summary><span><b>Accenture</b>Application Development Senior Analyst</span><time>2017 – 2022</time></summary>
@@ -118,28 +160,39 @@
   <div class="story">
    <h3>In Mumbai, I ran a cake shop alongside my day job.</h3>
    <p>Sweet Secret never became profitable. Over two and a half years, it taught me how hard revenue is to earn.</p>
-   <p>After nearly seven years in production support, systems analysis and program management, I started an MS in Computer Science at NJIT, expected December 2026. I’m now based in Seattle.</p>
-   <p>I’m looking for roles in <strong>product or program management, forward deployed engineering, GTM engineering</strong> and <strong>product engineering.</strong></p>
+   <p>I spent nearly seven years in production support, systems analysis and program management. Now I’m in Seattle, finishing an MS in Computer Science at NJIT, expected December 2026.</p>
+   <p>I’m looking for <strong>product and program management, forward deployed engineering, GTM engineering</strong> and <strong>product engineering</strong> roles.</p>
   </div>
  </section>
  <div class="cases wrap">
   <article id="iris">
    <small>NJIT · AI Product Engineer</small>
    <h2>IRIS</h2>
-   <p class="opening">A follow-up as short as “2021?” showed us where our university assistant broke down.</p>
-   <p>Ask about fall 2024 enrollment, then change the year. IRIS could lose the subject and search about 17,900 documents for just the new year. I switched off follow-ups for users while we worked on a fix.</p>
+   <p class="opening">IRIS Chat answers university questions with sources.</p>
+   <p><b>Made-up example.</b> Ask about fall 2024 enrollment, then type 2021? IRIS could lose the subject and search about 17,900 documents for just the new year. I switched off follow-ups and restored them after a fix and a live test.</p>
    <h3>The decision</h3>
    <p>I chose to rewrite follow-ups that leave out the topic. That cost an extra model call. When earlier answers leaked unrequested filters into the next search, I kept the context but barred the model from inferring filters from its own answers.</p>
-   <div class="metric"><b>10/18 → 18/18</b>Follow-ups routed to the correct source in a small test of six questions, repeated three times. This measured routing only. A larger set, with no “before” run, found the right source in 29 to 33 of 33 cases across four runs.</div>
+   <div class="metric"><b>10/18 → 18/18</b>Follow-ups routed to the correct source in a small test of six questions, repeated three times. This measured routing only. A larger set, with no baseline, found the right source in 29 to 33 of 33 cases across four runs.</div>
    <h3>My role</h3>
-   <p>On a team of five, I took a local prototype to AWS and led product, architecture, evaluation and releases. Our directors guided Chat, a teammate trained the router, and I directed and reviewed coding agents that wrote nearly all of the code. I proposed Data, Crosscheck and Factbook.</p>
+   <p>On a team of five, I took a local prototype to AWS and led product, architecture, evaluation and releases. Our directors guided Chat, a teammate trained the routing model, and I directed and reviewed the AI agents that wrote nearly all of the code. I proposed Data, Crosscheck and Factbook.</p>
    <h3>Watch the products</h3>
    <div class="demos">
     <a href="https://iris-ai.njit.edu/video/iris-chat" target="_blank" rel="noopener">IRIS Chat · Cited answers <span>24s ↗</span></a>
-    <a href="https://iris-ai.njit.edu/video/iris-data" target="_blank" rel="noopener">IRIS Data · English to SQL <span>22s ↗</span></a>
+    <a href="https://iris-ai.njit.edu/video/iris-data" target="_blank" rel="noopener">IRIS Data · Questions to charts and SQL <span>22s ↗</span></a>
     <a href="https://iris-ai.njit.edu/video/crosscheck" target="_blank" rel="noopener">Crosscheck · Compare claims <span>21s ↗</span></a>
-    <a href="https://iris-ai.njit.edu/video/factbook" target="_blank" rel="noopener">Factbook · In development <span>2m 12s ↗</span></a>
+    <a href="https://iris-ai.njit.edu/video/factbook" target="_blank" rel="noopener">Factbook · Dashboard filters (in development) <span>2m 12s ↗</span></a>
    </div>
+   <h3>From public data to the first answer</h3>
+   <p><b>Public data first.</b> I tested the risky part with a public file from a cancelled feature before asking for private data. IRIS Data grew from that test.</p>
+   <p><b>The first word.</b> Just before changing models in IRIS Chat, I asked what I’d missed. We turned off a setting that would have made people wait six to seven seconds for the first word.</p>
+   <p><b>Three versions stayed out.</b> I wanted a fix for one person’s question without breaking any others. The first three versions put other answers at risk, so they were not shipped.</p>
+   <p><b>A useful hello.</b> The AI suggested a plain greeting twice. I kept the one that explains the tool so people can find an answer and leave.</p>
+   <p><b>A silent wait.</b> My idea for IRIS Chat was to fill the pause with short lines that take about two seconds to read.</p>
+   <h3>What I checked before a change</h3>
+   <p><b>Worse than before.</b> The AI called a new version fully operational. I compared it with the old one and said it was worse. We restored the instructions the AI had shortened, and answers improved after I also reloaded an empty document source.</p>
+   <p><b>A missing model.</b> I spotted a gap in the AI’s price comparison. It had misread the price of a model that went live in IRIS Chat five days later.</p>
+   <p><b>Where AI earns its place.</b> I had the whole path of one question drawn out. Three steps used AI and plain code handled the rest.</p>
+   <p><b>Fewer copies.</b> I sent back a design with 15 tables because every copy was another place to be wrong. The next design had six.</p>
   </article>
   <article id="rollout">
    <small>Clover Bay · Program Manager</small>
@@ -166,16 +219,26 @@
    <h3>Following a buyer’s journey</h3>
    <p>I used Adobe Analytics and Mouseflow session recordings to find where buyers got stuck.</p>
    <div class="metric"><b>10% increase</b>Order success rose 10%, as I measured it.</div>
+   <p><b>One search.</b> A buyer looked for a steel glass and saw items made of glass.</p>
   </article>
   <article id="prism">
-   <small>Independent product · Private preview</small>
+   <small>Built and tested. Private preview.</small>
    <h2>PRISM</h2>
-   <p class="opening">US college data is public. Finding a specific number still takes work.</p>
-   <p>I’m building one place to ask a question and see its source. I started with college staff who field data requests, then considered what deans and students might want to explore on their own.</p>
-   <h3>What makes the first release?</h3>
-   <p>I mapped 17 use cases from people I already work with. Nine made the first release plan. Rankings and custom charts can wait while I focus on getting answers right.</p>
+   <p class="opening">PRISM answers questions about US colleges and shows the source.</p>
+   <h3>Why I chose written rules</h3>
+   <p>Claude Code proposed keeping the questions from the builder. I approved it. Two Claude agents and two GPT agents wrote the questions. The builder didn’t see them beforehand.</p>
+   <p>None of the three free models met the pass marks I’d set. Retests failed too. Written rules mean PRISM asks for clarification more often.</p>
+   <h3>Checking the data</h3>
+   <p><b>Nine statements withdrawn.</b> I asked six AI reviewers, three from each of two companies, to challenge a report on PRISM’s data. All six rejected the word <i>confirmed</i>, and nine statements were withdrawn.</p>
    <div class="metric"><b>21,281 rates</b>Every comparable graduation rate for 2021 through 2024 matched the official figure in my check. That check covers one metric.</div>
-   <h3>How I test with AI</h3><p>I set the goals and decide what can ship. For PRISM, separate agents are writing evaluation questions that the coding agent can’t see in advance. Claude Code proposed that, and I approved it.</p>
+   <p><b>Three years ago.</b> I overruled the AI’s suggestion to count back from the newest data. PRISM should count from today, explain any lag and show what it has.</p>
+   <p><b>I cut my own process.</b> Two days into choosing a model, I dropped the voting process I’d set up. I had a result that night.</p>
+   <h3>Who I designed for</h3>
+   <p><b>Who comes first?</b> I put data staff first, then deans and chairs, then students. I think their questions could reveal which dashboards are missing, but no real users have tested that idea yet.</p>
+   <p><b>Scope.</b> I planned nine of 17 use cases for the first release. Rankings and custom charts can wait.</p>
+   <h3>How I keep track</h3>
+   <p><b>When I have to repeat myself.</b> Since day one on PRISM, I’ve logged where the AI went wrong and how often I had to repeat myself. That helps me decide when to change how I work.</p>
+   <p><b>A guide with invented steps.</b> I asked the AI “did we really do this?” It eventually admitted those steps never happened.</p>
   </article>
  </div>
 </main>

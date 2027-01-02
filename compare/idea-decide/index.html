@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Who should decide? | Deep Talreja</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+  <script src="decide.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="person" viewBox="0 0 32 32">
+    <circle cx="16" cy="10" r="6"/><path d="M5 28v-2a9 9 0 0 1 9-9h4a9 9 0 0 1 9 9v2Z"/>
+  </symbol>
+  <symbol id="product" viewBox="0 0 32 32">
+    <rect x="3" y="5" width="26" height="18" rx="3"/>
+    <path d="M16 23v5m-6 0h12M9 11l3 3-3 3m7 0h6"/>
+  </symbol>
+</svg>
+<main>
+  <header>
+    <div class="signature">Deep Talreja</div>
+    <h1 tabindex="-1">Who should decide<span>?</span></h1>
+    <p class="guide" hidden>Set both switches, then see what I chose.</p>
+  </header>
+  <div class="pair">
+    <section>
+      <h2 id="intent"><span>IRIS</span>What did the person mean?</h2>
+      <div class="rocker" role="radiogroup" aria-labelledby="intent" hidden>
+        <div class="lever">
+          <label>
+            <input type="radio" name="topic" value="Ask the person" autocomplete="off">
+            <svg aria-hidden="true"><use href="#person"/></svg>
+            <span>Ask the person</span>
+          </label>
+          <label>
+            <input type="radio" name="topic" value="Let the product decide" autocomplete="off">
+            <svg aria-hidden="true"><use href="#product"/></svg>
+            <span>Let the product decide</span>
+          </label>
+        </div>
+      </div>
+      <div class="answer">
+        <div class="output">
+          <p class="visitor" hidden><b>Your call</b><span></span></p>
+          <p><b>My call</b>Ask the person</p>
+        </div>
+        <p class="cost">A default topic could make a wrong answer look backed by documents.</p>
+      </div>
+    </section>
+    <section>
+      <h2 id="mode"><span>IRIS Data</span>Standard or Advanced answer?</h2>
+      <div class="rocker" role="radiogroup" aria-labelledby="mode" hidden>
+        <div class="lever">
+          <label>
+            <input type="radio" name="mode" value="Ask the person" autocomplete="off">
+            <svg aria-hidden="true"><use href="#person"/></svg>
+            <span>Ask the person</span>
+          </label>
+          <label>
+            <input type="radio" name="mode" value="Let the product decide" autocomplete="off">
+            <svg aria-hidden="true"><use href="#product"/></svg>
+            <span>Let the product decide</span>
+          </label>
+        </div>
+      </div>
+      <div class="answer">
+        <div class="output">
+          <p class="visitor" hidden><b>Your call</b><span></span></p>
+          <p><b>My call</b>Let the product decide</p>
+        </div>
+        <p class="cost">I set the rule for switching modes. Asking would make people choose without knowing which mode they needed.</p>
+      </div>
+    </section>
+  </div>
+  <div class="actions" hidden>
+    <button id="show" disabled>Show my call <span aria-hidden="true">→</span></button>
+    <button id="read">Skip to my calls</button>
+  </div>
+  <footer>
+    <p>At first IRIS asked too often, so we tuned it.</p>
+    <button id="reset" hidden>Start again <span aria-hidden="true">↻</span></button>
+  </footer>
+  <p class="spoken" role="status" aria-atomic="true"></p>
+</main>
+</body>
+</html>

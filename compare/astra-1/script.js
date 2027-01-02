@@ -28,7 +28,8 @@ function showTime() {
 showTime();
 setInterval(showTime, 10000);
 
-const projects = document.querySelectorAll('.projects article');
+const shelf = document.querySelector('.projects');
+const projects = Array.from(shelf.children);
 const role = document.querySelector('#role');
 const focusLine = document.querySelector('#focus');
 const selection = document.querySelector('.selection');
@@ -40,24 +41,24 @@ const focusByRole = {
   gtm: 'GTM engineering · How I narrowed a customer segment and used behavioral data to find friction.',
   pe: 'Product engineering · How I tracked the quality of AI answers and the success of customer orders.'
 };
-function filterProjects() {
+function orderProjects() {
   const selected = role.value;
-  for (const project of projects) {
-    project.hidden = selected !== 'all' && !project.dataset.roles.split(' ').includes(selected);
-  }
+  // Keep the IRIS and ServiceHub decisions available for every role.
+  const priority = project => Number(project.dataset.roles.split(' ').includes(selected));
+  shelf.append(...projects.slice().sort((a, b) => priority(b) - priority(a)));
   selection.hidden = selected === 'all';
   share.hidden = location.protocol === 'file:';
   share.textContent = 'Copy role link';
-  focusLine.textContent = focusByRole[selected] || '';
+  focusLine.textContent = selected === 'all' ? '' : 'Matching work first. ' + focusByRole[selected];
   role.style.setProperty('--width', selected === 'all' ? '' : (selected === 'fde' ? '274px' : '212px'));
 }
 function restoreRole() {
   const value = new URL(location.href).searchParams.get('role');
   role.value = Object.hasOwn(focusByRole, value) ? value : 'all';
-  filterProjects();
+  orderProjects();
 }
 role.addEventListener('change', () => {
-  filterProjects();
+  orderProjects();
   if (location.protocol === 'file:') return;
   const url = new URL(location.href);
   if (role.value === 'all') url.searchParams.delete('role');
@@ -68,7 +69,7 @@ window.addEventListener('pageshow', restoreRole);
 window.addEventListener('popstate', restoreRole);
 share.addEventListener('click', async () => {
   const url = new URL(location.href);
-  url.hash = 'work';
+  url.hash = 'projects';
   try {
     await navigator.clipboard.writeText(url.href);
     share.textContent = 'Link copied';
@@ -91,14 +92,17 @@ cat.addEventListener('click', () => {
 const dialog = document.querySelector('dialog');
 const details = dialog.querySelector('.details');
 for (const project of projects) {
-  const trigger = project.querySelector('button');
+  const heading = project.querySelector('h3');
+  const trigger = document.createElement('button');
+  trigger.append(...heading.childNodes);
+  heading.append(trigger);
+  const story = project.querySelector('.case-text');
+  story.remove();
   trigger.setAttribute('aria-haspopup', 'dialog');
   trigger.addEventListener('click', () => {
-    const title = document.createElement('h2');
-    title.id = 'project-title';
-    title.textContent = trigger.textContent.trim();
-    details.replaceChildren(project.querySelector('.mono').cloneNode(true), title,
-      project.querySelector('template').content.cloneNode(true));
+    details.querySelector('.mono').textContent = project.querySelector('.mono').textContent;
+    details.querySelector('#project-title').textContent = trigger.textContent.trim();
+    details.querySelector('.case-body').replaceChildren(story);
     dialog.showModal();
     dialog.scrollTop = 0;
   });

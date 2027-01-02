@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="version" content="2.6">
+<title>Deep Talreja | AI Product Engineer, Product Management</title>
+<meta name="robots" content="noindex, nofollow">
+<meta name="description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
+<link rel="canonical" href="https://deeptalreja.me/">
+<meta property="og:title" content="Deep Talreja | AI Product Engineer, Product Management">
+<meta property="og:description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
+<meta property="og:url" content="https://deeptalreja.me/">
+<meta property="og:image" content="https://deeptalreja.me/og.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Deep Talreja, AI Product Engineer. I build AI products and get them live.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Deep Talreja | AI Product Engineer, Product Management">
+<meta name="twitter:description" content="I build AI products and get them live, covering both product management and engineering. See the products, public demos and the decisions behind them.">
+<meta name="twitter:image" content="https://deeptalreja.me/og.png">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#ff6b4a">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23ff6b4a'/%3E%3Cpath d='M8 17l6 6L25 9' fill='none' stroke='%231d1220' stroke-width='4.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700;800&display=swap">
+<style>
+:root{color-scheme:light;--hot:#ff6b4a;--hot-deep:#e2492a;--ink:#1d1220;--soft:#5a4d5e;--line:#e4dce4;--blue:#2430a8;--pale:#e9ebff;--blush:#ffe6df;--white:#fff}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{margin:0;background:var(--white);color:var(--ink);font:17px/1.55 "Schibsted Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
+h1,h2,h3,p,ul,ol,dl,dd,figure,blockquote{margin:0}
+h1,h2,h3{line-height:1.08;letter-spacing:-.022em;text-wrap:balance}
+h2{font-size:clamp(30px,4.2vw,46px);font-weight:800}
+h3{font-size:24px;font-weight:700}
+img,svg{display:block;max-width:100%;height:auto}
+a{color:var(--blue);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a:hover{text-decoration-thickness:3px}
+:focus-visible{outline:3px solid var(--blue);outline-offset:3px;border-radius:4px}
+.band{padding:clamp(44px,6vw,80px) max(5vw,18px)}
+.in{max-width:1200px;margin:0 auto}
+.lead{max-width:60ch;margin-top:14px;font-size:18px}
+
+/* first screen */
+.top{background:var(--hot);padding-top:0}
+.bar{position:sticky;top:0;z-index:5;background:var(--hot);padding:0 max(5vw,18px)}
+.nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:0 24px;padding:8px 0}
+.nav a{color:var(--ink);text-decoration:none;font-weight:600;display:inline-flex;align-items:center;min-height:44px}
+.nav a:hover{text-decoration:underline;text-decoration-thickness:2px}
+.nav .me{font-weight:800;font-size:20px;letter-spacing:-.02em}
+.nav div{display:flex;flex-wrap:wrap;gap:0 24px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.08fr);gap:clamp(32px,5vw,72px);align-items:center;padding-top:clamp(24px,5vw,64px)}
+.hero h1{font-size:clamp(40px,5vw,64px);font-weight:800;line-height:1.04;letter-spacing:-.04em}
+.hero .say{font-size:clamp(18px,1.6vw,20px);margin-top:26px;max-width:44ch}
+.hero .say+.say{margin-top:14px;font-weight:600}
+.iam{display:none}
+.cred{margin-top:20px;font-size:16px}
+
+/* products */
+.work{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(40px,5vw,64px) clamp(24px,3.4vw,44px);margin-top:clamp(36px,5vw,60px)}
+.work article{display:flex;flex-direction:column}
+.work figure{border-radius:20px;overflow:hidden}
+.work .pic{display:block}
+.work .pic:hover{opacity:.92}
+.work h3{margin-top:22px;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center}
+.tag{font-size:14px;font-weight:600;letter-spacing:0;color:var(--ink);border:1.5px solid var(--ink);border-radius:999px;padding:2px 11px}
+.work p{margin:9px 0 6px;max-width:52ch}
+.work .cap{color:var(--soft);font-size:16px}
+.vid{display:inline-flex;align-items:center;align-self:flex-start;gap:9px;min-height:44px;margin-top:auto;font-weight:700}
+.vid::before{content:"";border-left:11px solid;border-block:6.5px solid transparent}
+.case{margin-top:clamp(40px,5vw,60px);background:var(--pale);border-radius:20px;padding:clamp(22px,3vw,34px)}
+.case dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:22px 32px;margin-top:20px}
+.case dt{font-weight:700}
+.case dd{margin-top:5px;font-size:16px}
+.after{margin-top:clamp(36px,4vw,52px);padding-top:36px;border-top:2px solid var(--ink);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px clamp(24px,3.4vw,44px)}
+.after h3{font-size:20px}
+.after p{margin-top:8px}
+.paper{margin-top:32px;max-width:76ch}
+.paper+.paper{margin-top:12px}
+
+/* background */
+.past{display:grid;grid-template-columns:260px minmax(0,1fr);gap:36px clamp(36px,5vw,64px)}
+.face{width:100%;border-radius:20px}
+blockquote{margin-top:26px;font-size:18px;max-width:36ch}
+blockquote footer{margin-top:12px;font-size:16px;color:var(--ink)}
+.jobs{list-style:none;padding:0;margin-top:28px}
+.jobs li{padding:20px 0;border-top:1px solid var(--line)}
+.jobs li:last-child{padding-bottom:0}
+.jobs h3{font-size:18px;line-height:1.25;letter-spacing:-.01em}
+.jobs span{font-size:16px}
+.jobs p{margin-top:6px;max-width:64ch}
+
+/* next + end */
+.next{background:var(--blue);color:#fff}
+.next{padding-block:clamp(30px,3.4vw,44px)}
+.next h2{font-size:clamp(24px,2.6vw,32px)}
+.next .in{display:grid;grid-template-columns:minmax(0,1fr) 230px;gap:clamp(24px,5vw,72px);align-items:center}
+.next p{margin-top:10px;max-width:62ch}
+.end{background:var(--blush)}
+.end h2{font-size:clamp(30px,3.6vw,44px);max-width:22ch}
+.ver{margin-top:36px;font-size:15px}
+.go{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}
+.go a{display:inline-flex;align-items:center;min-height:52px;padding:10px 24px;border-radius:999px;background:var(--ink);color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--ink)}
+.go a+a{background:transparent;color:var(--ink)}
+.go a:hover{text-decoration:underline}
+
+@media(max-width:900px){
+ .case dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .hero,.past{grid-template-columns:minmax(0,1fr)}
+ .story{grid-template-columns:minmax(0,1fr)}
+ .past>div:first-child{display:grid;grid-template-columns:clamp(104px,28vw,200px) minmax(0,1fr);gap:20px;align-items:start}
+ blockquote{margin-top:0}
+ .card .chat{min-height:340px}
+}
+@media(max-width:640px){
+ .work,.after,.case dl{grid-template-columns:minmax(0,1fr)}
+ .next .in{grid-template-columns:minmax(0,1fr) 92px;gap:18px}
+ .nav{padding:4px 0}
+ .nav .me{display:none}
+ .iam{display:inline;font-weight:700}
+ .nav div{gap:0;width:100%;justify-content:space-between;font-size:16px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .a.in-now{animation:rise .28s ease-out}
+ @keyframes rise{from{opacity:.2;transform:translateY(8px)}to{opacity:1;transform:none}}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* first screen */
+.top{padding-bottom:0}
+.hero{grid-template-columns:minmax(0,1fr) minmax(0,1.06fr);padding-top:clamp(12px,2.4vw,34px);padding-bottom:clamp(28px,3.4vw,48px);gap:clamp(28px,4vw,60px)}
+.who{font-size:clamp(21px,2vw,27px);font-weight:700;letter-spacing:-.02em;line-height:1.2}
+.hero h1{font-size:clamp(45px,6.3vw,88px);line-height:.96;letter-spacing:-.05em;margin-top:14px}
+.hero .say{margin-top:22px;max-width:40ch}
+.hero .say+.say{margin-top:10px}
+.hero .go{margin-top:24px}
+.wall{position:relative;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.t{display:flex;flex-direction:column;background:var(--ink);color:#fff;border-radius:20px;overflow:hidden;text-decoration:none}
+.t span{padding:9px 16px;min-height:44px;font-weight:700;display:flex;align-items:center;gap:9px}
+.t span::before{content:"";border-left:10px solid;border-block:6px solid transparent}
+.t svg{width:100%}
+.t em{font-style:normal;font-weight:500;font-size:14px;line-height:1.3;white-space:nowrap}
+.t3 span{flex-wrap:wrap;gap:0 9px;align-content:center}
+@media(min-width:901px) and (max-width:1360px){.hero .go a{padding:10px 19px}.hero .go{gap:8px}}
+@media(min-width:901px) and (max-height:800px){.hero{padding-top:4px;padding-bottom:20px}.hero h1{font-size:clamp(45px,5vw,72px);margin-top:8px}.hero .say{margin-top:14px;font-size:18px}.hero .go{margin-top:16px}.wall{max-width:520px;margin-left:auto}.proof{padding-block:18px}.proof dt{font-size:44px}.proof dd{margin-top:4px;font-size:15px}}
+.t:hover{text-decoration:underline}
+.wall img{position:absolute;left:50%;top:50%;width:31%;border-radius:50%;transform:translate(-50%,-50%);border:clamp(6px,.8vw,11px) solid var(--hot);pointer-events:none}
+.proof{background:var(--ink);color:#fff;margin:0 calc(-1*max(5vw,18px));padding:clamp(22px,2.6vw,34px) max(5vw,18px)}
+.proof dl{display:grid;grid-template-columns:.8fr 1fr 1fr 1.15fr;gap:20px clamp(20px,3vw,44px)}
+.proof div div{display:flex;flex-direction:column}
+.proof dt{font-size:clamp(42px,4.8vw,68px);font-weight:800;line-height:1;letter-spacing:-.05em;white-space:nowrap}
+.proof dd{margin-top:8px;font-size:16px;line-height:1.4}
+/* case, launches, quote */
+.deep{background:var(--blue);color:#fff}
+.deep h2{max-width:20ch}
+.big{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px clamp(24px,4vw,60px);margin-top:clamp(30px,4vw,52px)}
+.big b{display:block;font-size:clamp(46px,5.4vw,76px);line-height:1;letter-spacing:-.05em;font-weight:800;white-space:nowrap}
+.big p{margin-top:10px;max-width:32ch;font-size:18px}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px clamp(24px,4vw,60px);margin-top:clamp(30px,4vw,48px);padding-top:28px;border-top:1.5px solid #7d88ee}
+.steps h3{font-size:20px}.steps p{margin-top:6px;max-width:44ch}
+.led{background:var(--blush)}
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,90px);align-items:center}
+.two p{margin-top:16px;font-size:18px;max-width:52ch}
+.led blockquote{margin:0;max-width:none;font-size:clamp(23px,2.5vw,33px);line-height:1.24;font-weight:700;letter-spacing:-.02em}
+.led blockquote footer{font-size:16px;font-weight:400;letter-spacing:0;line-height:1.5;margin-top:18px}
+.ask{display:grid;grid-template-columns:minmax(0,.7fr) minmax(0,1fr);gap:clamp(28px,5vw,72px);align-items:start;margin-top:52px;padding-top:44px;border-top:1.5px solid #b9bff0}
+.ask h3{font-size:clamp(28px,3vw,40px);font-weight:800}
+.ask .lead{font-size:18px}
+.ask .chat{min-height:330px}
+.past{display:block}.past .jobs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(28px,5vw,72px)}
+.after{border-top:0;padding-top:0}
+@media(max-width:900px){.hero,.two,.ask{grid-template-columns:minmax(0,1fr)}.proof dl{grid-template-columns:repeat(2,minmax(0,1fr))}.past .jobs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){
+ .proof dt{font-size:clamp(33px,10.4vw,46px)}
+ .big,.steps{grid-template-columns:minmax(0,1fr)}
+ .hero{gap:22px}.hero .say{margin-top:14px}.hero .go{margin-top:18px;gap:8px}.hero .go a{min-height:48px;padding:8px 18px}
+ .t{border-radius:14px}.t span{padding:6px 10px;font-size:15px;gap:7px}.wall{gap:8px}
+}
+@media(prefers-reduced-motion:no-preference){
+ .wall .t{animation:pop .5s cubic-bezier(.2,.9,.3,1.1) backwards}.t1{animation-delay:.08s!important}.t2{animation-delay:.16s!important}.t3{animation-delay:.24s!important}
+ @keyframes pop{from{transform:translateY(26px) scale(.96)}to{transform:none}}
+}
+.sc{background:var(--p);color:var(--i);border-radius:22px;padding:clamp(18px,2.4vw,30px);display:grid;gap:14px;align-content:center;font-size:16px;line-height:1.4;width:100%}
+.sc p{max-width:88%}
+.sc .me{justify-self:end;background:var(--i);color:var(--p);border-radius:18px 18px 4px 18px;padding:10px 16px;font-weight:600}
+.sc .no{justify-self:start;border:2px solid var(--a);border-radius:18px 18px 18px 4px;padding:9px 15px;font-weight:600}
+.sc .two2{display:grid;grid-template-columns:1.15fr 1fr;gap:14px}
+.sc .box{background:var(--l);border-radius:14px;padding:16px;display:grid;gap:10px;align-content:center;min-height:150px;position:relative}
+.sc .tall{min-height:190px}
+.sc .ln{display:block;height:9px;border-radius:5px;background:var(--i);opacity:.78}
+.sc .doc .ln{opacity:.25}
+.sc .doc .mark{background:var(--a);opacity:1;height:15px;width:96%}
+.sc .cite{background:var(--a);color:var(--p);font-weight:700;font-size:14px;width:24px;height:24px;border-radius:50%;display:grid;place-items:center}
+.sc small{font-size:14px;font-weight:700}
+.sc .code code{font:600 14px/1.5 ui-monospace,Menlo,monospace}
+.sc .ok{font-size:14px;font-weight:700;display:flex;gap:8px;align-items:center}
+.sc .ok::before{content:"";width:7px;height:12px;border:solid var(--a);border-width:0 3px 3px 0;transform:rotate(42deg) translate(-2px,-2px);margin:0 4px}
+.sc .bars{display:flex;align-items:flex-end;gap:9px;height:130px;border-bottom:3px solid var(--i)}
+.sc .tall .bars{height:160px}
+.sc .bars i{flex:1;background:var(--i);opacity:.26;border-radius:5px 5px 0 0;transform-origin:bottom}
+.sc .bars .hot{background:var(--a);opacity:1}
+.sc .chips{display:flex;flex-wrap:wrap;gap:8px}
+.sc .chips span{border:2px solid var(--i);border-radius:99px;padding:5px 14px;font-weight:600;font-size:15px}
+.sc .chips .on{background:var(--a);border-color:var(--a);color:var(--p)}
+.sc .src{font-size:15px;font-weight:700}
+.sc .cmp{display:grid;grid-template-columns:1fr 1fr auto;gap:10px;align-items:center}
+.sc .cmp b:nth-child(2){grid-column:2/4}
+.sc .cmp span{background:var(--l);border-radius:9px;padding:11px 12px;font-weight:600}
+.sc .cmp em{font-style:normal;font-size:14px;font-weight:700}
+.sc .cmp .bad{background:var(--a);color:var(--p);border-radius:99px;padding:3px 11px}
+.sc .cmp .gone{opacity:.6;font-weight:400}
+
+
+.story1{background:var(--blue);color:#fff;border-radius:26px;padding:clamp(24px,4vw,56px);margin:clamp(28px,4vw,48px) 0 0}.story1 h3{font-size:clamp(30px,3.6vw,50px);font-weight:800;letter-spacing:-.035em}.story1 .big{margin-top:clamp(24px,3vw,40px)}
+.trio a{color:inherit;font-weight:700}
+.led blockquote{font-size:clamp(28px,4vw,54px);line-height:1.12;font-weight:800;letter-spacing:-.035em}.led blockquote footer{margin-top:24px}
+.enter{padding-bottom:clamp(26px,3.4vw,44px)}
+.room{padding:clamp(40px,5vw,76px) max(5vw,18px)}
+.rg{display:grid;grid-template-columns:minmax(0,.82fr) minmax(0,1.18fr);gap:clamp(24px,3vw,44px) clamp(28px,5vw,80px);align-items:center}
+.room h3{font-size:clamp(42px,5.4vw,76px);font-weight:800;letter-spacing:-.05em;line-height:.96}
+.room .tag{color:inherit;border-color:currentColor;display:inline-block;vertical-align:middle;line-height:1.4}
+.line{font-size:clamp(20px,1.9vw,25px);line-height:1.3;margin-top:16px}
+.room .vid{color:inherit;margin-top:14px;font-size:18px}.room .cap{font-size:16px;max-width:42ch}
+.trio{grid-column:1/-1;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px clamp(24px,4vw,60px);border-top:2px solid;padding-top:22px}
+.trio dt{font-weight:800}.trio dd{margin-top:5px;font-size:17px;max-width:44ch}
+.trio b{display:block;font-size:clamp(40px,4.4vw,60px);line-height:1;letter-spacing:-.05em;font-weight:800;margin:6px 0 8px}
+.think{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px)}
+.think li{display:grid;grid-template-columns:1fr 1.15fr 1.1fr 1.45fr;gap:12px clamp(18px,2.6vw,36px);padding:26px 0;border-top:2px solid var(--ink);align-items:start}
+.think li:last-child{padding-bottom:0}
+.think h3{font-size:clamp(23px,2vw,28px);font-weight:800}.think span{display:block;margin-top:6px;font-size:15px;font-weight:700;color:var(--blue)}
+.did{background:var(--hot);border-radius:16px;padding:13px 18px 16px;font-weight:700;font-size:20px;line-height:1.25}.did small{display:block;font-size:15px;font-weight:600;margin-bottom:3px}
+@media(min-width:1100px){.sc{font-size:19px;gap:18px;padding:36px}.sc .box{min-height:210px;padding:22px}.sc .bars{height:180px}.sc .code code{font-size:17px}.sc .cmp span{padding:18px 16px}.sc .ln{height:12px}.sc .doc .mark{height:20px}}
+@media(max-width:1000px){.think li{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:900px){.rg,.trio{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.think li{grid-template-columns:minmax(0,1fr)}.sc .two2{gap:9px}.sc .box{padding:12px;min-height:138px}.sc .code code{font-size:12.5px}.sc .cmp{grid-template-columns:1fr 1fr;gap:7px;font-size:15px}.sc .cmp b:nth-child(2){grid-column:auto}.sc .cmp em{grid-column:1/3;justify-self:center;margin-bottom:5px}}
+@media(prefers-reduced-motion:no-preference){@supports(animation-timeline:view()){.sc .bars i{animation:grow linear both;animation-timeline:view();animation-range:entry 10% cover 35%}@keyframes grow{from{transform:scaleY(.12)}to{transform:none}}}}
+
+.hero h1{font-size:clamp(45px,5.7vw,82px);margin-top:10px}.hero .say.pm{font-weight:700;font-size:clamp(19px,1.5vw,22px);line-height:1.3;max-width:44ch;margin-top:18px}.hero .say.pm+.say{font-weight:400;margin-top:10px;max-width:50ch;font-size:17px;line-height:1.45}.hero .say.pm+.say+.say{font-weight:600;margin-top:10px}
+.cap1{text-transform:capitalize}.wide+.cap1{text-transform:none}
+.pr{background:var(--blue);color:#fff}
+.prh{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,300px);gap:clamp(24px,5vw,72px);align-items:center}
+.prh h3{font-size:clamp(42px,5.4vw,76px);font-weight:800;letter-spacing:-.05em;line-height:.96}.prh .line{max-width:48ch}
+.cards{list-style:none;padding:0;margin-top:clamp(28px,4vw,48px);display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.cards li{background:#fff;color:var(--ink);border-radius:20px;padding:22px 24px 24px;display:grid;grid-template-rows:auto auto auto 1fr;grid-row:auto}
+.cards h4{margin:0;font-size:17px;font-weight:600;line-height:1.3;color:var(--blue)}
+.yes2{font-size:clamp(22px,1.9vw,26px);font-weight:800;letter-spacing:-.025em;line-height:1.14;margin-top:8px}
+.not{margin-top:12px;font-size:16px;line-height:1.35}.not span{font-weight:700}
+.why{margin-top:14px;padding-top:14px;border-top:1.5px solid var(--line);font-size:16px;line-height:1.45}
+.lim{margin-top:24px;max-width:80ch}
+.sub{font-size:clamp(28px,3.2vw,40px);font-weight:800;letter-spacing:-.03em}
+.story1{margin-top:26px}.where{display:block;margin-top:8px;font-size:15px;font-weight:700}
+.story1{background:var(--blush);color:var(--ink)}.where{color:var(--blue)}
+@media(min-width:901px) and (max-height:800px){.hero .pm{font-size:18px;margin-top:12px}.hero .say.pm+.say{font-size:16px;margin-top:8px}.hero .say.pm+.say+.say{font-size:17px;margin-top:8px}}
+@media(max-width:1000px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cards{grid-template-columns:minmax(0,1fr)}.prh{display:block;position:relative}.prh svg{position:absolute;right:0;top:0;width:104px}.wide{display:none}.wide+.cap1{text-transform:capitalize}.hero .say.pm{margin-top:14px}.hero h1{font-size:45px}}
+
+.say a{color:inherit}
+.ai{background:var(--ink);color:#fff}
+.flow{list-style:none;padding:0;margin-top:clamp(26px,3.4vw,42px);display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.flow li{background:#33243a;border-radius:14px;padding:16px 18px;font-weight:700;line-height:1.3;position:relative}
+.flow li+li::before{content:"";position:absolute;left:-13px;top:50%;border-left:11px solid var(--hot);border-block:8px solid transparent;transform:translateY(-50%);z-index:1}
+.rules{list-style:none;padding:0;margin-top:clamp(30px,4vw,52px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(32px,6vw,88px)}
+.rules li{border-top:2px solid #6b5a73;padding:24px 0 30px}
+.rules h3{font-size:clamp(25px,2.5vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;color:var(--hot);margin:8px 0 12px}
+.rules p{max-width:52ch}
+.chips2{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:12px}.chips2 span{border-radius:99px;padding:4px 14px;font-weight:700;font-size:15px;display:inline-flex;align-items:center;gap:8px}
+.chips2 span::before{content:"";width:9px;height:9px;border-radius:50%;background:currentColor}.w1{background:#c3c8f7;color:#2430a8}.w2{background:#ffe6df;color:#a32c12}
+@media(max-width:900px){.flow{grid-template-columns:minmax(0,1fr);gap:14px}.flow li{padding:12px 18px}.flow li+li::before{left:26px;top:-7px;border:0;border-top:10px solid var(--hot);border-inline:8px solid transparent;transform:translateY(-50%)}}
+@media(max-width:760px){.rules{grid-template-columns:minmax(0,1fr)}}
+
+.story1.tech{padding:clamp(24px,2.8vw,40px) clamp(24px,4vw,56px)}.story1.tech h3{margin-top:6px;max-width:none;font-size:clamp(30px,2.9vw,42px)}.tech p b{font-weight:800}
+.tq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.15fr);gap:24px clamp(24px,4vw,56px);align-items:center;margin-top:14px}
+.tq figure{margin:0;background:#fff;border-radius:18px;padding:18px 20px 12px}.tq figcaption{font-size:15px;margin-top:10px}
+.path{display:flex;flex-wrap:wrap;align-items:center;gap:8px;font-size:16px;font-weight:700}.path+.path{margin-top:12px}.path b{flex:0 0 58px}
+.path span{border-radius:10px;padding:6px 12px}.path .q{background:var(--ink);color:#fff}.path .bad{background:#ffe6df;color:#a32c12}.path .ok{background:#c3c8f7;color:#1d2a8f}
+.path i,.ba i{width:0;border-left:9px solid currentColor;border-block:6px solid transparent}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:28px clamp(24px,4vw,56px);margin-top:22px;align-items:stretch}.two>div{margin:0!important;border-top:2px solid;padding-top:14px;display:flex;flex-direction:column}
+.two h4{font-size:22px;font-weight:800;letter-spacing:-.02em;line-height:1.2;margin:0 0 10px}.two p{margin-top:6px}
+.two .ba{margin-top:auto;padding-top:18px;display:flex;flex-wrap:wrap;align-items:center;gap:4px 14px;font-weight:800;letter-spacing:-.045em;line-height:1}.ba span{font-size:clamp(24px,2.4vw,32px);letter-spacing:-.03em}.ba strong{font-size:clamp(40px,4.4vw,60px);font-weight:800}
+.lim{margin-top:18px;font-size:16px;max-width:none}
+@media(max-width:900px){.tq,.two{grid-template-columns:minmax(0,1fr)}.two .ba{margin-top:0}}
+
+.skip{position:absolute;left:12px;top:-80px;z-index:9;background:var(--ink);color:#fff;font-weight:700;padding:12px 20px;border-radius:8px}.skip:focus{top:10px;outline:3px solid #fff;outline-offset:-6px;border-radius:8px}main:focus{outline:0}
+#data,#factbook,.pr,.ai,.proof{--ring:#fff}.cards li,.sc{--ring:var(--blue)}:focus-visible{outline-color:var(--ring,var(--blue))}
+.t{position:relative}.t3 span{flex-wrap:nowrap}.t em{position:absolute;right:10px;bottom:53px;background:#fff;color:var(--ink);border:1.5px solid var(--ink);border-radius:99px;padding:1px 10px;font-weight:600;font-size:14px}
+.lim{max-width:37em}
+@media(max-width:640px){.nav div{flex-wrap:nowrap}.nav div a{flex:1 1 auto;justify-content:center}.nav div a:first-child{justify-content:flex-start}.nav div a:last-child{justify-content:flex-end}.nav div a[href="#ai"]{min-width:44px}
+ .t em{right:6px;bottom:49px;padding:0 8px;font-size:13px}
+ .tq figure{display:grid;grid-template-columns:auto minmax(0,1fr);gap:0 22px}.path{flex-direction:column;align-items:flex-start;flex-wrap:nowrap}.path+.path{margin-top:0}.path b{flex:none}.path span{padding:6px 10px;font-size:15px}.path i{border:0;border-top:9px solid;border-inline:6px solid transparent;margin-left:18px}.tq figcaption{grid-column:1/-1}}
+@media(max-width:345px){.nav div{font-size:14px}.nav div a[href="#ai"]{min-width:30px}.t span{font-size:13.5px;padding:6px 8px;gap:5px;white-space:nowrap}}
+.fine{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px clamp(24px,4vw,56px);margin-top:20px;padding-top:16px;border-top:2px solid;font-size:16px}.fine>p:first-child{font-size:20px;line-height:1.4;font-weight:600}.fine>p:first-child b{font-weight:800}
+@media(max-width:900px){.fine{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:640px){.story1.tech{padding:22px 20px;margin-inline:-6px}.tq p,.two p,.pb{font-size:16px;line-height:1.45}.tq{gap:16px}.tq figure{padding:14px 16px 10px}.two{gap:20px}.two h4{font-size:20px;margin-bottom:6px}.two .ba{padding-top:12px}.fine{font-size:15px;line-height:1.45;gap:12px}.fine>p:first-child{font-size:17px}}
+.flow li{padding:18px 18px 20px}.flow b{display:block;font-size:18px;font-weight:800;line-height:1.2;letter-spacing:-.01em}.flow p{font-weight:400;font-size:16px;line-height:1.45;margin-top:8px;color:#efe8f1}.flow .me1{background:#ffe6df;color:var(--ink)}.flow .me1 p{color:inherit}
+@media(max-width:900px){.flow li{padding:14px 18px 16px}.flow p{margin-top:4px;max-width:56ch}}
+@media(min-width:901px) and (max-width:1240px){.flow{grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.flow li:nth-child(3)::before{display:none}}
+@media(min-width:901px){.flow{gap:12px}.flow li+li::before{left:-12px}}
+@media(min-width:901px) and (max-width:1240px){.flow{gap:14px}}
+@media(max-width:640px){.hero h1{word-spacing:.06em}}
+@media(max-width:412px){.hero h1{word-spacing:.09em}}
+.exam{background:#e9ebff;color:var(--ink);border-radius:18px;padding:clamp(22px,2.6vw,36px);margin-top:clamp(18px,2vw,26px);display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:22px clamp(24px,4vw,56px);align-items:center}.rules+.exam{margin-top:10px}
+.exam .now{display:inline-block;border:1.5px solid;border-radius:99px;padding:0 11px;font-weight:700;font-size:14px;margin-bottom:10px}.exam h3{font-size:clamp(25px,2.5vw,36px);font-weight:800;letter-spacing:-.03em;line-height:1.1;margin-bottom:10px}.exam h3+p{font-size:17px;line-height:1.5;max-width:58ch}
+.wall2{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:8px;font-size:15px;line-height:1.35}.wall2 p{background:#fff;border-radius:12px;padding:14px 16px}.wall2 b{display:block;font-size:16px}.wall2 i{font-style:normal;font-weight:700;font-size:13px;background:var(--blue);color:#fff;border-radius:99px;padding:3px 10px}
+@media(max-width:900px){.exam{grid-template-columns:minmax(0,1fr);gap:16px}}
+@media(max-width:640px){.exam{padding:18px}.exam h3+p{font-size:16px;line-height:1.45}.wall2{font-size:13.5px}.wall2 p{padding:9px 10px}.wall2 b{font-size:14px}.wall2{gap:6px;grid-template-columns:minmax(0,1fr) auto auto}.wall2 span{white-space:nowrap}.wall2 i{font-size:12px;padding:2px 7px}.ai .flow{gap:10px}.ai .flow li{padding:11px 16px 12px}.ai .flow p{line-height:1.38;margin-top:2px}.ai .flow li+li::before{top:-5px}}
+.more{margin-top:14px;border-block:2px solid}.more+.more{margin-top:0;border-top:0}.more summary{cursor:pointer;min-height:52px;padding:12px 0;display:flex;align-items:center;justify-content:space-between;gap:18px;font-weight:800;font-size:19px;line-height:1.25;list-style:none}.more summary::-webkit-details-marker{display:none}.more summary::after{content:"+";flex:none;font-size:28px;font-weight:600;line-height:1}.more[open] summary::after{content:"\2212"}
+.more>div{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px clamp(24px,4vw,56px);padding:4px 0 22px;font-size:16px;line-height:1.5}.more p{margin:0!important;max-width:60ch;font-size:16px}.more p b{font-weight:800}
+.fine .more{margin-top:0;align-self:start}.fine .more>div{grid-template-columns:minmax(0,1fr)}.fine .more p{font-size:15px}
+.pr .exam{margin-top:clamp(24px,3vw,40px)}.pr .cards{margin-top:16px}.exam .how{margin-top:12px;font-size:15px;line-height:1.45}.story1.solo{margin-top:0}
+@media(max-width:760px){.more>div{grid-template-columns:minmax(0,1fr)}.more summary{font-size:17px}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+<div class="bar"><div class="in"><nav class="nav" aria-label="Main">
+ <a class="me" href="#top">Deep Talreja</a>
+ <div><a href="#work">Work</a><a href="#decisions"><span class="wide">Product&nbsp;</span><span class="cap1">decisions</span></a><a href="#ai"><span class="wide">How I use&nbsp;</span>AI</a><a href="#background">Background</a><a href="#contact">Contact</a></div>
+</nav></div></div>
+<header class="band top" id="top"><div class="in">
+ <div class="hero">
+  <div>
+   <p class="who">Deep Talreja, AI Product Engineer</p>
+   <h1>I build AI products and get them live.</h1>
+   <p class="say pm">Product management and engineering: who it is for, what comes first, and when it is ready to ship.</p>
+   <p class="say">Product owner, primary developer and architect of IRIS, a family of AI products at New Jersey Institute of Technology, built with a team of five and <a href="#ai">AI coding agents I direct</a>.</p>
+   <p class="say">In Seattle, WA. <span style="display:inline-block">Available from February 1, 2027.</span></p>
+   <div class="go"><a href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS in 24 seconds</a><a href="mailto:deeptalreja77@gmail.com">Email me</a><a href="https://www.linkedin.com/in/deep-talreja">LinkedIn</a></div>
+  </div>
+  <div class="wall"><a class="t t0" href="https://iris-ai.njit.edu/video/iris-chat" aria-label="Watch the IRIS Chat video"><span>IRIS Chat</span><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#ffb8a6"/>
+     <g fill="#c3c8f7"><rect x="386" y="52" width="122" height="156" rx="8" transform="rotate(7 447 130)"/></g>
+     <g transform="rotate(3 420 150)"><rect x="362" y="66" width="122" height="156" rx="8" fill="#fff"/><g fill="#e4dce4"><rect x="380" y="88" width="84" height="8" rx="4"/><rect x="380" y="106" width="70" height="8" rx="4"/><rect x="380" y="142" width="84" height="8" rx="4"/><rect x="380" y="160" width="58" height="8" rx="4"/><rect x="380" y="178" width="78" height="8" rx="4"/></g><rect x="376" y="120" width="94" height="15" rx="4" fill="#2430a8"/></g>
+     <rect x="52" y="78" width="250" height="188" rx="18" fill="#1d1220" opacity=".16" transform="translate(0 12)"/>
+     <rect x="52" y="78" width="250" height="188" rx="18" fill="#fff"/>
+     <g fill="#1d1220"><rect x="78" y="108" width="186" height="11" rx="5"/><rect x="78" y="132" width="130" height="11" rx="5"/><rect x="78" y="172" width="198" height="11" rx="5"/><rect x="78" y="196" width="156" height="11" rx="5"/><rect x="78" y="226" width="96" height="11" rx="5"/></g>
+     <circle cx="226" cy="138" r="11" fill="#2430a8"/>
+     <path d="M238 138C300 138 306 126 370 126" fill="none" stroke="#2430a8" stroke-width="4" stroke-linecap="round"/>
+    </svg></a><a class="t t1" href="https://iris-ai.njit.edu/video/iris-data" aria-label="Watch the IRIS Data video"><span>IRIS Data</span><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#c3c8f7"/>
+     <rect x="44" y="50" width="222" height="58" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="66" y="68" width="150" height="8" rx="4"/><rect x="66" y="84" width="104" height="8" rx="4"/></g>
+     <path d="M110 118V160" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M101 152l9 10 9-10" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+     <rect x="44" y="174" width="172" height="102" rx="12" fill="#2430a8"/><g fill="#c3c8f7"><rect x="62" y="194" width="52" height="8" rx="4"/><rect x="62" y="212" width="104" height="8" rx="4"/><rect x="62" y="230" width="78" height="8" rx="4"/><rect x="62" y="248" width="94" height="8" rx="4"/></g>
+     <circle cx="216" cy="225" r="23" fill="#1d1220"/><path d="M205 226l8 8 14-16" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+     <path d="M250 225h34" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M276 216l10 9-10 9" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+     <rect x="304" y="62" width="212" height="226" rx="16" fill="#1d1220" opacity=".16"/><rect x="304" y="50" width="212" height="226" rx="16" fill="#fff"/>
+     <g fill="#c3c8f7"><rect x="326" y="180" width="30" height="72" rx="4"/><rect x="366" y="148" width="30" height="104" rx="4"/><rect x="446" y="128" width="30" height="124" rx="4"/></g><rect x="406" y="92" width="30" height="160" rx="4" fill="#2430a8"/><rect x="322" y="252" width="176" height="4" rx="2" fill="#1d1220"/>
+    </svg></a><a class="t t2" href="https://iris-ai.njit.edu/video/crosscheck" aria-label="Watch the Crosscheck video"><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#2430a8"/>
+     <g fill="#0f1660"><rect x="66" y="54" width="168" height="236" rx="10"/><rect x="342" y="54" width="168" height="236" rx="10"/></g>
+     <g fill="#fff"><rect x="60" y="42" width="168" height="236" rx="10"/><rect x="336" y="42" width="168" height="236" rx="10"/></g>
+     <g fill="#c3c8f7"><rect x="82" y="72" width="124" height="22" rx="5"/><rect x="358" y="104" width="124" height="22" rx="5"/><rect x="82" y="222" width="124" height="22" rx="5"/><rect x="358" y="222" width="124" height="22" rx="5"/></g>
+     <g fill="#e4dce4"><rect x="82" y="112" width="100" height="8" rx="4"/><rect x="82" y="194" width="112" height="8" rx="4"/><rect x="358" y="76" width="112" height="8" rx="4"/><rect x="358" y="194" width="90" height="8" rx="4"/></g>
+     <g fill="#ff6b4a"><rect x="82" y="146" width="124" height="22" rx="5"/><rect x="358" y="156" width="124" height="22" rx="5"/></g>
+     <g fill="none" stroke="#c3c8f7" stroke-width="4"><path d="M206 83C280 83 286 115 358 115"/><path d="M206 233H358"/></g>
+     <path d="M206 157C250 157 310 167 358 167" fill="none" stroke="#ff6b4a" stroke-width="4" stroke-dasharray="8 8"/>
+     <circle cx="282" cy="162" r="19" fill="#ff6b4a"/><path d="M275 155l14 14m0-14l-14 14" stroke="#1d1220" stroke-width="4.5" stroke-linecap="round"/>
+    </svg><span>Crosscheck</span></a><a class="t t3" href="https://iris-ai.njit.edu/video/factbook" aria-label="Watch the IRIS Factbook video (in development)"><svg viewBox="0 0 560 330" aria-hidden="true">
+     <rect width="560" height="330" fill="#ffe6df"/>
+     <g transform="translate(100 4) scale(.8)"><rect x="40" y="58" width="330" height="232" rx="16" fill="#b9361b"/><rect x="40" y="46" width="330" height="232" rx="16" fill="#fff"/>
+     <g fill="#ffb8a6"><rect x="62" y="66" width="76" height="24" rx="12"/><rect x="224" y="66" width="76" height="24" rx="12"/></g><rect x="146" y="66" width="70" height="24" rx="12" fill="#2430a8"/>
+     <g fill="#ffb8a6"><rect x="66" y="176" width="32" height="76" rx="4"/><rect x="110" y="150" width="32" height="102" rx="4"/><rect x="198" y="164" width="32" height="88" rx="4"/><rect x="242" y="134" width="32" height="118" rx="4"/><rect x="286" y="158" width="32" height="94" rx="4"/></g><rect x="154" y="118" width="32" height="134" rx="4" fill="#2430a8"/>
+     <rect x="332" y="110" width="190" height="66" rx="18" fill="#1d1220"/><g fill="#fff"><rect x="354" y="130" width="138" height="8" rx="4"/><rect x="354" y="148" width="92" height="8" rx="4"/></g>
+     <path d="M428 108C428 34 250 6 196 54" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round"/><path d="M212 52l-17 4 1-17" fill="none" stroke="#1d1220" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/></g>
+    </svg><span>IRIS Factbook <em>In development</em></span></a><img src="deep.jpg" width="400" height="400" alt="Deep Talreja"></div>
+ </div>
+</div>
+<div class="proof"><dl class="in">
+ <div><dt>4</dt><dd>AI products in the IRIS family. Three started as my ideas, and one is in development.</dd></div>
+ <div><dt>16</dt><dd>countries in one web and app rollout. I was program lead for its app releases and phase 1 website go-lives.</dd></div>
+ <div><dt>30+</dt><dd>developers, designers and QA on the team I was program lead for, as a Program Manager.</dd></div>
+ <div><dt>IAAI-27</dt><dd>a conference on applied AI, accepted our IRIS paper as a poster. I am the second of five authors.</dd></div>
+</dl></div></header>
+<main id="main" tabindex="-1">
+<section id="work"><div class="band enter"><div class="in"><h2>IRIS, four ways to get an answer</h2><p class="lead">Each one has a short public video of the real product. The drawings here use made-up examples.</p></div></div>
+<article class="room" id="chat" style="background:#ffb8a6;color:#1d1220;--p:#fff;--i:#1d1220;--a:#2430a8;--l:#ffe6df"><div class="in rg">
+ <div><h3>IRIS Chat</h3><p class="line">Cited answers, and an honest no.</p><a class="vid" href="https://iris-ai.njit.edu/video/iris-chat">Watch IRIS Chat (24 sec)</a><p class="cap">In the video: an enrollment question answered with its source, then incognito mode.</p></div>
+ <div class="sc" aria-hidden="true"><p class="me">When is the refund deadline?</p><div class="two2"><div class="box"><i class="ln" style="width:94%"></i><i class="ln" style="width:82%"></i><span class="cite">1</span><i class="ln" style="width:88%"></i><i class="ln" style="width:56%"></i></div><div class="box doc"><small>Source 1</small><i class="ln" style="width:80%"></i><i class="ln mark"></i><i class="ln" style="width:90%"></i><i class="ln" style="width:64%"></i></div></div><p class="me">What will it be in 2040?</p><p class="no">I can’t find that in the sources.</p></div>
+ <dl class="trio"><div><dt>The need</dt><dd>Answers sit across about 17,900 university documents.</dd></div><div><dt>My part</dt><dd>Primary developer and architect. Our directors guided the idea, and a teammate trained the model that routes its questions. <a href="#follow-ups">See one decision up close</a>.</dd></div><div><dt>The test</dt><dd><b>34 of 35</b> On seven questions our sources could not fully answer, asked five times each, the new model said so 34 times. The old one: 21. Offline test.</dd></div></dl>
+</div></article>
+<article class="room" id="data" style="background:#2430a8;color:#fff;--p:#fff;--i:#1d1220;--a:#2430a8;--l:#e9ebff"><div class="in rg">
+ <div><h3>IRIS Data</h3><p class="line">Ask in plain English, get a checked chart.</p><a class="vid" href="https://iris-ai.njit.edu/video/iris-data">Watch IRIS Data (22 sec)</a><p class="cap">In the video: computer science earnings compared across New Jersey colleges, on public US data.</p></div>
+ <div class="sc" aria-hidden="true"><p class="me">Which majors grew the most?</p><div class="two2"><div class="box code"><code>SELECT major,<br>&nbsp; COUNT(*)<br>FROM enrollment<br>GROUP BY major</code><span class="ok">Checked, read-only</span></div><div class="box"><div class="bars"><i style="height:38%"></i><i style="height:54%"></i><i style="height:92%" class=hot></i><i style="height:66%"></i><i style="height:47%"></i></div></div></div></div>
+ <dl class="trio"><div><dt>The need</dt><dd>People kept asking for department numbers, and our documents held only university totals. Now a plain question becomes checked SQL on a read-only database.</dd></div><div><dt>My part</dt><dd>The idea and the product direction were mine.</dd></div><div><dt>What you get</dt><dd>A chart, with the checked SQL behind it. When one count looked wrong, I questioned our own source. <a href="#doubt">Read that story</a>.</dd></div></dl>
+</div></article>
+<article class="room" id="crosscheck" style="background:#c3c8f7;color:#1d1220;--p:#fff;--i:#1d1220;--a:#c23415;--l:#e9ebff"><div class="in rg">
+ <div><h3>Crosscheck</h3><p class="line">Two documents, compared claim by claim.</p><a class="vid" href="https://iris-ai.njit.edu/video/crosscheck">Watch Crosscheck (21 sec)</a><p class="cap">In the video: a handbook PDF against its web page, and a late fee that does not match.</p></div>
+ <div class="sc" aria-hidden="true"><div class="cmp"><b>Handbook</b><b>Web page</b><span>Notice: 30 days</span><span>Notice: 30 days</span><em class="yes">Agree</em><span>Late fee: $25</span><span>Late fee: $40</span><em class="bad">Conflict</em><span>Parking rules</span><span class="gone">Not mentioned</span><em>Only in one</em></div></div>
+ <dl class="trio"><div><dt>The need</dt><dd>Contracts, handbooks and policies can quietly disagree with each other.</dd></div><div><dt>My part</dt><dd>It started as my idea, and I set the product direction.</dd></div><div><dt>What you get</dt><dd>Where they agree, where they conflict, and what only one of them covers.</dd></div></dl>
+</div></article>
+<article class="room" id="factbook" style="background:#1d1220;color:#fff;--p:#fff;--i:#1d1220;--a:#c23415;--l:#ffe6df"><div class="in rg">
+ <div><h3>IRIS Factbook <span class="tag">In development</span></h3><p class="line">Dashboards that move as you chat.</p><a class="vid" href="https://iris-ai.njit.edu/video/factbook">Watch Factbook (2 min 12 sec)</a><p class="cap">In the video: one question about part-time students opening the right chart.</p></div>
+ <div class="sc" aria-hidden="true"><div class="chips"><span>Everyone</span><span>Full-time</span><span class="on">Part-time</span></div><div class="box tall"><div class="bars"><i style="height:44%"></i><i style="height:58%"></i><i style="height:72%"></i><i style="height:51%"></i><i style="height:83%" class=hot></i><i style="height:64%"></i><i style="height:70%"></i></div></div><p class="me">Show me part-time students</p></div>
+ <dl class="trio"><div><dt>The need</dt><dd>A question should take you to the chart that answers it.</dd></div><div><dt>My part</dt><dd>It started as my idea, and I set the product direction.</dd></div><div><dt>What you get</dt><dd>You type a question, and the filters move to the right chart.</dd></div></dl>
+</div></article>
+</section>
+<section id="decisions"><div class="band enter"><div class="in"><h2>Product decisions</h2><p class="lead">What I chose, what I turned down, and why, including when we were wrong.</p><ol class="think"><li><div><h3>Ask, don’t guess</h3><span>Product owner, IRIS</span></div><p>IRIS sent unclear questions to a default topic, so a wrong answer could still look backed by documents.</p><p class="did"><small>What I chose</small>Remove the default and ask</p><p>The next version asked people what they meant. At first it asked too often, so we tuned it.</p></li><li><div><h3>Don’t ask what people can’t know</h3><span>Product owner, IRIS Data</span></div><p>IRIS Data made people choose Standard or Advanced answers. How could they know which one they needed?</p><p class="did"><small>What I chose</small>Take the choice off the page</p><p>The AI proposed a different order. I set the rule for when the system changes mode. The first call is about what the person means, so ask. This one is about how the software works, so don’t.</p></li><li><div><h3>Let the interviews decide</h3><span>Co-founder, ServiceHub AI</span></div><p>I ran more than half of our 20+ customer interviews. We expected trust to be the hard part. People kept bringing up coordination.</p><p class="did"><small>What we chose</small>Change the buyer and the product</p><p>Homeowners were the least willing to pay, so we moved to property teams and changed the product.</p></li><li><div><h3>I loved the look. I cut the chore.</h3><span>A feature the AI pitched</span></div><p>The AI pitched virtual drawers, where each office would check its own rules. It only worked if every office did extra work.</p><p class="did"><small>What I chose</small>Take the extra work out</p><p>The page was rebuilt with no work for the offices.</p></li><li id="doubt"><div><h3>Doubt your own source</h3><span>Product owner, IRIS Data</span></div><p>An IRIS Data count disagreed with another tool’s, while all of our own tests passed.</p><p class="did"><small>What I did</small>Question our own source</p><p>All 32,578 rows were right. Two definitions were swapped in our guide, and in our test answers too. Fixed the same day: 15 of 15 retests passed.</p></li><li><div><h3>Watch a real user</h3><span>Clover Bay, wholesale marketplace</span></div><p>We had recordings of how buyers moved through the site.</p><p class="did"><small>What I did</small>Watch one new buyer’s visit</p><p>I listed eight places where the site failed them. That buyer looked for a steel glass, and the search showed things made of glass.</p></li><li><div><h3>Protect what is already live</h3><span>Program lead, 16-country rollout</span></div><p>The US website release shared code with the UK and Ireland.</p><p class="did"><small>What I chose</small>Hold it until all three were tested</p><p>A change for one country must not break another. I also pushed for written approval and a rollback time in every deployment plan.</p></li></ol><details class="more"><summary>Nine smaller calls on IRIS, and one pass rule</summary><div><p><b>Public data first.</b> I tested the risky part on public data before asking for private data. A cancelled feature’s public file became the first test, and IRIS Data grew from it.</p><p><b>What am I missing?</b> I felt ready to switch IRIS Chat to a new model and asked what I had missed. One setting would have made people wait 6 to 7 seconds for the first word. It was turned off before the switch.</p><p><b>Three fixes, not shipped.</b> A person’s question failed. My bar: the fix must not harm any other question. The first three versions missed that bar, so those three were not shipped.</p><p><b>Find the answer and leave.</b> I design an assistant so people get their answer and go, not so they keep chatting. The AI twice proposed a plain hello. I kept a greeting that says what the tool is for.</p><p><b>Pass rule first, on IRIS Chat.</b> When we chose a new answer model, we wrote the rule first: lose more than 3 points on key facts, and it fails. It passed on 47 questions, asked five times each, and wrote its answers in a median of 2.3 seconds. The old model took 3.6. Offline test.</p><p><b>The new version was worse.</b> The AI called a new IRIS version fully operational. I compared it with the old one and said it was worse. The AI had shortened the instructions, and they were restored. An empty document source was also a cause, and answers improved after I reloaded it.</p><p><b>A missing price.</b> I noticed a model missing from the AI’s price comparison. The AI had misread its price. Five days later that model went live in IRIS Chat.</p><p><b>Why AI here, and why not?</b> Before a presentation I had one question’s full path drawn: three AI steps, with plain code doing the rest.</p><p><b>Fifteen tables down to six.</b> I sent back a 15-table design, because every extra copy is one more place to be wrong. The next design had six. It was a design only.</p><p><b>Lines sized to the wait.</b> My idea for a silent wait in IRIS Chat: short lines that take about two seconds to read. I have not measured the effect.</p></div></details><details class="more"><summary>Kept small on purpose: saved copies, dropped ideas, a card game</summary><div><p><b>Does this data even change?</b> I questioned a live database link for data that changes once or twice a year, and used a saved copy. The gain is less to depend on, not speed.</p><p><b>The page shows facts. The reader decides.</b> For a page that lists university policies, an AI draft marked documents as possibly outdated. I limited the page to what exists, where it is and what it says.</p><p><b>Two questions before building.</b> Does it already exist? Would people trust it with their data? Those questions ended two early ideas.</p><p><b>What a 10 means.</b> A first-time user can do everything without help. I held our product tutorials to that, and the gaps were filled before they went live. No new user was tested.</p><p><b>Side projects.</b> Kabo is a card game I am building. I gave 12 notes from my own play and had each problem repeated before it was fixed, which found a real rule bug. For six hours of unattended work, two AI models had to agree on each small choice, or it waited for me. For a score tracker I cut a cloud database and an Android app, and a server came only when playing with friends needed one.</p></div></details></div></div>
+<div class="band pr"><div class="in"><div class="prh"><div><h3>PRISM</h3><p class="line">My own product, in private preview. When it opens, anyone can ask about US colleges and see the source with every answer.</p></div><svg viewBox="0 0 620 320" role="img" aria-label="Drawing: one line enters a prism and leaves as several coloured lines">
+   <path d="M0 214L262 160" stroke="#fff" stroke-width="9"/>
+   <g><path d="M344 140L620 62V100L350 152Z" fill="#ff6b4a"/><path d="M350 152L620 100V138L356 164Z" fill="#ffb8a6"/><path d="M356 164L620 138V178L362 176Z" fill="#fff"/><path d="M362 176L620 178V220L368 188Z" fill="#c3c8f7"/><path d="M368 188L620 220V266L374 200Z" fill="#7d88ee"/></g>
+   <path d="M306 42L424 262H188Z" fill="#141c74"/><path d="M306 42L424 262L330 236Z" fill="#0d1355"/><path d="M306 42L330 236L188 262Z" fill="#3a47c9"/><path d="M306 42L188 262" stroke="#c3c8f7" stroke-width="4" stroke-linecap="round"/>
+  </svg></div>
+<div class="exam"><div><p class="now">Built and tested. Private preview.</p><h3>Pass mark first. Then the AI came out.</h3><p>Before seeing any PRISM results, I chose the pass marks from options the AI proposed. Three free AI models sat the exam and none passed. Retests failed too, so PRISM runs on written rules. The cost: it asks people to clarify more often.</p></div><div><div class="wall2" aria-hidden="true"><p><b>Builder</b><span>Claude Code</span></p><i>Kept apart</i><p><b>Exam writers</b><span>2 Claude, 2 GPT</span></p></div><p class="how">Claude Code proposed keeping the questions from the builder, and I approved it. Two Claude and two GPT agents wrote the questions. The builder didn’t see them beforehand.</p></div></div>
+<ol class="cards"><li><h4>Who is it for first?</h4><p class="yes2">Data staff, then deans and chairs, then students</p><p class="not"><span>Instead of</span> staff only, which my AI assistant suggested</p><p class="why">When someone asks staff for data, they can point them to PRISM. Deans can explore for themselves. For students, the data is public but tedious to reach.</p></li><li><h4>What goes in version one?</h4><p class="yes2">Use cases first, then the build</p><p class="not"><span>Instead of</span> building straight from a plan</p><p class="why">I started from people I already work with. That gave 17 use cases. Nine are planned for version one; rankings and custom charts wait.</p></li><li><h4>Can I trust the numbers?</h4><p class="yes2">Check them against the official rates</p><p class="not"><span>Instead of</span> accepting an AI report that said “confirmed”</p><p class="why">I had six AI reviewers challenge that report, and nine of its statements were withdrawn. Now all 21,281 graduation rates that can be compared for 2021 to 2024 match.</p></li></ol>
+<details class="more"><summary>Five more PRISM calls, and what is still a belief</summary><div><p><b>Six reviewers, one word.</b> An AI told me the data was confirmed. I called for six reviewers, three each from two AI companies, to try to break the report. All six rejected the word. They worked alone, then compared in round two. Eight checks must now pass before any PRISM number goes public.</p><p><b>Three years ago means from today.</b> When data runs behind, PRISM should say so and show what it has, not quietly answer a different question. The AI recommended counting back from the newest data. I overruled it.</p><p><b>I cut my own process.</b> Two days into choosing PRISM’s model, I cut the voting process I had set up myself, and had a result that night.</p><p><b>Questions are the research.</b> Data staff first, then deans and chairs, then students. A dean cannot ask for data they do not know exists, so the questions people ask should show which dashboards are missing. This is a belief so far. No real users have tested it.</p><p><b>A log of the AI’s mistakes.</b> PRISM’s product log has recorded where the AI failed, and how often I had to repeat myself, since day one. That tells me when to change the method. Once the AI wrote a guide with steps that never happened and insisted they had. I asked “did we really do this?” and it admitted they hadn’t.</p><p><b>One box, official data.</b> One question box works out what you need, instead of separate tools for documents, data and dashboards. I started with ten years of IPEDS, the yearly federal survey of colleges, not made-up sample data.</p></div></details>
+<p class="lim"><b>Limits I set:</b> free tools only. Calculations run in the visitor’s browser for now, and a server comes only if it is needed.</p></div></div>
+<div class="band"><div class="in"><article class="story1 tech solo" id="follow-ups"><p class="where">One technical decision, up close: <span style="white-space:nowrap">IRIS Chat</span></p><h3>The fix worked. Then the test found a second fault.</h3>
+<div class="tq"><p>Imagine asking about fall 2024 enrollment, then typing only “2021?”. IRIS Chat could look in the wrong place, and the search also saw only “2021?”. So the question itself had to be completed, which engineers call query rewriting.</p>
+<figure><div class="path"><b>Before</b><span class="q">2021?</span><i></i><span class="bad">Wrong source</span></div><div class="path"><b>After</b><span class="q">2021?</span><i></i><span class="q">Fall 2021 enrollment?</span><i></i><span class="ok">Right source</span></div><figcaption>Made-up example</figcaption></figure></div>
+<div class="two"><div><h4>1. Which questions should be completed?</h4>
+<p><b>I chose, on the AI’s second recommendation:</b> every question after the first, unless it already names its topic.</p>
+<p class="ba"><span>10 of 18</span><i></i><strong>18 of 18</strong></p><p>short follow-ups that found the right source. Six questions, three runs each.</p></div>
+<div id="overruled"><h4>2. Why was it adding details nobody asked for?</h4>
+<p><b>The AI recommended:</b> hide the earlier answers. <b>I chose:</b> keep them, and tell the model never to take a filter, such as student level, from an answer.</p>
+<p class="ba"><span>4 of 6</span><i></i><strong>0 of 6</strong></p><p>runs with a detail nobody asked for, so lower is better. Two questions, three runs each.</p></div></div>
+<div class="fine"><p><b>My call:</b> follow-ups were already live. I switched them off for users. They came back after this was fixed and I had tried it live.</p><details class="more"><summary>The steps behind both choices, and the limits of the test</summary><div><p><b>First choice.</b> The AI suggested completing only very short questions. I asked about longer follow-ups. The price of my choice: one extra model call on each follow-up, and a risk of carrying the old topic into a new question.</p><p><b>Second choice.</b> The test found details from an earlier answer slipping into the next question. I kept the earlier answers because they can add useful context.</p><p><b>Limits:</b> a small test, in a test environment. It checks the source, not the whole answer. A bigger set, with longer follow-ups and topic changes, had no “before” run. There, 33 of 33 found the right source. After further changes it was 29, 33 and, in the last run, 32. In the 29, three of the four misses searched several sources at once. Follow-ups took about a second longer, only partly from this step.</p></div></details></div></article></div></div></section>
+<section class="band ai" id="ai"><div class="in"><h2>How I work with AI</h2><p class="lead">I direct several AI tools, set the rules, and log my decisions and their mistakes.</p>
+<ol class="flow"><li class="me1"><b>I set the goal and the limits</b><p>Duet, an AI assistant, turns what I want into a clear prompt.</p></li><li><b>Claude Code builds it</b><p>It plans, builds and tests. If something is unclear, it asks instead of guessing.</p></li><li><b>AI models challenge it</b><p>For work that matters, several answer alone, then argue for their picks.</p></li><li class="me1"><b>I decide the close calls</b><p>If they still disagree, it is my call. Clear wins follow rules I set.</p></li></ol><ol class="rules"><li><p class="prob">The AI admitted one made-up label in IRIS Data.</p><h3>One made-up label. Where else?</h3><p>I asked where else it had guessed, and had a second AI check the whole product. It found 48 wording fixes, on the test site within about an hour.</p></li><li><p class="prob">An AI kept asking about things I had already decided.</p><h3>Clear limits on what it can decide</h3><p>On this site, three AI models compare old and new, unlabelled. A clear win goes live, and close calls come to me. IRIS is stricter: every release needs a person’s sign-off.</p></li></ol><details class="more"><summary>Who checks the AI’s plan, and who checks me</summary><div><p><b>No AI checks its own plan.</b> Others review a plan separately, then debate, then it is fixed. I stopped a model test that was already running because only one model had planned it. Six reviewers changed the plan before it ran again.</p><p><b>Second opinion, no hints.</b> I ask a second AI and hide the first one’s view, so it can’t just agree. On an early idea, the second AI disagreed on positioning and caught a mistake in the brief.</p><p><b>The AI must be able to correct us.</b> The AI had written into the team’s setup that it should trust the conversation over the documents. I reversed it: verified facts check the people too.</p><p><b>Working, or waiting.</b> Silence looked the same whether an AI was busy or waiting for me. Now every reply says which.</p><p><b>One dated list of decisions.</b> None of my AI tools could tell which of my answers was newest. The newest entry wins, and if dates do not settle a clash, the AI asks me.</p></div></details></div></section>
+<section class="band led"><div class="in">
+ <blockquote>“Even during the most intense moments, Deep knew how to release the pressure with well thought out explanations and business oriented solutions.”
+    <footer><strong>Heather Crofts</strong>, client director on my Accenture project, in a public 2022 recommendation</footer></blockquote>
+</div></section>
+<section class="band"><div class="in">
+ <h2>Who did what on IRIS</h2>
+ <div class="after">
+   <div><h3>What was mine</h3><p>I am the product owner and research lead. I set the product direction, the architecture and the evaluation, and I coordinated releases. IRIS Data, Crosscheck and Factbook started as my ideas.</p></div>
+   <div><h3>What was shared</h3><p>We are a team of five. Our directors guided the idea for IRIS Chat, and a teammate trained the model that routes its questions.</p></div>
+   <div><h3>How AI fits in</h3><p>I design the system, and AI coding agents wrote nearly all of the code. I directed and reviewed it (<a href="#overruled">here is one time I overruled it</a>), under rules I set: verify it live before calling it done, and reach production only through a dated release and a sign-off. <a href="#ai">See how I work with AI</a>.</p></div>
+  </div>
+ <p class="paper"><strong>Code:</strong> It belongs to the university and is private. The product videos are public.</p><p class="paper"><strong>Built with:</strong> Python, FastAPI, JavaScript and SQL, on AWS with Bedrock, Lambda, DynamoDB and OpenSearch.</p><p class="paper"><strong>Paper:</strong> “IRIS: Deploying an Evidence-Governed AI Assistant for Organizational Knowledge.” Accepted as a poster at IAAI-27, November 2026. I am the second of five authors, as submitted.</p><p class="paper"><strong>Privacy:</strong> IRIS has an optional incognito mode. It removes your name before the record is built. The question itself is still kept, and the product tour says so plainly.</p>
+</div></section>
+<section class="band" id="background"><div class="in past"><h2>Background</h2><ol class="jobs">
+    <li><h3>AI Product Engineer, New Jersey Institute of Technology</h3><span>From January 2026, part-time. Data and AI Research Analyst, May to December 2025</span><p>Product owner of IRIS: product direction, architecture, evaluation and releases.</p></li>
+    <li><h3>Co-founder, ServiceHub AI</h3><span>NSF I-Corps, summer 2026</span></li>
+    <li><h3>MS, Computer Science, New Jersey Institute of Technology</h3><span>January 2025 to December 2026 (expected)</span></li>
+    <li><h3>Program Manager, Clover Bay Technologies</h3><span>March 2022 to June 2024. Joined as System Analyst II, Program Manager from July 2023</span><p>Program lead for a 30+ person team of developers, designers and QA, with app releases and phase 1 website go-lives in a 16-country rollout.</p></li>
+    <li><h3>Owner, Sweet Secret, a cake shop in Mumbai</h3><span>October 2020 to April 2023, alongside my job</span><p>It never became profitable, and it taught me how hard revenue is to earn.</p></li>
+    <li><h3>Application Development Senior Analyst, Accenture</h3><span>October 2017 to March 2022, joined as Associate</span><p>Production support for five retail and wholesale applications, and the client’s contact for incidents and change.</p></li>
+   </ol></div></section>
+</main>
+<footer class="band end" id="contact">
+ <div class="in">
+  <h2>Building an AI product people need to trust? Let’s talk.</h2>
+  <div class="go"><a href="mailto:deeptalreja77@gmail.com">deeptalreja77@gmail.com</a><a href="https://www.linkedin.com/in/deep-talreja">Message me on LinkedIn</a></div>
+  <p class="ver">Version 2.6, updated December 27, 2026</p>
+ </div>
+</footer>
+</body>
+</html>

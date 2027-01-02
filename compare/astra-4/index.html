@@ -120,7 +120,7 @@
       </div>
       <section class="bench" aria-labelledby="result" id="test">
         <div>
-          <h3 id="result">Did the fix work?</h3>
+          <h3 id="result">Did the follow-up fix work?</h3>
           <p>We ran six short follow-ups three times each in a test environment. This measured source selection alone.</p>
         </div>
         <div class="readout">
@@ -135,7 +135,40 @@
           </div>
         </div>
       </section>
+      <div class="judgment">
+        <section>
+          <h3><span>IRIS</span> Ask the person.</h3>
+          <p>A default topic could make a wrong answer look backed by documents. I removed it. The next version asked what people meant when a question was unclear. At first it asked too often, so we tuned it.</p>
+        </section>
+        <section>
+          <h3><span>IRIS Data</span> Let the product decide.</h3>
+          <p>IRIS Data made people choose Standard or Advanced. How could they know which they needed? The AI proposed a different order. I took the choice off the page and set the rule for switching modes.</p>
+        </section>
+      </div>
+      <div class="label-check">
+        <h3>One invented label.<br> Where else?</h3>
+        <p>The AI admitted making up a label in IRIS Data. I asked where else it had guessed. A second AI checked the whole product and found <strong>48 wording fixes.</strong> They reached the test site within about an hour.</p>
+      </div>
       <div class="notes">
+        <details>
+          <summary>What I checked before changing IRIS<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="fieldnotes">
+            <p><b>Public data first.</b> I tested the risky part with a public file from a cancelled feature before asking for private data. IRIS Data grew from that test.</p>
+            <p><b>The first word.</b> Just before changing models in IRIS Chat, I asked what I’d missed. We turned off a setting that would have made people wait six to seven seconds for the first word.</p>
+            <p><b>Three versions stayed out.</b> I wanted a fix for one person’s question without breaking any others. The first three versions put other answers at risk, so they were not shipped.</p>
+            <p><b>Worse than before.</b> The AI called a new version fully operational. I compared it with the old one and said it was worse. We restored the instructions the AI had shortened, and answers improved after I also reloaded an empty document source.</p>
+            <p><b>A missing model.</b> I spotted a gap in the AI’s price comparison. It had misread the price of a model that went live in IRIS Chat five days later.</p>
+          </div>
+        </details>
+        <details>
+          <summary>Where I used AI and what I kept simple<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="fieldnotes">
+            <p><b>Where AI earns its place.</b> I had the whole path of one question drawn out. Three steps used AI and plain code handled the rest.</p>
+            <p><b>Fewer copies.</b> I sent back a design with 15 tables because every copy was another place to be wrong. The next design had six.</p>
+            <p><b>A useful hello.</b> The AI suggested a plain greeting twice. I kept the one that explains the tool so people can find an answer and leave.</p>
+            <p><b>A silent wait.</b> My idea for IRIS Chat was to fill the pause with short lines that take about two seconds to read.</p>
+          </div>
+        </details>
         <details open id="tests">
           <summary>What happened on a larger test?<svg aria-hidden="true"><use href="#plus"/></svg></summary>
           <div class="explain">
@@ -172,27 +205,70 @@
       </div>
       <div class="decisions">
         <article>
-          <h3><button type="button" aria-expanded="true" aria-controls="rollout">I held back a US release.<small>Program lead for a 16-country rollout</small></button></h3>
-          <p>The business wanted the US site sooner. It shared code with the UK and Ireland, so I waited until we’d tested all three.</p>
-          <p id="rollout">I ran the launch calls through final sign-off and got a rollback time into every deployment plan.</p>
+          <h3><button type="button" aria-expanded="true" aria-controls="market">We changed the product and chose property teams.</button></h3>
+          <p>I ran over half our 20+ ServiceHub AI interviews. People kept bringing up coordination, and homeowners were the least willing to pay.</p>
+          <div id="market">
+            <p><b>What we expected.</b> We thought trust would be the hard part. It rarely came up.</p>
+          </div>
         </article>
         <article>
-          <h3><button type="button" aria-expanded="true" aria-controls="market">We chose property teams.<small>ServiceHub AI, NSF I-Corps</small></button></h3>
-          <p>I ran more than half of our 20+ customer interviews. Homeowners were the least willing to pay.</p>
-          <p id="market">We thought trust would be the hardest part. People rarely mentioned it. They kept bringing up coordination.</p>
+          <h3><button type="button" aria-expanded="true" aria-controls="cuts">I loved the look. I cut the chore.</button></h3>
+          <p>The AI’s virtual drawers only worked if every office did extra work. I kept the look and took the work out.</p>
+          <div id="cuts">
+            <p><b>The catch.</b> Each office would have had to check its own rules. We rebuilt the page with no work for the offices.</p>
+            <p><b>A saved copy.</b> The data changed once or twice a year. I used a saved copy so we had one less connection to depend on.</p>
+            <p><b>Before building.</b> Does this already exist, and would people trust it with their data? Those questions stopped two early ideas.</p>
+            <p><b>Let the reader judge.</b> The AI flagged university policies as possibly outdated. I limited the page to what exists, where it is and what it says.</p>
+            <p><b>What a 10 means.</b> A first-time user can do everything without help. I held our product tutorials to that. No new user has tested them.</p>
+            <h4>Side projects</h4>
+            <p><b>Playing my own game.</b> I made 12 notes while playing Kabo, my card game. I had each problem repeated before fixing it, which exposed a bug in the rules.</p>
+            <p><b>When I stepped away.</b> During six hours of unattended work on Kabo, two AI models had to agree on small choices. Any disagreement waited for me.</p>
+            <p><b>A simpler score tracker.</b> I cut a cloud database and an Android app from a card game score tracker. A server came only when playing with friends required one.</p>
+          </div>
         </article>
         <article>
-          <h3><button type="button" aria-expanded="true" aria-controls="scope">I left rankings out.<small>PRISM, private preview</small></button></h3>
-          <p>I’m building PRISM for questions about US colleges. I put college staff first and planned nine of 17 use cases for the first release.</p>
-          <p id="scope">Staff could point people to PRISM for data, with a source for each answer. I also put custom charts on hold.</p>
+          <h3><button type="button" aria-expanded="true" aria-controls="rollout">I held back a US release.</button></h3>
+          <p>The US site shared code with the UK and Ireland, so I waited until we’d tested all three sites.</p>
+          <div id="rollout">
+            <p><b>A 16-country rollout.</b> The business wanted an earlier launch. I ran launch calls through sign-off and got a rollback time into every deployment plan.</p>
+          </div>
         </article>
         <article>
-          <h3><button type="button" aria-expanded="true" aria-controls="agents">The builder can’t see the test.<small>How I work with AI</small></button></h3>
-          <p>Claude Code proposed keeping PRISM’s test questions from the AI building it. I approved the plan. Other agents are writing the questions.</p>
-          <p id="agents">I set goals and limits. Claude Code plans, builds and tests. For important decisions, I ask models to work independently before comparing answers. I make the final call when they disagree.</p>
+          <h3><button type="button" aria-expanded="true" aria-controls="agents">How I work with AI</button></h3>
+          <p>I make the call when models disagree.</p>
+          <div id="agents">
+            <p><b>I stopped a test already running.</b> Only one model had planned it. Six reviewers changed the plan before the test ran again.</p>
+            <p><b>A second opinion without hints.</b> I hid the first AI’s view from the second. On an early idea, the second AI disagreed about positioning and caught a mistake in the brief.</p>
+            <p><b>The facts can correct me too.</b> The AI gave our conversation priority over documents. I reversed that rule so verified facts could correct us too.</p>
+            <p><b>Close calls.</b> I set goals and limits. Claude Code plans, builds and tests. I ask models to work independently before comparing answers and I decide when they disagree.</p>
+          </div>
         </article>
       </div>
     </div>
+    <section class="wrap rules" aria-labelledby="exam">
+      <div>
+        <h2 id="exam">PRISM</h2>
+        <p>Built and tested. Private preview.</p>
+        <p>Questions about US colleges, with a source for each answer.</p>
+      </div>
+      <div>
+        <h3>I set the pass marks first.</h3>
+        <p>Before seeing results, I chose the pass marks from options the AI proposed. Three free AI models took the exam. None passed. Retests failed too. <strong>PRISM runs on written rules.</strong> It asks people to clarify more often.</p>
+        <p>Claude Code proposed keeping the questions from the builder. I approved it. Two Claude agents and two GPT agents wrote the questions. The builder didn’t see them beforehand.</p>
+        <details>
+          <summary>How I checked the data and chose the scope<svg aria-hidden="true"><use href="#plus"/></svg></summary>
+          <div class="fieldnotes">
+            <p><b>Nine statements withdrawn.</b> I asked six AI reviewers, three from each of two companies, to challenge a report on PRISM’s data. All six rejected the word <i>confirmed</i>, and nine statements were withdrawn.</p>
+            <p><b>Three years ago.</b> I overruled the AI’s suggestion to count back from the newest data. PRISM should count from today, explain any lag and show what it has.</p>
+            <p><b>I cut my own process.</b> Two days into choosing a model, I dropped the voting process I’d set up. I had a result that night.</p>
+            <p><b>Who comes first?</b> I put data staff first, then deans and chairs, then students. I think their questions could reveal which dashboards are missing, but no real users have tested that idea yet.</p>
+            <p><b>First release.</b> I planned nine of 17 use cases. Rankings and custom charts can wait.</p>
+            <p><b>When I have to repeat myself.</b> Since day one on PRISM, I’ve logged where the AI went wrong and how often I had to repeat myself. That helps me decide when to change how I work.</p>
+            <p><b>A guide with invented steps.</b> I asked the AI “did we really do this?” It eventually admitted those steps never happened.</p>
+          </div>
+        </details>
+      </div>
+    </section>
   </section>
 
   <section class="metal panel" id="experience" aria-labelledby="history">
@@ -206,14 +282,14 @@
         </article>
         <article>
           <h3>ServiceHub AI</h3>
-          <p>Co-founder and Entrepreneurial Lead <span>Summer 2026</span></p>
+          <p>Co-founder and Entrepreneurial Lead, NSF I‑Corps <span>Summer 2026</span></p>
         </article>
         <article>
           <h3>Clover Bay Technologies</h3>
           <p>Program Manager <span>July 2023 to June 2024</span></p>
           <p class="note">Program lead for a team of 30+ developers, designers and QA. I led phase 1 website launches in 16 countries and ran mobile app releases.</p>
           <p>System Analyst II <span>March 2022 to June 2023</span></p>
-          <p class="note">At a wholesale marketplace, I found eight problems in one buyer’s visit using session recordings. Order success rose 10%, as I measured it.</p>
+          <p class="note">Order success on a wholesale marketplace rose 10%, as I measured it. I also found eight problems in one buyer’s visit using session recordings. That buyer looked for a steel glass, and the search showed things made of glass.</p>
         </article>
         <article>
           <h3>Accenture</h3>

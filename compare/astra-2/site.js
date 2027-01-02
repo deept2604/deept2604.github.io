@@ -76,7 +76,7 @@ function showProject() {
   get('.close').focus({preventScroll: true})
 }
 
-const projectLinks = [...cards, get('#role-link')]
+const projectLinks = [...cards, get('#role-link'), ...document.querySelectorAll('.choice a')]
 projectLinks.forEach(card => card.addEventListener('click', event => {
   if (!(event.metaKey || event.ctrlKey || event.shiftKey || event.altKey)) openedFromCard = true
 }))
@@ -135,3 +135,8 @@ role.addEventListener('change', updateRole)
 window.addEventListener('pageshow', updateRole)
 updateRole()
 get('.fit').hidden = false
+
+// Bring a project card fully into view when it is reached by keyboard.
+document.querySelectorAll('.card').forEach(card => card.addEventListener('focus', () => {
+  if (card.matches(':focus-visible')) card.scrollIntoView({inline: 'start', block: 'nearest'})
+}))

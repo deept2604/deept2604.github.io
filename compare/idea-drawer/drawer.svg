@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 176 91" shape-rendering="crispEdges">
+  <defs>
+    <g id="star" fill="#fff6cb"><path d="M4 0h1v3h1v1h3v1H6v1H5v3H4V6H3V5H0V4h3V3h1z"/></g>
+    <g id="bolt"><path fill="#713552" d="M1 0h4v1h1v4H5v1H1V5H0V1h1z"/><path fill="#f69943" d="M1 1h4v3H1z"/><path fill="#fff4ac" d="M1 1h3v1H1z"/></g>
+    <g id="mount">
+      <path fill="#47203d" d="M3 0h12v2h2v2h2v15h-2v2h-2v2H3v-2H1v-2H0V4h1V2h2z"/>
+      <path fill="#af473e" d="M3 2h12v2h2v14h-2v2H3v-2H2V4h1z"/>
+      <path fill="#ffaf3d" d="M4 2h10v2h2v12h-2v2H4v-2H2V4h2z"/>
+      <path fill="#ffe58a" d="M4 2h9v2H5v3H2V4h2zM13 14h3v2h-3z"/>
+      <path fill="#8a353a" d="M6 6h7v8H6z"/>
+    </g>
+  </defs>
+  <path fill="#52294e" opacity=".38" d="M9 81h158v2h6v3H157v2H19v-2H3v-3h6z"/>
+  <!-- The upper rails and files sit behind the handle. -->
+  <path fill="#311932" d="M5 24h3v-4h3v-5h3v-5h3V5h4V1h13v4h-8v6h-3v7h-2v6h134v-6h-2v-7h-3V5h-8V1h13v4h4v5h3v5h3v5h3v4h3v12H5z"/>
+  <path fill="#ffac63" d="M8 25h3v-4h3v-5h3v-5h3V6h3v6h-3v7h-2v6h-2v4H8zM168 25h-3v-4h-3v-5h-3v-5h-3V6h-3v6h3v7h2v6h2v4h8z"/>
+  <path fill="#8e3e50" d="M18 24h4v-5h4v-6h5V8h29v12h56V8h29v5h5v6h4v5h4v5H18z"/>
+  <path fill="#49213f" d="M20 15h7V9h28v4h42v-3h34V7h15v7h8v16H20z"/>
+  <path fill="#f29052" d="M23 18h7v-6h22v4h57v-2h24v-4h10v7h8v10H23z"/>
+  <path fill="#ffd482" d="M30 12h22v2H30zM133 10h10v2h-10zM24 18h125v5H24z"/>
+  <path fill="#bd5646" d="M26 21h52v-4h17v4h52v4H26z"/>
+  <path fill="#2c1834" d="M5 24h166v3h3v50h-3v5h-8v3h-18v-3H31v3H13v-3H5v-5H2V27h3z"/>
+  <path fill="#8a3852" d="M5 28h166v48h-3v3H8v-3H5z"/>
+  <path fill="#ea6550" d="M5 28h166v44h-3v3H8v-3H5z"/>
+  <path fill="#ffb463" d="M6 27h164v4H9v39H5V29h1z"/>
+  <path fill="#ffe192" d="M9 27h45v2H9zM95 27h54v2H95zM5 30h2v21H5z"/>
+  <path fill="#bb4548" d="M166 32h5v39h-3v4H9v-4h157z"/>
+  <path fill="#762846" d="M13 34h150v33H13z"/>
+  <path fill="#ffb468" d="M14 66h149v3H14zM163 35h2v31h-2z"/>
+  <path fill="#c34d46" d="M15 36h146v29H15z"/>
+  <path fill="#f78551" d="M17 39h142v26H17z"/>
+  <path fill="#ffab59" d="M17 39h88v2H43v2H17zM132 39h27v2h-27zM18 56h14v1H18zM35 56h16v1H35zM139 52h20v2h-20zM146 49h12v1h-12z"/>
+  <path fill="#d86047" d="M18 50h28v1H18zM36 48h17v1H36zM134 58h24v2h-24zM26 61h19v1H26zM49 61h6v1h-6zM115 43h32v1h-32z"/>
+  <use href="#bolt" x="20" y="43"/><use href="#bolt" x="150" y="43"/>
+  <path fill="#a83d44" d="M51 51h75v10h-7v4H57v-4h-6z"/>
+  <use href="#mount" x="48" y="40"/><use href="#mount" x="109" y="40"/>
+  <path fill="#3e1835" d="M55 47h66v12h-2v2H57v-2h-2z"/>
+  <path fill="#bc5733" d="M57 49h62v8h-2v2H59v-2h-2z"/>
+  <path fill="#ffbc3a" d="M57 49h62v6H57z"/>
+  <path fill="#fff3a6" d="M59 49h58v2H59zM67 51h5v2h-5zM65 53h5v2h-5zM95 51h10v2H95zM93 53h10v2H93z"/>
+  <path fill="#ee7f22" d="M57 51h3v4h-3zM114 51h5v4h-5zM85 53h7v2h-7z"/>
+  <use href="#star" x="13" y="23"/><use href="#star" x="99" y="46"/><use href="#star" x="158" y="60"/>
+</svg>

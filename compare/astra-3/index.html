@@ -131,8 +131,18 @@
       <p class="lead">I proposed IRIS Data, Crosscheck and Factbook.</p>
     </div>
     <div>
-      <p>On our team of five at New Jersey Institute of Technology, I set product direction, designed the system, led evaluation and coordinated releases.</p>
+      <p>At New Jersey Institute of Technology, I led product direction, architecture, evaluation and releases on a team of five.</p>
       <p>As primary developer and architect, I directed and reviewed the AI agents that wrote nearly all the code.</p>
+    </div>
+  </div>
+  <div class="intent">
+    <div>
+      <h3>Ask what people mean.</h3>
+      <p>IRIS sent unclear questions to a default topic. A wrong answer could still look backed by documents. I removed the default. The next version asked what people meant. At first it asked too often, so we tuned it.</p>
+    </div>
+    <div>
+      <h3>Leave the mode to IRIS Data.</h3>
+      <p>IRIS Data asked people to choose Standard or Advanced. How could they know which they needed? The AI proposed a different order. I took the choice off the page and set the rule for switching modes.</p>
     </div>
   </div>
   <div class="reel">
@@ -140,8 +150,8 @@
       <img src="assets/data.svg" width="240" height="160" alt="">
       <div>
         <h3>IRIS Data</h3>
-        <p>People needed department numbers. Our documents only had university totals. Now a question produces a chart and the checked SQL behind it.</p>
-        <p>Another tool gave a different count. The same two definitions were swapped in our guide and our test answers. After the fix, <strong>15 of 15 retests passed.</strong></p>
+        <p>People needed department numbers, and our documents only had university totals. Now a question produces a chart with the checked SQL behind it.</p>
+        <p><strong>One made-up label. Where else?</strong> The AI admitted inventing a label in IRIS Data. I asked where else it had guessed and had a second AI check the whole product. It found 48 wording fixes. They reached the test site within about an hour.</p>
         <a class="watch" href="https://iris-ai.njit.edu/video/iris-data" aria-label="Watch IRIS Data, 22 seconds"><svg aria-hidden="true"><use href="#play"/></svg>Watch (22 sec)</a>
       </div>
     </article>
@@ -170,6 +180,23 @@
       </div>
     </article>
   </div>
+  <details class="technical notes"><summary>Smaller calls on IRIS and IRIS Data</summary>
+    <div>
+      <p><strong>IRIS Data grew from a test.</strong> Before asking for private data, I tried the risky part on a public file from a cancelled feature.</p>
+      <p><strong>I had the path of one question drawn.</strong> It used AI for three steps and plain code for the rest.</p>
+      <p><strong>I sent back a design with 15 tables</strong> because each extra copy was another place to be wrong. The next design had six tables.</p>
+      <p><strong>I wanted people to get an answer and leave.</strong> The AI twice suggested a simple hello, but I kept a greeting that explains what the assistant does.</p>
+      <p><strong>A silent wait.</strong> My idea for IRIS Chat was to fill it with short lines that take about two seconds to read. I haven’t measured the effect.</p>
+    </div>
+  </details>
+  <details class="technical notes"><summary>How I checked changes to IRIS</summary>
+    <div>
+      <p><strong>Before changing the IRIS Chat model,</strong> I asked what I’d missed. We turned off a setting that would have delayed the first word by six to seven seconds.</p>
+      <p><strong>A fix for one question risked other answers.</strong> The first three versions failed my check and were not shipped.</p>
+      <p><strong>The AI called a new IRIS version fully operational,</strong> but I found it worse than the old one. We restored instructions the AI had shortened, and answers improved after I also reloaded an empty document source.</p>
+      <p><strong>I spotted a missing model</strong> in a comparison where the AI had misread its price. Five days later that model went live in IRIS Chat.</p>
+    </div>
+  </details>
   <details class="technical">
     <summary>Why I switched off follow-ups in IRIS Chat</summary>
     <div class="inside">
@@ -212,26 +239,32 @@
     <h2 id="choices">Decisions I made</h2>
     <div class="cases">
       <article>
-        <h3>Scoping PRISM</h3>
-        <p>PRISM, my AI product for questions about US colleges, is in <strong>private preview</strong>. I started with college staff. Of 17 use cases, I planned nine for the first release. Rankings and custom charts can wait.</p>
-        <details>
-          <summary>How I checked the numbers</summary>
-          <p>I had reviewers challenge an AI report that claimed its findings were confirmed. Nine statements were withdrawn. All 21,281 graduation rates we could compare for 2021 to 2024 now match the official rates.</p>
-          <p>I chose ten years of data from IPEDS, the annual federal survey of colleges. For now, calculations run in the browser.</p>
+        <h3>We chose property teams.</h3>
+        <p>I ran more than half our 20+ interviews at <strong>ServiceHub AI</strong>. We expected trust to be the hard part. People kept bringing up coordination. Homeowners were least willing to pay, so we moved to property teams and changed the product.</p>
+      </article>
+      <article>
+        <h3>I loved the look. I cut the chore.</h3>
+        <p>The AI pitched virtual drawers. Every office would have to check its own rules. I kept the look and we rebuilt the page without giving the offices extra work.</p>
+        <details class="notes"><summary>What else I kept small</summary>
+          <div>
+            <p><strong>One less thing to rely on.</strong> The data changed once or twice a year, so I used a saved copy instead of a live database connection.</p>
+            <p><strong>Two early ideas ended</strong> when I asked whether they already existed and whether people would trust them with their data.</p>
+            <p><strong>The page shows facts. The reader decides.</strong> On a page that lists university policies, the AI flagged documents as possibly outdated. I kept the page to what exists, where it is and what it says.</p>
+            <p><strong>My standard for a perfect 10 on a tutorial</strong> was that a first-time user could do everything without help. We filled gaps in the tutorials, though we didn’t test them with new users.</p>
+            <p><strong>While playing my card game, Kabo,</strong> I made 12 notes. I had each problem repeated before fixing it, which exposed a rule bug.</p>
+            <p><strong>For six hours of unattended work on Kabo,</strong> two AI models had to agree on small decisions or wait for me.</p>
+            <p><strong>For a score tracker,</strong> I cut a cloud database and an Android app. I added a server only when I needed one to play with friends.</p>
+          </div>
         </details>
       </article>
       <article>
-        <h3>Holding a US release</h3>
+        <h3>I held a US release.</h3>
         <p>I was Program Manager on a <strong>16-country rollout</strong>. The US website shared code with the UK and Ireland. The business wanted an earlier launch, but I waited until all three were tested.</p>
         <details>
           <summary>How I ran the rollout</summary>
           <p>I was program lead for a team of 30+ developers, designers and QA staff. I ran the phase 1 website go-live calls through final sign-off and handled app releases for a global mobile operator.</p>
           <p>I got a rollback time into every deployment plan and pushed for written approval.</p>
         </details>
-      </article>
-      <article>
-        <h3>Finding a buyer</h3>
-        <p>At <strong>ServiceHub AI</strong>, I ran more than half of our 20+ customer interviews. We expected trust to be the hard part. Coordination kept coming up. Homeowners were least willing to pay, so we shifted to property teams.</p>
       </article>
     </div>
   </div>
@@ -240,17 +273,45 @@
 <section class="wrap block method" id="ai" aria-labelledby="ai-title">
   <div class="method-intro">
     <h2 id="ai-title">How I work with AI</h2>
-    <p>I set the goal and limits. Claude Code plans, builds and tests. For important decisions, I ask models to work independently before comparing answers. I make the close calls.</p>
+    <div>
+      <p>I set the goal and limits. Claude Code plans, builds and tests. I ask models to work independently before comparing answers. I make the close calls.</p>
+      <details class="technical notes"><summary>Who checks the AI, and who checks me</summary>
+        <div>
+          <p><strong>Only one model had planned a test,</strong> so I stopped it while it was running. Six reviewers changed the plan before we ran it again.</p>
+          <p><strong>For a second opinion,</strong> I hid the first AI’s advice. On an early idea, the second AI disagreed and caught a mistake in the brief.</p>
+          <p><strong>Verified facts can correct me too.</strong> The AI had written into our setup that it should trust the conversation over the documents. I reversed that, so verified facts check us too.</p>
+        </div>
+      </details>
+    </div>
   </div>
   <div class="separation">
     <div class="premise">
-      <h3>Who gets to see the test?</h3>
-      <p>Claude Code proposed keeping PRISM’s test questions from the AI building it. I approved the split.</p>
+      <h3>PRISM</h3>
+      <p><strong>Built and tested. Private preview.</strong></p>
+      <p>My product answers questions about US colleges. Claude Code proposed keeping the exam questions from the builder. I approved the split.</p>
     </div>
     <div class="paths">
-      <p><strong>Claude Code</strong> <span class="band" aria-hidden="true"></span> builds PRISM</p>
-      <p><strong>2 Claude, 2 GPT</strong> <span class="band" aria-hidden="true"></span> write the test questions</p>
+      <p><strong>Claude Code</strong> <span class="band" aria-hidden="true"></span> built the product</p>
+      <p><strong>2 Claude and 2 GPT agents</strong> <span class="band" aria-hidden="true"></span> wrote the questions</p>
     </div>
+    <p class="blind">The builder didn’t see the questions beforehand.</p>
+    <div class="verdict">
+      <h3>I kept the models out.</h3>
+      <p>Before seeing results, I chose the pass marks from options the AI proposed. <strong>None of the three free AI models passed.</strong> Retests failed too, so PRISM runs on written rules. The cost: it asks people to clarify more often.</p>
+    </div>
+    <details class="technical notes">
+      <summary>How I checked PRISM’s data and chose what to build</summary>
+      <div>
+        <p><strong>I called in six AI reviewers,</strong> three from each of two companies, to challenge a report. All six rejected the word <em>confirmed</em> in the AI’s report, and nine statements were withdrawn.</p>
+<p><strong>I chose to count three years back from today,</strong> overruling the AI’s suggestion to start from the newest data. PRISM should explain any lag and show what it has.</p>
+<p><strong>Two days into choosing a model,</strong> I cut the voting process I’d set up. I had a result that night.</p>
+<p><strong>I put data staff first,</strong> then deans and chairs, then students. I think their questions could reveal missing dashboards, but no real users have tested that idea yet.</p>
+<p><strong>Since day one,</strong> I’ve logged where the AI went wrong on PRISM and how often I had to repeat myself.</p>
+<p><strong>An AI once wrote a guide</strong> with steps we never took, and first insisted we had. I asked “did we really do this?” and it admitted we hadn’t.</p>
+        <p><strong>One check on graduation rates.</strong> All 21,281 rates we could compare for 2021 to 2024 matched the official figures. I chose ten years of data from IPEDS, the annual federal survey of colleges. For now, calculations run in the browser.</p>
+        <p><strong>Nine of 17 uses</strong> made my first release plan. Rankings and custom charts can wait.</p>
+      </div>
+    </details>
   </div>
   <p class="rule"><strong>On IRIS,</strong> I require a live check, a dated release and a person’s sign-off.</p>
 </section>
@@ -273,6 +334,7 @@
         <p><strong>Program Manager</strong>, July 2023 to June 2024</p>
         <p><strong>System Analyst II</strong>, March 2022 to June 2023</p>
         <p>I used Adobe Analytics and Mouseflow to find where wholesale buyers got stuck. <strong class="gain">Order success rose 10%, as I measured it.</strong></p>
+        <p>In one visit, a buyer looked for a steel glass and the search showed things made of glass.</p>
       </article>
       <article>
         <h3>Accenture</h3>

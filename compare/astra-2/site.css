@@ -205,3 +205,75 @@ article h3{margin:28px 0 12px;letter-spacing:-.035em;font-size:23px}
  .fit select{font-size:clamp(16px,4.5vw,20px)}
 }
 @media(max-width:350px){.fit:not([hidden]){padding:16px}}
+
+/* The margin questions use the same ink as the portrait. */
+.choice{border-top:1px solid var(--line);padding:clamp(32px,3.4vw,52px) 0;column-gap:0}
+.choice h2{font-size:clamp(29px,2.72vw,40px);letter-spacing:-.045em;word-spacing:.055em}
+.choice>div{min-width:0;max-width:68ch}
+.choice>div>p{font-size:clamp(17px,1.34vw,20px);line-height:1.52;text-wrap:pretty}
+.choice>div>p+p{margin-top:1.25em}
+.choice strong{display:block;letter-spacing:-.033em;word-spacing:.055em;font-size:1.32em;line-height:1.23;margin-bottom:.42em}
+.choice em{position:relative;font-style:normal;white-space:nowrap}
+.choice em:after{position:absolute;content:"";bottom:-.13em;left:-1%;width:103%;height:.22em;background:var(--accent);border-radius:70% 43% 0 0;clip-path:polygon(0 52%,28% 9%,74% 2%,99% 25%,100% 87%,62% 58%,36% 63%,0 100%);transform:rotate(-1.7deg)}
+.choice summary,.choice a{font-weight:700;color:var(--ink);font-size:16px;line-height:1.35;min-height:46px}
+.choice summary{justify-content:center;align-items:flex-start;flex-direction:column;padding:9px 40px 9px 0}
+.choice summary:after{right:1px;font-weight:500}
+.choice summary:hover,.choice a:hover,.fit a:hover{color:#ac340a}
+.choice details,.choice a{margin-top:12px}
+.choice details{border-top:1px solid var(--line)}
+.choice details p{margin:10px 0 14px}
+.choice details h3{font-size:20px;margin-top:22px}
+.preview{margin-top:.65em;color:var(--muted);font-weight:500;font-size:.94em}
+.choice .preview+a{margin-top:0}
+.brand,.links a,.bottom a{display:inline-flex;align-items:center;min-height:44px}
+:is(.social,.controls button,#copy){width:44px;height:44px;flex:none}
+.fit select,.btn,.text-link,nav a{min-height:44px}
+.text-link:hover,.social:hover{color:#af3307}
+@media(max-width:800px){
+ .choice{padding:22px 0;gap:14px}
+ .choice h2{font-size:clamp(25px,6.85vw,32px)}
+ .choice>div>p{font-size:16px;line-height:1.42}
+ .choice>div>p+p{margin-top:12px}
+ .choice strong{display:inline;font-size:1.045em;line-height:inherit;letter-spacing:-.015em;word-spacing:normal}
+ .choice details,.choice a{margin-top:6px}
+ .choice details p{font-size:16px;line-height:1.5}
+ .choice .preview{font-size:14px}
+ .work{padding-bottom:32px}
+ .jobs summary{padding-block:20px}
+ .jobs{margin-top:-16px}
+ .fit:not([hidden]){margin-top:26px;gap:12px}
+ .fit select{min-width:0;width:100%}
+ .demos a,.cases article,.content{overflow-wrap:anywhere}
+}
+@media(max-width:380px){
+ .actions .btn{font-size:13px;gap:.42em;padding-inline:.8em}
+ .section-head h2{font-size:clamp(21px,6.9vw,26px)}
+ .controls{gap:5px}
+ .links a{font-size:16px}
+}
+@media(max-width:720px){
+ .choice{gap:10px;padding:18px 0}
+ .choice>div>p{line-height:1.39}
+ .choice summary,.choice a{min-height:44px}
+ .choice details,.choice a{margin-top:4px}
+ .fit:not([hidden]){padding-block:17px;gap:8px}
+ #about,#experience{padding-block:40px}
+ .jobs summary{padding-block:18px}
+}
+@media(max-width:440px){
+ .actions{gap:7px}
+ .actions .btn{padding-inline:1em;gap:.48em}
+ .social{margin-left:0}
+}
+@media(max-width:380px){
+ .actions .btn{padding-inline:.67em;gap:.34em}
+}
+@media(max-width:340px){
+ .actions{gap:4px}
+ .actions .btn{padding-inline:.6em}
+}
+
+.choice .preview{color:var(--ink);font-size:1em}
+.choice a+details{margin-top:18px}
+.fit select{padding-right:22px}
+.card{scroll-margin-inline:20px}
